@@ -1,0 +1,117 @@
+{
+  "image_name": "72b6ee43-a56b-4f61-9f4b-e7a996cfbaf5_original_3dd4ca5254.jpg",
+  "road_status": "RED_FLAG_CRITICAL",
+  "road_health_index": 0.0,
+  "severity_breakdown": {
+    "total_severity": 17.49,
+    "asphalt_severity": 14.96,
+    "hazard_severity": 2.53,
+    "open_vocab_severity": 0.0,
+    "compound_discount": 0.0
+  },
+  "road_coverage_pct": 74.92,
+  "damaged_asphalt_pct": 85.184,
+  "box_damaged_asphalt_pct": 89.765,
+  "segmentation_mode": "SegFormer_Asphalt",
+  "counts": {
+    "asphalt_defects": 3,
+    "street_hazards": 1,
+    "open_vocab_obstacles": 0,
+    "compound_hazards": 0,
+    "total_findings": 4
+  },
+  "defect_summary": {
+    "D40": 1,
+    "D20": 2
+  },
+  "hazard_summary": {
+    "road_obstacle": 1
+  },
+  "asphalt_defects": [
+    {
+      "damage_code": "D40",
+      "damage_name": "Pothole",
+      "confidence": 0.695,
+      "location": "Center Lane (Mid-Range)",
+      "road_area_pct": 0.674,
+      "bbox_xyxy": [
+        537.4,
+        315.1,
+        653.9,
+        356.2
+      ]
+    },
+    {
+      "damage_code": "D20",
+      "damage_name": "Alligator Crack",
+      "confidence": 0.684,
+      "location": "Center Lane (Near Vehicle)",
+      "road_area_pct": 84.408,
+      "bbox_xyxy": [
+        0.0,
+        210.2,
+        958.8,
+        720.0
+      ]
+    },
+    {
+      "damage_code": "D20",
+      "damage_name": "Alligator Crack",
+      "confidence": 0.493,
+      "location": "Right Lane (Near Vehicle)",
+      "road_area_pct": 28.905,
+      "bbox_xyxy": [
+        433.2,
+        292.2,
+        960.0,
+        718.7
+      ]
+    }
+  ],
+  "street_hazards": [
+    {
+      "hazard_type": "road_obstacle",
+      "display_name": "Road Obstacle",
+      "confidence": 0.61,
+      "location": "Right Lane (Far Ahead)",
+      "context_rule": "asphalt_masked",
+      "bbox_xyxy": [
+        587.9,
+        179.3,
+        673.0,
+        223.5
+      ]
+    }
+  ],
+  "open_vocab_obstacles": [],
+  "compound_hazards": [],
+  "arbitration_diagnostics": {
+    "bg_asphalt_filtered": 0,
+    "bg_hazards_filtered": 0,
+    "bg_open_vocab_filtered": 0,
+    "cross_model_conflicts_resolved": 1,
+    "open_vocab_suppressed": 0,
+    "remaining_cross_model_overlaps": 0,
+    "arbitration_events": [
+      {
+        "rule": "generic_iou_asphalt_wins",
+        "kept": "D20 (0.68)",
+        "suppressed": "damaged_infrastructure (0.47)",
+        "iou": 0.961,
+        "iomin": 1.0
+      }
+    ],
+    "inference_latency_ms": 12567.4
+  },
+  "engine_mode": "FULL_V3",
+  "device": "cpu",
+  "is_simulated": false,
+  "warnings": [],
+  "model_flags": {
+    "segformer": true,
+    "mobile_sam": true,
+    "yolo_world": true,
+    "arbitration": true,
+    "hazards": true
+  }
+}

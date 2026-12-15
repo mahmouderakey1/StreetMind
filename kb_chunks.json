@@ -1,0 +1,1330 @@
+[
+  {
+    "chunk_id": "KB_001",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D00"
+    ],
+    "severity_tier": "all",
+    "source_standard": "FHWA LTPP Distress Identification Manual (FHWA-RD-03-031) / ASTM D6433 PCI",
+    "title": "D00 Longitudinal Crack: Identification and Root Causes",
+    "content": "Longitudinal cracking (D00) runs approximately parallel to the pavement centerline or wheel path. FHWA LTPP separates wheel-path cracking, which is load-associated and often the first stage of fatigue failure, from non-wheel-path cracking, which is usually construction-related. Typical root causes: poorly bonded or under-compacted longitudinal paving joints, reflective cracking from underlying joints in cement-treated or rigid layers, top-down cracking in oxidized, aged binder, and shoulder or subgrade settlement. Moisture entering the crack softens the base and accelerates deterioration. In imagery, D00 appears as a thin, continuous dark linear feature whose dominant axis follows the direction of travel; distinguish it from lane-marking edges, patch seams and shadows. A crack inside the wheel path with parallel secondary cracks indicates structural fatigue, while a single crack at a lane joint indicates a construction-joint defect. Record length in metres, mean width in millimetres, and whether the crack is already sealed.",
+    "keywords_en": [
+      "longitudinal crack",
+      "D00",
+      "wheel path",
+      "paving joint",
+      "reflective cracking",
+      "fatigue"
+    ],
+    "keywords_ar": [
+      "شرخ طولي",
+      "تشقق طولي",
+      "مسار العجلات",
+      "وصلة رصف",
+      "إجهاد الأسفلت"
+    ]
+  },
+  {
+    "chunk_id": "KB_002",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D00"
+    ],
+    "severity_tier": "all",
+    "source_standard": "FHWA LTPP Distress Identification Manual (FHWA-RD-03-031) / ASTM D6433 PCI",
+    "title": "D00 Longitudinal Crack: Severity Thresholds",
+    "content": "FHWA LTPP rates longitudinal cracks by mean crack width. Low: width of 6 mm (1/4 in) or less, or a sealed crack with sealant in good condition. Moderate: width above 6 mm up to 19 mm (3/4 in), or any crack with adjacent random cracking of 19 mm or less. High: width above 19 mm, or any crack with moderate or high severity adjacent random cracking. ASTM D6433 (distress 10, measured in linear metres) uses similar logic: low below 10 mm unfilled, medium 10 to 75 mm or with light random cracking, high above 75 mm or with severe surrounding cracking. Cracks accompanied by edge spalling, raveling or lane-edge drop-off are escalated one level. Suggested StreetMind mapping: isolated low-severity D00 with damaged_asphalt_pct below 2 percent supports MINOR_ADVISORY; moderate D00 supports MODERATE_WARNING; high-severity D00 with branching cracks should be re-evaluated as incipient D20 fatigue cracking. Width estimates from camera imagery are approximate and should be confirmed by field measurement before repair method selection.",
+    "keywords_en": [
+      "severity",
+      "crack width",
+      "6 mm",
+      "19 mm",
+      "low moderate high",
+      "D00",
+      "PCI"
+    ],
+    "keywords_ar": [
+      "درجة الشدة",
+      "عرض الشرخ",
+      "شرخ طولي",
+      "منخفض متوسط عالي",
+      "مؤشر حالة الرصف"
+    ]
+  },
+  {
+    "chunk_id": "KB_003",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D00"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "D00 Longitudinal Crack: Sealing and Filling Procedure",
+    "content": "For D00 cracks between roughly 3 and 19 mm wide that are still structurally sound, use crack sealing. Rout a reservoir about 12 to 19 mm wide and 12 to 19 mm deep for working cracks; for non-working cracks, clean and fill without routing. Clean with hot compressed air (oil-free) so the walls are dry and dust-free; pavement should be dry and above about 4 C. Place hot-pour rubberized sealant conforming to ASTM D6690 (select the type by climate), insert backer rod where depth exceeds the design reservoir, and tool the sealant flush or slightly recessed; apply blotter sand to prevent tracking. Cracks wider than 19 mm, or with spalled edges, need crack filling with sand-emulsion or hot-mix patching instead. Do not seal cracks that are part of an alligator pattern; these require patching because sealant cannot restore structural capacity. Document linear metres sealed, product batch and ambient conditions in the work order.",
+    "keywords_en": [
+      "crack sealing",
+      "routing",
+      "ASTM D6690",
+      "backer rod",
+      "hot-pour sealant",
+      "D00"
+    ],
+    "keywords_ar": [
+      "سد الشروخ",
+      "حفر الشرخ",
+      "مادة سد ساخنة",
+      "تنظيف بالهواء المضغوط",
+      "إصلاح شرخ طولي"
+    ]
+  },
+  {
+    "chunk_id": "KB_004",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D00"
+    ],
+    "severity_tier": "low",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI",
+    "title": "D00 Longitudinal Crack: Intervention Triggers and Expected Service Life",
+    "content": "Preventive trigger: seal D00 while it is low severity, width below about 12 mm, with intact edges; this keeps water out of the base and is the most cost-effective treatment in pavement preservation. Typical crack-seal performance is 2 to 5 years, depending on workmanship, cleaning quality and traffic. Corrective trigger: moderate cracks with edge spalling, or cracks exceeding 19 mm, call for partial-depth patching or crack filling within the planned maintenance cycle. Emergency trigger: longitudinal cracking at the pavement edge with lane-edge drop-off, vertical displacement between crack faces, or a crack feeding a developing pothole; secure with temporary cold-mix and schedule permanent repair. If D00 recurs through fresh seal within 12 months, investigate reflective or subgrade movement, since repeated sealing is not cost-effective. For network-level treatment where many low-severity cracks coexist, a surface treatment such as slurry seal or chip seal can follow sealing. Re-inspect sealed cracks after one rainy season to verify adhesion and sealant pull-out.",
+    "keywords_en": [
+      "preventive maintenance",
+      "crack seal lifespan",
+      "intervention trigger",
+      "D00",
+      "edge drop-off",
+      "pavement preservation"
+    ],
+    "keywords_ar": [
+      "صيانة وقائية",
+      "عمر الإصلاح",
+      "معايير التدخل",
+      "سد الشروخ",
+      "انخفاض حافة الطريق"
+    ]
+  },
+  {
+    "chunk_id": "KB_005",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D10"
+    ],
+    "severity_tier": "all",
+    "source_standard": "FHWA LTPP Distress Identification Manual (FHWA-RD-03-031) / ASTM D6433 PCI",
+    "title": "D10 Transverse Crack: Identification and Root Causes",
+    "content": "Transverse cracking (D10) runs approximately perpendicular to the direction of travel and may span part or all of the lane. FHWA LTPP distinguishes transverse cracks (non-load associated) from fatigue cracks and treats them as a separate distress. Primary causes: thermal contraction of the asphalt layer when temperature drops rapidly, binder embrittlement from aging, shrinkage of cement- or lime-stabilized base courses, and reflection of joints or cracks from an underlying rigid pavement. Thermal cracks typically appear at fairly regular spacing of several metres; irregular, closely spaced transverse cracks suggest reflective or base-related mechanisms. Untreated cracks let water reach the base and, together with traffic, cause edge spalling and secondary cracking. In images, D10 is a thin dark line crossing the lane, often straight or slightly jagged. Distinguish it from utility-cut patch seams, paving construction joints and shadows of poles or cables. Record the number of cracks per 100 m, length and mean width for severity assignment.",
+    "keywords_en": [
+      "transverse crack",
+      "D10",
+      "thermal cracking",
+      "reflective cracking",
+      "base shrinkage",
+      "binder aging"
+    ],
+    "keywords_ar": [
+      "شرخ عرضي",
+      "تشقق حراري",
+      "انكماش القاعدة",
+      "تقادم البيتومين",
+      "تشقق انعكاسي"
+    ]
+  },
+  {
+    "chunk_id": "KB_006",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D10"
+    ],
+    "severity_tier": "all",
+    "source_standard": "FHWA LTPP Distress Identification Manual (FHWA-RD-03-031) / ASTM D6433 PCI",
+    "title": "D10 Transverse Crack: Severity Thresholds",
+    "content": "FHWA LTPP uses mean crack width for transverse cracking: Low is 6 mm or less, or sealed with sealant in good condition; Moderate is greater than 6 mm up to 19 mm, or any crack with adjacent random cracking of 19 mm or less; High is greater than 19 mm, or any crack with moderate to high severity adjacent random cracking. ASTM D6433 distress 10 evaluates longitudinal and transverse cracks together: low is below 10 mm or filled in satisfactory condition, medium is 10 to 75 mm or with light surrounding cracking, high exceeds 75 mm or has severe surrounding cracking. Spalled edges, faulting between crack faces, or loss of material raise the rating. Transverse cracks add ride roughness because vehicles cross them at speed; high-severity cracks cause a repeated impact. Suggested StreetMind mapping: a single low-severity D10 supports MINOR_ADVISORY, several moderate D10 cracks within a short segment support MODERATE_WARNING, and spalled high-severity cracks crossing the lane should be treated as a ride-quality hazard.",
+    "keywords_en": [
+      "transverse crack severity",
+      "D10",
+      "crack width",
+      "spalling",
+      "ride quality",
+      "ASTM D6433"
+    ],
+    "keywords_ar": [
+      "شدة الشرخ العرضي",
+      "عرض الشرخ",
+      "تفتت الحواف",
+      "جودة الركوب",
+      "شرخ عرضي"
+    ]
+  },
+  {
+    "chunk_id": "KB_007",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D10"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "D10 Transverse Crack: Repair Methods and Materials",
+    "content": "Treat transverse cracks as working cracks because they open and close with temperature. Rout a reservoir of about 12 to 19 mm width and depth, clean with hot compressed air, and place a flexible hot-pour sealant (ASTM D6690; choose the low-temperature type for cold climates and a high-softening-point type for hot climates), with backer rod where needed. Seal in dry weather with pavement above about 4 C and below sealant-manufacturer limits. Wide cracks (greater than 19 mm) with spalled edges require partial-depth patching: saw-cut a rectangle about 150 mm beyond the damaged zone, remove loose material, apply tack coat, place hot-mix asphalt in lifts not exceeding 50 to 75 mm, and compact to specification. Cold-mix is acceptable only as a temporary fill. For reflective cracks from an underlying rigid layer, a stress-absorbing membrane interlayer or geosynthetic fabric in the next overlay slows recurrence. Record crack spacing, sealed length and materials to build a deterioration history.",
+    "keywords_en": [
+      "crack sealing",
+      "partial-depth patching",
+      "tack coat",
+      "hot-mix asphalt",
+      "D10",
+      "ASTM D6690"
+    ],
+    "keywords_ar": [
+      "ترقيع جزئي",
+      "سد الشروخ",
+      "طبقة لاصقة",
+      "خلطة أسفلتية ساخنة",
+      "شرخ عرضي"
+    ]
+  },
+  {
+    "chunk_id": "KB_008",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D10"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI",
+    "title": "D10 Transverse Crack: Intervention Triggers and Expected Service Life",
+    "content": "Preventive trigger: seal transverse cracks as soon as they are detected at low severity; this is typically the most economical window. Expect 2 to 5 years of service from crack sealing and around 2 to 4 years for an unrouted fill, with performance depending on sealant selection, cleaning and temperature range. Corrective trigger: moderate cracks with spalling, or more than about five cracks per 100 m, justify scheduled maintenance within the planned cycle, often combined with a surface treatment such as slurry seal or micro-surfacing for network-level correction. Emergency trigger: transverse cracks with vertical faulting greater than about 12 mm, loose material, or an evolving pothole at the crack intersection; apply temporary patching and schedule permanent repair. If cracks reappear through a new overlay within 1 to 3 years, reflective cracking is the cause and the rehabilitation design needs an interlayer or thicker overlay. Re-inspect treated cracks after the first season of thermal cycling to confirm adhesion.",
+    "keywords_en": [
+      "intervention trigger",
+      "service life",
+      "crack spacing",
+      "micro-surfacing",
+      "D10",
+      "faulting"
+    ],
+    "keywords_ar": [
+      "معايير التدخل",
+      "العمر الافتراضي",
+      "تباعد الشروخ",
+      "طبقة سطحية رقيقة",
+      "شرخ عرضي"
+    ]
+  },
+  {
+    "chunk_id": "KB_009",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D20"
+    ],
+    "severity_tier": "all",
+    "source_standard": "FHWA LTPP Distress Identification Manual (FHWA-RD-03-031) / ASTM D6433 PCI",
+    "title": "D20 Alligator Crack: Identification and Root Causes",
+    "content": "Alligator (fatigue) cracking, D20, is a series of interconnected cracks forming small polygonal pieces, typically smaller than about 300 mm, resembling an alligator's skin. FHWA LTPP classifies it as load-associated fatigue cracking in the wheel path, beginning as longitudinal hairline cracks at the bottom of the asphalt layer that propagate upward and interconnect under repeated loading. Root causes: insufficient pavement structure for traffic loads, weak or saturated subgrade and base, poor drainage and pumping of fines, overloaded heavy vehicles, thin asphalt layers, and aged, brittle binder. D20 is a structural distress, not a surface defect. Its presence indicates the support layers are losing capacity, so surface treatments alone will not repair it. In images, look for a polygonal mesh pattern concentrated in wheel paths. Record the affected area in square metres and severity per section; ASTM D6433 gives alligator cracking one of the highest deduct values among pavement distresses.",
+    "keywords_en": [
+      "alligator crack",
+      "fatigue cracking",
+      "D20",
+      "structural failure",
+      "subgrade",
+      "wheel path"
+    ],
+    "keywords_ar": [
+      "شرخ جلد التمساح",
+      "تشقق إجهادي",
+      "فشل إنشائي",
+      "التربة الأساسية",
+      "مسار العجلات"
+    ]
+  },
+  {
+    "chunk_id": "KB_010",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D20"
+    ],
+    "severity_tier": "all",
+    "source_standard": "FHWA LTPP Distress Identification Manual (FHWA-RD-03-031) / ASTM D6433 PCI",
+    "title": "D20 Alligator Crack: Severity Thresholds",
+    "content": "FHWA LTPP severity: Low means longitudinal hairline cracks running parallel, with few or no interconnecting cracks, unspalled, unsealed, with no pumping. Moderate means an interconnected pattern forming a complete network; cracks may be slightly spalled; no pumping. High means a well-developed network with moderately to severely spalled edges; pieces may move under traffic; pumping may be present. ASTM D6433 distress 1 is measured by area (square metres), with the same three levels; pieces loose enough to rock under traffic are high severity. Because alligator cracking is area-based, damaged_asphalt_pct from pixel segmentation maps directly to the extent measurement. Suggested StreetMind mapping: low D20 under about 5 percent area supports MODERATE_WARNING; moderate D20 above 5 percent, or any D20 with pumping or spalling, supports RED_FLAG_CRITICAL consideration; high-severity D20 is a structural failure requiring prompt repair. Combine with road_health_index and location in the wheel path to set the dispatch priority.",
+    "keywords_en": [
+      "alligator severity",
+      "D20",
+      "damaged area",
+      "pumping",
+      "spalling",
+      "ASTM D6433"
+    ],
+    "keywords_ar": [
+      "شدة جلد التمساح",
+      "مساحة التلف",
+      "ضخ الماء",
+      "تفتت",
+      "شرخ هيكلي"
+    ]
+  },
+  {
+    "chunk_id": "KB_011",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D20"
+    ],
+    "severity_tier": "high",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI",
+    "title": "D20 Alligator Crack: Full-Depth Patching Procedure",
+    "content": "Moderate and high D20 requires full-depth patching, because the base or subgrade has failed. Steps: mark a rectangular or square area extending at least 300 mm beyond visible cracking into sound pavement; saw-cut vertical edges; remove asphalt and all unstable base; inspect the subgrade, then dry, stabilize or replace soft material; correct the cause of moisture, for example by clearing inlets or adding edge drains. Replace base with crushed aggregate compacted in lifts of about 150 mm or less, apply tack coat to vertical faces, and place hot-mix asphalt in lifts of 50 to 75 mm compacted to about 92 to 96 percent of maximum theoretical density. Finish flush with the adjacent surface and seal the joint perimeter with sealant. Do not use cold-mix as a permanent repair. Do not place an overlay over active D20, since cracks reflect through within 1 to 3 years. Document patch dimensions, layer thicknesses, mix type and density results.",
+    "keywords_en": [
+      "full-depth patching",
+      "base repair",
+      "hot-mix asphalt",
+      "saw-cut",
+      "D20",
+      "subgrade stabilization"
+    ],
+    "keywords_ar": [
+      "ترقيع بكامل العمق",
+      "إصلاح الأساس",
+      "خلطة أسفلتية ساخنة",
+      "قص بالمنشار",
+      "تثبيت التربة"
+    ]
+  },
+  {
+    "chunk_id": "KB_012",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D20"
+    ],
+    "severity_tier": "high",
+    "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "D20 Alligator Crack: Intervention Triggers and Expected Service Life",
+    "content": "Low-severity D20 is the last practical window for preventive action: apply a crack seal or fog seal to slow water ingress, and plan structural treatment. Moderate D20 triggers scheduled full-depth patching or mill-and-inlay with base repair within the planned cycle. High-severity D20, loose pieces, pumping, or potholes forming within the pattern trigger emergency response: remove loose material and make safe with temporary cold-mix, then complete a permanent full-depth patch in dry weather. Where D20 covers more than about 15 to 20 percent of a section, patching becomes inefficient; plan rehabilitation by mill and overlay with base repair or reconstruction, supported by core samples or deflection testing. A properly executed full-depth patch with corrected drainage typically lasts 10 to 15 years; patches that ignore drainage failures often show distress again within 1 to 3 years. Re-inspect repaired areas after the first wet season.",
+    "keywords_en": [
+      "intervention trigger",
+      "service life",
+      "rehabilitation",
+      "D20",
+      "mill and overlay",
+      "drainage correction"
+    ],
+    "keywords_ar": [
+      "معايير التدخل",
+      "العمر الافتراضي",
+      "إعادة التأهيل",
+      "تحسين الصرف",
+      "جلد التمساح"
+    ]
+  },
+  {
+    "chunk_id": "KB_013",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D40"
+    ],
+    "severity_tier": "all",
+    "source_standard": "FHWA LTPP Distress Identification Manual (FHWA-RD-03-031) / ASTM D6433 PCI",
+    "title": "D40 Pothole: Identification and Formation Mechanism",
+    "content": "A pothole (D40) is a bowl-shaped cavity formed when pieces of the asphalt surface dislodge. FHWA LTPP defines potholes with a minimum plan dimension of about 150 mm; ASTM D6433 rates them by diameter and depth. Formation sequence: fatigue (D20) or other cracking lets water reach the base, traffic pumps out fines and loosens the cracked surface pieces, and the cavity grows with each loading cycle; freeze-thaw accelerates it in cold climates, while heavy rain and poor drainage drive it in warm ones. Also caused by thin surfacing, poor compaction, and base failure. In images, a pothole shows as a dark irregular patch with a distinct edge and shaded interior; confirm against manhole covers, patches and wet stains. Potholes are classed as a safety hazard rather than only a maintenance concern, because they cause tire and rim damage, loss of control for two-wheelers and sudden evasive maneuvers.",
+    "keywords_en": [
+      "pothole",
+      "D40",
+      "bowl-shaped",
+      "base failure",
+      "water infiltration",
+      "tire damage"
+    ],
+    "keywords_ar": [
+      "حفرة",
+      "تجويف",
+      "فشل الأساس",
+      "تسرب المياه",
+      "تلف الإطارات"
+    ]
+  },
+  {
+    "chunk_id": "KB_014",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D40"
+    ],
+    "severity_tier": "all",
+    "source_standard": "ASTM D6433 PCI / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "D40 Pothole: Severity Thresholds",
+    "content": "ASTM D6433 (distress 22, counted by number and rated by depth and diameter) sets severity using maximum depth and mean diameter. Depth bands are approximately 13 to 25 mm, 25 to 50 mm, and above 50 mm. Diameter bands are approximately 100 to 200 mm, 200 to 450 mm, and 450 to 750 mm. Low severity is shallow and small, medium combines moderate depth with larger diameter, and high severity is deep (above 25 to 50 mm) and wide; holes larger than 750 mm are measured as area and treated as high-severity patch candidates. LTPP counts potholes and records severity by depth. Rule of thumb for field triage: any pothole deeper than 50 mm, or located in a wheel path at speeds above 50 km/h, should be treated as critical regardless of diameter. Suggested StreetMind mapping: a single low pothole supports MODERATE_WARNING, any medium or high pothole in a driving lane supports RED_FLAG_CRITICAL, and multiple potholes within a short segment raise urgency one level.",
+    "keywords_en": [
+      "pothole severity",
+      "D40",
+      "depth",
+      "diameter",
+      "ASTM D6433",
+      "wheel path"
+    ],
+    "keywords_ar": [
+      "شدة الحفرة",
+      "عمق الحفرة",
+      "قطر الحفرة",
+      "مسار العجلات",
+      "تصنيف الخطورة"
+    ]
+  },
+  {
+    "chunk_id": "KB_015",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D40"
+    ],
+    "severity_tier": "high",
+    "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "D40 Pothole: Temporary and Permanent Repair Procedures",
+    "content": "Temporary (throw-and-roll): remove standing water and loose debris, fill with cold-mix asphalt in a single lift slightly overfilled, compact with truck wheels or a plate compactor. Suitable for emergency make-safe only; expect weeks to a few months. Semi-permanent (recommended minimum): cut a square or rectangular boundary with vertical sides about 150 to 300 mm beyond visible deterioration, remove all loose material, clean and dry, apply tack coat to sides and bottom, place hot-mix asphalt in lifts of 50 to 75 mm, compact to specification and seal the edges. Spray-injection: blow clean, spray tack, inject aggregate-emulsion mix, and cover with dry aggregate; fast, good for isolated potholes. Permanent: full-depth patch if the base is failed or the pothole sits within D20; replace weak base with compacted aggregate before surfacing. Never fill a wet pothole with hot mix over water. Record location, dimensions, material, compaction method and weather.",
+    "keywords_en": [
+      "pothole repair",
+      "throw-and-roll",
+      "cold-mix",
+      "hot-mix asphalt",
+      "spray injection",
+      "D40"
+    ],
+    "keywords_ar": [
+      "إصلاح الحفر",
+      "خلطة باردة",
+      "خلطة ساخنة",
+      "ترقيع دائم",
+      "إصلاح مؤقت"
+    ]
+  },
+  {
+    "chunk_id": "KB_016",
+    "category": "asphalt_defect",
+    "related_classes": [
+      "D40"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI",
+    "title": "D40 Pothole: Emergency Triggers and Expected Repair Lifespan",
+    "content": "Emergency intervention triggers: depth above 50 mm; diameter above 300 mm in a travel lane; any pothole in a high-speed lane or on a curve; multiple potholes within 10 m; wet potholes hiding depth; and holes on routes used by buses, emergency vehicles or two-wheelers. Make safe within the response window set by status (RED_FLAG_CRITICAL: within hours) using cones and cold-mix, then complete a permanent repair at the next dry weather window. Preventive trigger: seal cracks and patch D20 before potholes appear; pothole prevention is far cheaper than repair. Expected performance: cold-mix temporary fill lasts weeks to a few months; a throw-and-roll with proper compaction up to about one year; hot-mix with squared edges and tack coat typically 2 to 5 years; full-depth patch with corrected drainage 5 to 10 or more years. Re-inspect patched potholes at 30 days for settlement, raveling and edge separation; failed patches typically fail at the perimeter.",
+    "keywords_en": [
+      "emergency repair",
+      "pothole intervention",
+      "repair lifespan",
+      "D40",
+      "cold-mix",
+      "re-inspection"
+    ],
+    "keywords_ar": [
+      "صيانة طارئة",
+      "عمر الإصلاح",
+      "معايير التدخل",
+      "حفرة",
+      "إعادة الفحص"
+    ]
+  },
+  {
+    "chunk_id": "KB_017",
+    "category": "street_hazard",
+    "related_classes": [
+      "manhole"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Manhole Hazard Profile: Missing, Sunken and Raised Covers",
+    "content": "Manholes in the carriageway create hazards in three forms: missing cover (open shaft, often 1 m or more deep, potentially fatal for vehicles, cyclists and pedestrians), sunken cover (frame lower than the surrounding pavement, causing impact and loss of control), and raised or rocking cover (frame above the surface, causing tire damage and noise). Causes: cast-iron cover theft, traffic loading beyond the cover rating, frame settlement from poor compaction or leaking joints, overlay work that did not adjust the frame, and corrosion. A missing cover in a travel lane is a critical emergency. In imagery, manholes appear as dark circles or ellipses with a ring edge, and a missing cover shows as a black void. Pavement distress around the frame (D20 or D40) usually indicates infiltration or a void beneath. Determine the asset owner (water, sewer, drainage, telecom), since the owner is responsible for the cover but the road authority secures the hazard.",
+    "keywords_en": [
+      "manhole",
+      "missing cover",
+      "sunken cover",
+      "frame settlement",
+      "cover theft",
+      "road hazard"
+    ],
+    "keywords_ar": [
+      "غطاء بالوعة",
+      "غطاء مفقود",
+      "هبوط الغطاء",
+      "سرقة الأغطية",
+      "خطر الطريق"
+    ]
+  },
+  {
+    "chunk_id": "KB_018",
+    "category": "street_hazard",
+    "related_classes": [
+      "manhole"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "MUTCD Part 6 Temporary Traffic Control / AASHTO Maintenance Manual",
+    "title": "Manhole Immediate Safety and Dispatch Protocol",
+    "content": "Missing manhole cover: this is an immediate-priority response. Secure the opening at once with traffic cones or drums and a Type III barricade placed at the hazard, with a taper upstream; never leave an open shaft unattended, so keep a vehicle or crew on site until protected. If the hazard is in a travel lane, close the lane following MUTCD Part 6: advance warning sign, taper (L = W x S for speeds of 45 mph and above, L = W x S squared divided by 60 for 40 mph and below), buffer, and work area. At night add flashing warning lamps and retroreflective devices. Notify the asset owner and utility dispatch; place a temporary traffic-rated steel plate or replacement cover anchored against displacement only after confirming the shaft is clear. Sunken or raised covers with differential above about 25 mm: mark with cones, post a warning sign and schedule repair within days. Record asset ID, GPS, time of detection, time secured and time of permanent repair.",
+    "keywords_en": [
+      "manhole",
+      "Type III barricade",
+      "lane closure",
+      "MUTCD taper",
+      "utility dispatch",
+      "temporary cover"
+    ],
+    "keywords_ar": [
+      "غطاء بالوعة",
+      "حاجز مرور",
+      "إغلاق حارة",
+      "طوارئ المرافق",
+      "غطاء مؤقت"
+    ]
+  },
+  {
+    "chunk_id": "KB_019",
+    "category": "street_hazard",
+    "related_classes": [
+      "manhole"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI",
+    "title": "Manhole Permanent Remediation and Frame Adjustment",
+    "content": "Permanent remediation depends on the defect. Missing cover: install a replacement casting rated for traffic loading (AASHTO M 306 heavy-duty castings) with a seated frame; consider anti-theft locking or composite covers where theft recurs. Sunken or raised frame: cut the pavement around the frame in a square or circular section, remove the frame, rebuild the adjusting rings or collar, reset the frame on mortar or polymer concrete, then backfill and compact. Place hot-mix asphalt in lifts with a tack-coated joint, or use a concrete collar where traffic is heavy. Finish with the frame flush with the finished surface, usually within about 6 mm, with the pavement slightly higher around the frame to avoid ponding. Coordinate the frame adjustment before any resurfacing, never after. If void or infiltration is suspected beneath the frame, investigate the pipe and bedding first, using ground-penetrating radar or CCTV where available. After repair, verify no rocking under load and update the asset register.",
+    "keywords_en": [
+      "manhole frame",
+      "AASHTO M 306",
+      "polymer concrete",
+      "concrete collar",
+      "cover replacement",
+      "frame adjustment"
+    ],
+    "keywords_ar": [
+      "إطار غطاء البالوعة",
+      "استبدال الغطاء",
+      "ضبط الإطار",
+      "طوق خرساني",
+      "إصلاح دائم"
+    ]
+  },
+  {
+    "chunk_id": "KB_020",
+    "category": "street_hazard",
+    "related_classes": [
+      "manhole"
+    ],
+    "severity_tier": "all",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI",
+    "title": "Manhole Inspection Guidelines and Defect Thresholds",
+    "content": "Inspect manhole covers at least annually, plus after storms, utility work, resurfacing and any theft report. Check: cover present and seated, rocking or rattling under traffic, cracked frame or cover, differential between frame and pavement, surrounding pavement distress (D20, D40, settlement), and ponding at the frame. Suggested thresholds: differential of 12 mm or less is monitored; above 12 mm is scheduled repair; above 25 mm is urgent repair; a missing or broken cover is an emergency. Record asset ID, GPS coordinates, owner, cover type, condition rating and photographs. Prioritize manholes in wheel paths, on high-speed roads, on bus routes and near pedestrian crossings. For automated detection, flag low-confidence manhole detections for human verification, since drain grates and patches can be misclassified. Track recurring defects by owner to support accountability and coordinate capital programs; when a manhole is defective in several inspection cycles, plan a rehabilitation or relocation.",
+    "keywords_en": [
+      "manhole inspection",
+      "frame differential",
+      "asset register",
+      "annual inspection",
+      "storm inspection",
+      "defect threshold"
+    ],
+    "keywords_ar": [
+      "فحص البالوعات",
+      "فرق المنسوب",
+      "سجل الأصول",
+      "فحص سنوي",
+      "حد العيب"
+    ]
+  },
+  {
+    "chunk_id": "KB_021",
+    "category": "street_hazard",
+    "related_classes": [
+      "speed_bump"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "MUTCD Part 6 Temporary Traffic Control / AASHTO Maintenance Manual",
+    "title": "Speed Bump Hazard Profile: Unmarked and Excessive Geometry",
+    "content": "Traffic-calming devices differ in geometry. A speed hump on public streets (ITE practice) is typically 75 to 100 mm high and about 3.7 m long with a parabolic profile, designed for speeds near 25 to 30 km/h. A speed bump, shorter and steeper (about 75 to 150 mm high, 0.3 to 0.9 m long), is intended for parking lots and private roads, and is not suitable for public through roads. Hazards arise when the device is unmarked, not visible at night, higher than design, abruptly profiled, or placed on a curve, a steep grade, or an emergency route. Consequences: vehicle underbody damage, loss of control for motorcycles and bicycles, spinal injury to occupants, rear-end collisions from sudden braking, and delays for ambulances. In imagery, a speed bump appears as a raised band across the lane, with or without painted stripes. Report height, length, marking condition and lighting.",
+    "keywords_en": [
+      "speed bump",
+      "speed hump",
+      "traffic calming",
+      "unmarked",
+      "excessive height",
+      "ITE"
+    ],
+    "keywords_ar": [
+      "مطب صناعي",
+      "مطب سرعة",
+      "تهدئة المرور",
+      "غير مدهون",
+      "ارتفاع زائد"
+    ]
+  },
+  {
+    "chunk_id": "KB_022",
+    "category": "street_hazard",
+    "related_classes": [
+      "speed_bump"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "MUTCD Part 6 Temporary Traffic Control Part 3 and Part 2",
+    "title": "Speed Bump Immediate Safety Measures",
+    "content": "For an unmarked or poorly visible speed bump, install interim warning immediately: place an advance warning sign (MUTCD W17-1 Speed Hump) before the device and at the device, with a supplemental distance plaque where speeds are high. Apply retroreflective white pavement markings across the device, as required by MUTCD Part 3 for speed humps, and use temporary cones or delineators if the bump is found at night or on a curve. Where height exceeds about 100 mm or the profile is abrupt, add a reduced speed advisory and schedule geometry correction. Add reflective studs or street lighting if the device is on an unlit road. Suggested dispatch: unmarked device on an arterial or collector within 24 to 72 hours; excessively high device on a main road within 7 days; if a crash or damage has occurred, escalate to immediate. Document the observed height, length, marking condition, sign presence and nearby lighting.",
+    "keywords_en": [
+      "speed hump sign",
+      "W17-1",
+      "retroreflective markings",
+      "advance warning",
+      "traffic calming",
+      "MUTCD"
+    ],
+    "keywords_ar": [
+      "لافتة مطب",
+      "علامات عاكسة",
+      "تحذير مسبق",
+      "تهدئة المرور",
+      "إنارة"
+    ]
+  },
+  {
+    "chunk_id": "KB_023",
+    "category": "street_hazard",
+    "related_classes": [
+      "speed_bump"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Speed Bump Permanent Remediation and Design Correction",
+    "content": "Permanent correction restores design geometry and visibility. For asphalt humps with excessive height or abrupt profile, mill and rebuild with hot-mix asphalt to a parabolic profile, typically 75 to 100 mm high and 3.7 m long, with a gradual taper that does not trap water; leave a gap near the curb or provide drainage so the hump does not block runoff. Alternatively replace with a prefabricated rubber or recycled-plastic hump anchored with bolts, which is easy to replace and offers consistent geometry. Re-apply thermoplastic retroreflective markings and install signs before and at the device. Avoid placing humps on grades above about 8 percent, on curves, near intersections or driveways, or on designated emergency response routes without approval. Typical spacing along calmed streets is 90 to 150 m. Remove devices that no longer serve a documented speed or safety purpose. Verify geometry with a straightedge and level after construction and record final dimensions.",
+    "keywords_en": [
+      "speed hump design",
+      "parabolic profile",
+      "prefabricated hump",
+      "thermoplastic marking",
+      "mill and rebuild",
+      "spacing"
+    ],
+    "keywords_ar": [
+      "تصميم المطب",
+      "قطاع مكافئ",
+      "مطب جاهز",
+      "دهان حراري",
+      "تباعد المطبات"
+    ]
+  },
+  {
+    "chunk_id": "KB_024",
+    "category": "street_hazard",
+    "related_classes": [
+      "speed_bump"
+    ],
+    "severity_tier": "all",
+    "source_standard": "MUTCD Part 6 Temporary Traffic Control / AASHTO Maintenance Manual",
+    "title": "Speed Bump Municipal Inspection Guidelines",
+    "content": "Include traffic-calming devices in the asset register and inspect them at least twice per year and after resurfacing, utility cuts or severe weather. Checklist: measured height and length against design values; surface cracking, raveling or loosening of prefabricated sections; fasteners and anchors; drainage at the curb gap; condition and retroreflectivity of markings; presence and condition of W17-1 signs and advance warning; street lighting nearby; and spacing relative to adjacent devices. Flag any device above 100 mm in height, with missing or faded markings, or in a hazardous location (curve, steep grade, emergency route). Track complaints and crash records near each device. For automated detection, treat a speed_bump detection as an advisory; verify whether it is a legal, designed device before assigning a defect, since correctly marked humps are not defects. Review whether the speed management goal is still met by measuring operating speeds before and after installation.",
+    "keywords_en": [
+      "speed bump inspection",
+      "asset register",
+      "marking retroreflectivity",
+      "height check",
+      "traffic calming review"
+    ],
+    "keywords_ar": [
+      "فحص المطبات",
+      "سجل الأصول",
+      "انعكاسية الدهان",
+      "قياس الارتفاع",
+      "مراجعة التهدئة"
+    ]
+  },
+  {
+    "chunk_id": "KB_025",
+    "category": "street_hazard",
+    "related_classes": [
+      "water_puddle"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Water Puddle Hazard Profile: Hydroplaning and Hidden Defects",
+    "content": "Standing water on the carriageway is a safety hazard for three reasons. First, hydroplaning: water films of roughly 2 to 3 mm can lift tires at highway speeds (above about 70 to 80 km/h), earlier on worn tires or smooth pavement. Second, hidden defects: a puddle can conceal a pothole or alligator cracking, so apparent depth is unreliable. Third, water in the lane causes splash, reduced visibility, sudden braking and, at depths above about 150 mm, vehicle stalling or loss of control. Causes of ponding: inadequate cross slope (below about 1.5 to 2 percent), wheel-path rutting that traps water, clogged inlets and gutters, pavement depressions or sags, failed drainage, and edge drop-off. In imagery, puddles appear as reflective or darker smooth regions; confirm against wet-asphalt sheen and shadows. Persistent puddles that remain 48 hours after rain indicate a drainage or structural problem, not weather alone.",
+    "keywords_en": [
+      "water puddle",
+      "hydroplaning",
+      "standing water",
+      "ponding",
+      "drainage failure",
+      "cross slope"
+    ],
+    "keywords_ar": [
+      "بركة مياه",
+      "انزلاق مائي",
+      "مياه راكدة",
+      "فشل الصرف",
+      "ميل عرضي"
+    ]
+  },
+  {
+    "chunk_id": "KB_026",
+    "category": "street_hazard",
+    "related_classes": [
+      "water_puddle"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "MUTCD Part 6 Temporary Traffic Control / AASHTO Maintenance Manual",
+    "title": "Water Puddle Immediate Safety and Dispatch Protocol",
+    "content": "On detection, assess depth and extent, and look for hidden defects. Place advance warning signs and consider a speed advisory; use cones to shift traffic from the deepest section of the lane when safe. If depth could exceed about 150 mm, treat as flooding and close the lane or road with Type III barricades and detour, because vehicles can stall or lose traction at this depth. If the puddle covers a known pothole or a failing pavement area, treat as a compound hazard (water_filled_pothole or waterlogged_alligator_crack). Dispatch a drainage crew to clear inlets, gutters and culverts; use pumping for large ponds. Suggested SLA: puddle in a travel lane on a high-speed road within 4 to 24 hours; minor edge ponding within 3 to 7 days; any flooding that affects emergency routes immediately. Record depth estimate, lane, distance from vehicle, rainfall in preceding 24 hours and the status of nearby inlets.",
+    "keywords_en": [
+      "water puddle",
+      "flooding",
+      "inlet clearing",
+      "pumping",
+      "warning signs",
+      "dispatch SLA"
+    ],
+    "keywords_ar": [
+      "بركة مياه",
+      "فيضان",
+      "تنظيف المصافي",
+      "ضخ المياه",
+      "زمن الاستجابة"
+    ]
+  },
+  {
+    "chunk_id": "KB_027",
+    "category": "street_hazard",
+    "related_classes": [
+      "water_puddle"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "Water Puddle Permanent Drainage Remediation",
+    "content": "Permanent remediation targets the water source. Restore the cross slope to about 1.5 to 2 percent on normal crown (AASHTO Green Book design range) and maintain a minimum longitudinal gutter grade of about 0.5 percent. Mill and overlay depressions and ruts deeper than about 12 mm that trap water, or fill ruts with micro-surfacing. Clear and repair inlets, grates, culverts and gutters; add inlets at sag points and where spread of water exceeds design limits. Install edge drains or underdrains where subsurface water saturates the base. Repair shoulder drop-offs that prevent sheet flow off the pavement, and trim vegetation along the edge. Where pavement is porous or has poor texture, consider a surface with better macrotexture or a drainage layer. Verify repair by observing the site after a rain event, and log the work order with the cause of ponding to feed preventive maintenance. Re-inspect after the next significant rain to confirm drainage.",
+    "keywords_en": [
+      "cross slope",
+      "drainage correction",
+      "inlet repair",
+      "edge drain",
+      "micro-surfacing",
+      "sag point"
+    ],
+    "keywords_ar": [
+      "ميل عرضي",
+      "تحسين الصرف",
+      "إصلاح المصافي",
+      "مصرف جانبي",
+      "نقطة منخفضة"
+    ]
+  },
+  {
+    "chunk_id": "KB_028",
+    "category": "street_hazard",
+    "related_classes": [
+      "water_puddle"
+    ],
+    "severity_tier": "all",
+    "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "Water Puddle Inspection Guidelines and Recurrence Tracking",
+    "content": "Schedule rain-event inspections: survey known ponding sites during and 24 to 48 hours after significant rainfall, and clear drainage structures before the rainy season. Record puddle location, lane, estimated depth and length, drainage structure condition, evidence of pavement distress beneath, and photographs with timestamps. Ponding that persists more than 48 hours after rain, or recurs at the same location, indicates a grade, drainage or structural cause and should be escalated to a capital or rehabilitation review. Check associated pavement defects for moisture damage: stripping, D20 patterns and potholes often develop where water stays. Distinguish a wet sheen (thin film, not a puddle) from real standing water using multiple frames or sensors when available. Maintain a hot-spot map of repeat sites, prioritized by traffic speed, volume and crash history, and use it to plan inlet cleaning cycles and regrading projects. Treat water detections as unverified depth until field-checked.",
+    "keywords_en": [
+      "rain-event inspection",
+      "recurring ponding",
+      "hot-spot map",
+      "drainage structures",
+      "moisture damage",
+      "water_puddle"
+    ],
+    "keywords_ar": [
+      "فحص بعد المطر",
+      "تكرار التجمع",
+      "خريطة النقاط الساخنة",
+      "منشآت الصرف",
+      "تلف الرطوبة"
+    ]
+  },
+  {
+    "chunk_id": "KB_029",
+    "category": "street_hazard",
+    "related_classes": [
+      "road_obstacle"
+    ],
+    "severity_tier": "high",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Road Obstacle Hazard Profile: Debris and Animals on the Carriageway",
+    "content": "Road obstacles include fallen cargo, tires, boxes, rocks, branches, construction debris, sand or gravel accumulations and animals. Hazard severity depends on object size, rigidity, lane position, vehicle speed and sight distance. At high speed, a hard object above about 100 mm can damage tires, suspension and underbody; large items cause evasive swerving, run-off-road and secondary collisions. Two-wheelers are especially vulnerable to small debris and loose sand. Obstacles in the same lane as the approaching vehicle, near curves or crests with limited stopping sight distance, and at night are the most dangerous. Sources: unsecured loads, vehicle breakdowns, storm damage, rockfall, uncontrolled livestock and construction activity. In imagery, obstacles appear as irregular objects on the road surface with a shadow; classify movable (animals) separately from static items. Record object type, estimated size, lane (Left, Center, Right), distance band (Near Vehicle, Mid-Range, Far Ahead) and confidence for dispatch.",
+    "keywords_en": [
+      "road obstacle",
+      "debris",
+      "fallen cargo",
+      "stopping sight distance",
+      "carriageway",
+      "collision risk"
+    ],
+    "keywords_ar": [
+      "عائق على الطريق",
+      "مخلفات",
+      "حمولة ساقطة",
+      "مسافة الرؤية",
+      "خطر تصادم"
+    ]
+  },
+  {
+    "chunk_id": "KB_030",
+    "category": "street_hazard",
+    "related_classes": [
+      "road_obstacle"
+    ],
+    "severity_tier": "high",
+    "source_standard": "MUTCD Part 6 Temporary Traffic Control / AASHTO Maintenance Manual",
+    "title": "Road Obstacle Immediate Response and Traffic Control",
+    "content": "Priority is protecting traffic, then clearing. If an obstacle is in a travel lane and cannot be removed immediately, place advance warning (sign or vehicle-mounted flashing arrow), cones in a taper to shift traffic around the object, and close the lane if the object cannot be passed safely. At high-speed locations apply MUTCD Part 6 taper and buffer lengths, and position the response vehicle with its lights on upstream of the hazard. Remove small debris with a patrol crew following safety procedures; large or heavy items need an equipment crew. For live animals, do not approach; notify police or animal control, reduce speed with signs, and wait for removal. Hazardous materials or unknown spillages require emergency services. Suggested SLA: large obstacle in a high-speed travel lane within 1 hour; small debris on arterials within 4 hours; shoulder debris within 24 to 48 hours. Record the time of detection, time cleared and the disposal method.",
+    "keywords_en": [
+      "obstacle removal",
+      "lane closure",
+      "taper",
+      "patrol crew",
+      "animal control",
+      "dispatch SLA"
+    ],
+    "keywords_ar": [
+      "إزالة العوائق",
+      "إغلاق حارة",
+      "فرق الدورية",
+      "السيطرة على الحيوانات",
+      "زمن الاستجابة"
+    ]
+  },
+  {
+    "chunk_id": "KB_031",
+    "category": "street_hazard",
+    "related_classes": [
+      "road_obstacle"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "Road Obstacle Source Control and Permanent Mitigation",
+    "content": "Permanent mitigation reduces the recurrence of obstacles. For fallen cargo and tires, support enforcement of load-securing rules and signage at loading and truck routes. For animals, install fencing along high-risk corridors, wildlife or livestock crossing warning signs, and passage structures where warranted. For vegetation and fallen branches, trim trees along the roadside and maintain a clear zone free of hazardous overhanging limbs. For rockfall and sand accumulation, provide catch ditches, slope stabilization, rockfall netting, sand fences and scheduled sweeping; correct drainage that deposits silt on the pavement. For construction debris, require contractors to maintain clean haul routes and traffic management plans. Add edge treatments and shoulder maintenance to reduce vehicle departures that leave debris. Analyze recurring obstacle locations from incident logs to identify the source and assign it to the responsible department. Document the mitigation action, cost and subsequent incident frequency to show effectiveness.",
+    "keywords_en": [
+      "source control",
+      "wildlife fencing",
+      "tree trimming",
+      "rockfall netting",
+      "sand fence",
+      "clear zone"
+    ],
+    "keywords_ar": [
+      "مكافحة المصدر",
+      "أسوار الحيوانات",
+      "تقليم الأشجار",
+      "شبكات سقوط الصخور",
+      "منطقة آمنة"
+    ]
+  },
+  {
+    "chunk_id": "KB_032",
+    "category": "street_hazard",
+    "related_classes": [
+      "road_obstacle"
+    ],
+    "severity_tier": "all",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Road Obstacle Patrol and Inspection Guidelines",
+    "content": "Maintain a patrol schedule proportional to risk: daily on high-speed arterials and freeways, weekly on collectors, and after storms, festivals, large events and construction. Patrol checklist: carriageway and shoulder debris, animals and animal remains, tires and cargo fragments, sand, gravel and silt accumulation, fallen branches and rock, and any hazard at the road edge that may enter the lane. Log object type, size estimate, lane, distance band, time found, time cleared and the response team. Review open-vocabulary detections (traffic cone, road barrier, car tire, cardboard box, large rock, fallen tree branch, sand pile, stray animal) with confidence scores, and send low-confidence ones to a human verifier before dispatching heavy equipment. Distinguish intentional traffic-control devices (cones and barriers in a work zone) from hazards; a properly placed work-zone cone is not a defect. Analyze dwell time (detection to clearance) as a performance indicator for response quality.",
+    "keywords_en": [
+      "road patrol",
+      "debris inspection",
+      "dwell time",
+      "open-vocabulary detection",
+      "work zone cone",
+      "log"
+    ],
+    "keywords_ar": [
+      "دورية الطريق",
+      "فحص المخلفات",
+      "زمن البقاء",
+      "كشف مفتوح المفردات",
+      "سجل"
+    ]
+  },
+  {
+    "chunk_id": "KB_033",
+    "category": "street_hazard",
+    "related_classes": [
+      "damaged_infrastructure"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Damaged Infrastructure Hazard Profile: Poles, Lights, Cables and Guardrails",
+    "content": "Damaged roadside and overhead infrastructure includes leaning or broken utility and lighting poles, failed streetlights, downed electric or telecom cables, damaged guardrails and barriers, bent or missing signs, and broken signals. Hazards: electrocution from energized conductors, falling poles or luminaires, loss of lighting leading to night crashes, loss of containment from damaged guardrail that no longer redirects vehicles, and loss of regulatory information when signs or signals fail. Causes: vehicle impact, storms and wind loads, corrosion, foundation failure, vandalism and aging. A leaning pole may indicate foundation erosion; a hanging cable can sag into the travel lane. In imagery, look for tilted vertical structures, linear features across the roadway, broken luminaires, and deformed barriers. Any downed cable must be classified as energized until the utility confirms otherwise. Record asset type, owner, location and whether it intrudes on the carriageway.",
+    "keywords_en": [
+      "damaged infrastructure",
+      "leaning pole",
+      "downed cable",
+      "streetlight",
+      "guardrail",
+      "electrical hazard"
+    ],
+    "keywords_ar": [
+      "بنية تحتية تالفة",
+      "عمود مائل",
+      "كابل ساقط",
+      "إنارة الشوارع",
+      "حاجز جانبي",
+      "خطر كهربائي"
+    ]
+  },
+  {
+    "chunk_id": "KB_034",
+    "category": "street_hazard",
+    "related_classes": [
+      "damaged_infrastructure"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "MUTCD Part 6 Temporary Traffic Control / AASHTO Maintenance Manual",
+    "title": "Damaged Infrastructure Immediate Safety and Utility Coordination",
+    "content": "Treat any downed or hanging cable as energized. Keep people and vehicles at least 10 m (about 33 ft) away, do not touch the cable or any object in contact with it, and notify the electric utility and emergency services immediately. Close the affected lane or road with cones and barricades set outside the hazard zone, and stage the response vehicle upstream; at night add flashing lamps and retroreflective devices. For a leaning pole at risk of falling, establish an exclusion zone equal to at least the pole height and wait for the owner. For damaged guardrail, mark the exposed end, which is a hazard to vehicles, with cones or barricades and a warning sign until repaired; use an approved temporary crash cushion where the end is exposed at high speed. For failed lighting, report to the lighting authority and consider temporary delineation. Suggested SLA: energized cable or falling-pole hazard immediately; exposed barrier end within 24 hours; failed streetlight within 3 to 7 days.",
+    "keywords_en": [
+      "downed cable",
+      "energized",
+      "exclusion zone",
+      "utility coordination",
+      "guardrail end",
+      "pole hazard"
+    ],
+    "keywords_ar": [
+      "كابل ساقط",
+      "مُكهرب",
+      "منطقة حظر",
+      "التنسيق مع المرافق",
+      "طرف الحاجز",
+      "خطر العمود"
+    ]
+  },
+  {
+    "chunk_id": "KB_035",
+    "category": "street_hazard",
+    "related_classes": [
+      "damaged_infrastructure"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "Damaged Infrastructure Permanent Repair Standards",
+    "content": "Permanent repairs must meet the design standards of the asset owner. Poles: replace damaged or leaning poles with equivalent or improved structures; on roadsides, use breakaway or frangible bases where required by AASHTO roadside design guidance, and restore foundations. Luminaires and cables: repair or replace by the utility using approved materials, test circuits and verify clearances above the carriageway. Guardrail: restore post spacing (commonly 1.9 m for W-beam systems), rail height, splice bolts and approved end terminals, and replace deformed components rather than straightening them. Signs and signals: reinstall with the correct mounting height, retroreflective sheeting and legible messages. Repair foundation erosion by compacting backfill and addressing drainage. Document the standard used, materials, completion date and test results; update the asset register. For recurring vehicle strikes at the same location, evaluate relocation, shielding or a crash cushion to reduce the severity.",
+    "keywords_en": [
+      "pole replacement",
+      "breakaway base",
+      "guardrail repair",
+      "W-beam",
+      "end terminal",
+      "asset register"
+    ],
+    "keywords_ar": [
+      "استبدال العمود",
+      "قاعدة قابلة للكسر",
+      "إصلاح الحاجز الجانبي",
+      "طرف الحاجز",
+      "سجل الأصول"
+    ]
+  },
+  {
+    "chunk_id": "KB_036",
+    "category": "street_hazard",
+    "related_classes": [
+      "damaged_infrastructure"
+    ],
+    "severity_tier": "all",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Damaged Infrastructure Inspection Guidelines",
+    "content": "Inspect roadside assets on a defined cycle: nighttime lighting surveys monthly or quarterly to identify outages, annual structural inspection of poles, sign supports and signal masts, and guardrail checks after crashes and storms. Checklist: tilt from vertical (a visible lean above about 5 degrees warrants an engineering review), foundation erosion, corrosion at the base, cracked luminaire arms, loose hardware, cable sag or damage, guardrail deformation and missing bolts, sign face legibility and retroreflectivity. Record asset ID, owner, GPS location, defect, severity and photographs. Classify items intruding on the carriageway or posing an electrical hazard as critical, other structural defects as high or moderate, and cosmetic damage as low. Assign work orders to the responsible owner and track closure times. Use detections from the vision system as a screening tool, and have a human confirm before declaring an energized hazard. Review repeated damage locations for crash patterns.",
+    "keywords_en": [
+      "infrastructure inspection",
+      "lighting survey",
+      "pole tilt",
+      "guardrail inspection",
+      "asset owner",
+      "work order"
+    ],
+    "keywords_ar": [
+      "فحص البنية التحتية",
+      "مسح الإنارة",
+      "ميل العمود",
+      "فحص الحواجز",
+      "أمر عمل"
+    ]
+  },
+  {
+    "chunk_id": "KB_037",
+    "category": "compound_hazard",
+    "related_classes": [
+      "water_filled_pothole",
+      "D40",
+      "water_puddle"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "ASTM D6433 PCI / AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Water-Filled Pothole: Hidden Depth and Emergency Handling",
+    "content": "The water_filled_pothole class is produced when a water_puddle detection overlaps a D40 pothole. It is more dangerous than either alone because the water hides depth and edge geometry, drivers cannot judge the hazard, and the impact at speed can bend rims, blow tires and unseat two-wheeled riders. Treat as at least high severity, and as critical where the hole is in a wheel path of a lane at speeds above about 50 km/h. Response: place cones or drums and a warning sign upstream, shift traffic away when possible, and dispatch a patching crew. Before repair, remove standing water by pumping or sweeping, then clear debris; never place hot mix over water. Use water-tolerant cold-mix or spray-injection as a temporary fill if conditions remain wet, then complete a semi-permanent hot-mix patch with square-cut edges and tack coat at the next dry window. Investigate why water collects (drainage, rutting). Suggested SLA: temporary make-safe within 4 hours, permanent repair within 7 days.",
+    "keywords_en": [
+      "water_filled_pothole",
+      "D40",
+      "water_puddle",
+      "hidden depth",
+      "spray injection",
+      "emergency patching"
+    ],
+    "keywords_ar": [
+      "حفرة ممتلئة بالمياه",
+      "عمق مخفي",
+      "ترقيع طارئ",
+      "حفرة",
+      "تجمع مياه"
+    ]
+  },
+  {
+    "chunk_id": "KB_038",
+    "category": "compound_hazard",
+    "related_classes": [
+      "waterlogged_alligator_crack",
+      "D20",
+      "water_puddle"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "FHWA LTPP Distress Identification Manual (FHWA-RD-03-031) / ASTM D6433 PCI / AASHTO Maintenance Manual",
+    "title": "Waterlogged Alligator Crack: Saturated Base and Rapid Failure",
+    "content": "The waterlogged_alligator_crack class combines D20 fatigue cracking with standing water. The presence of water over D20 indicates that the surface layer is cracked and water is entering the base; saturated base and subgrade lose stiffness, and traffic loads then pump fines through the cracks, accelerating pothole formation within days to weeks. Treat as a structural emergency rather than a surface defect. Response: warn and, if pieces are loose, restrict heavy vehicles and close the affected lane; remove loose material and make safe with temporary patching if potholes have started. Do not seal or overlay. Permanent repair requires drainage correction first (clear inlets, add edge drains, restore cross slope), followed by removal of the saturated base and full-depth patching with compacted aggregate and hot-mix asphalt in dry weather. Inspect weekly until repaired, because deterioration is rapid. Suggested SLA: make-safe within 24 hours and structural repair within 14 days, sooner if potholes appear.",
+    "keywords_en": [
+      "waterlogged_alligator_crack",
+      "D20",
+      "saturated base",
+      "pumping",
+      "full-depth patching",
+      "drainage correction"
+    ],
+    "keywords_ar": [
+      "شرخ جلد التمساح مع مياه",
+      "قاعدة مشبعة",
+      "ضخ الدقائق",
+      "ترقيع بكامل العمق",
+      "تحسين الصرف"
+    ]
+  },
+  {
+    "chunk_id": "KB_039",
+    "category": "compound_hazard",
+    "related_classes": [
+      "manhole",
+      "D20",
+      "D40"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Asphalt Distress Around Manhole: Pavement and Structure Collapse Risk",
+    "content": "Alligator cracking or potholes around a manhole frame indicate settlement or a void below, commonly caused by leaking pipe joints, infiltration eroding the bedding, poor compaction or inadequate collar construction. This combination is a collapse risk, because the pavement can drop into a void without warning, particularly under heavy vehicles. Response: place cones or barricades around the area immediately, close the lane if depression, rocking or open cracks are present, and call the utility owner. Do not patch over the problem. Investigate the void with ground-penetrating radar, probing or CCTV in the pipe. Repair by excavating to sound material, repairing the pipe or structure, backfilling with compacted aggregate or flowable fill, and building a reinforced concrete collar or full-depth asphalt patch with the frame reset flush. Coordinate the utility owner and road authority so both repairs are performed once. Suggested SLA: safeguard within 2 hours; permanent repair within 7 days.",
+    "keywords_en": [
+      "manhole collapse",
+      "void",
+      "D20",
+      "D40",
+      "flowable fill",
+      "utility coordination"
+    ],
+    "keywords_ar": [
+      "انهيار حول البالوعة",
+      "فراغ تحت الرصف",
+      "تعبئة سائلة",
+      "التنسيق مع المرافق",
+      "طوق خرساني"
+    ]
+  },
+  {
+    "chunk_id": "KB_040",
+    "category": "compound_hazard",
+    "related_classes": [
+      "D00",
+      "D10",
+      "D20"
+    ],
+    "severity_tier": "high",
+    "source_standard": "ASTM D6433 PCI / AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+    "title": "Dense Multi-Crack Cluster: damaged_asphalt_pct Above 15 Percent",
+    "content": "When damaged_asphalt_pct exceeds 15 percent of the road area, with multiple D00, D10 and D20 cracks coexisting, local patching is no longer cost-effective. In ASTM D6433, high distress density raises deduct values and lowers the PCI quickly; such sections typically fall into the fair to poor range. Response: assess the cause with section-level condition survey, coring and, where available, deflection testing, to determine whether failure is surface-only or structural. If structural, plan rehabilitation: mill and inlay of 40 to 50 mm with base repair, or full-depth reconstruction for extensive D20. If surface-related, consider mill and overlay or surface treatment. Place interim measures: seal cracks that remain sealable, patch potholes and post warning signs. Do not overlay without removing or treating the fatigued layer, since cracks reflect within 1 to 3 years. Include the section in the capital program and prioritize by traffic volume, road class and safety risk. Suggested status: MODERATE_WARNING to RED_FLAG_CRITICAL depending on D20 and pothole presence.",
+    "keywords_en": [
+      "damaged_asphalt_pct",
+      "crack cluster",
+      "rehabilitation",
+      "mill and inlay",
+      "PCI",
+      "reconstruction"
+    ],
+    "keywords_ar": [
+      "نسبة الأسفلت التالف",
+      "مجموعة شروخ",
+      "إعادة التأهيل",
+      "كشط وإعادة رصف",
+      "إعادة إنشاء"
+    ]
+  },
+  {
+    "chunk_id": "KB_041",
+    "category": "compound_hazard",
+    "related_classes": [
+      "manhole",
+      "damaged_infrastructure",
+      "D40",
+      "D20"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "MUTCD Part 6 Temporary Traffic Control / AASHTO Maintenance Manual",
+    "title": "Night-Time Multi-Hazard: Infrastructure Damage with Road Defects",
+    "content": "At night, drivers see less, depth perception drops, and hazards are detected later. Damaged infrastructure and road defects together (for example, a failed streetlight above a pothole field, or a downed cable near a missing manhole cover) increase the risk sharply. Response requirements follow MUTCD Part 6 for night work: use cones at least 700 mm (28 in) high with retroreflective collars, Type III barricades with warning lamps (flashing or steady burn as appropriate), an illuminated arrow board for lane closures, and advance warning signs with high retroreflectivity. Personnel must wear Class 3 high-visibility garments, and the work area should be lit without glare for oncoming drivers. Secure the highest-consequence hazard first (energized cables or open manholes), then address defects. Reduce the speed limit through the work area where possible, and add a buffer vehicle with an impact attenuator on high-speed roads. Coordinate with the lighting authority for restoration. Suggested SLA: immediate for energized or open-shaft hazards; 4 hours for others.",
+    "keywords_en": [
+      "night-time",
+      "multi-hazard",
+      "retroreflective",
+      "arrow board",
+      "work zone lighting",
+      "Class 3 vest"
+    ],
+    "keywords_ar": [
+      "ليلا",
+      "أخطار متعددة",
+      "عاكس للضوء",
+      "لوحة سهم",
+      "إضاءة منطقة العمل"
+    ]
+  },
+  {
+    "chunk_id": "KB_042",
+    "category": "open_vocab",
+    "related_classes": [
+      "car tire",
+      "fallen tree branch",
+      "sand pile",
+      "stray animal"
+    ],
+    "severity_tier": "high",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control",
+    "title": "Open-Vocabulary Rare Obstacles: Tire, Branch, Sand Pile and Stray Animal",
+    "content": "YOLO-World open-vocabulary detections of car tire, fallen tree branch, sand pile and stray animal arrive with lower confidence than trained classes; verify before dispatch for heavy equipment. Car tire: rigid and heavy, can cause evasive maneuvers; remove with patrol crew. Fallen tree branch: size and rigidity vary; branches thicker than about 100 mm need an equipment crew, and check for associated overhead damage or cables. Sand pile: reduces friction, especially for two-wheelers and braking vehicles, and often points to a drainage or construction source; remove by sweeping and find the source. Stray animal: do not approach; sign, slow traffic and notify animal control or police; animals are unpredictable and cause serious crashes at speed. Priority rises when the object is in the Center Lane and Near Vehicle, on curves or at night. Use cones or a lane shift for objects that cannot be cleared immediately. Log the object type, lane and distance band, confidence, time cleared and any source-control follow-up.",
+    "keywords_en": [
+      "car tire",
+      "fallen tree branch",
+      "sand pile",
+      "stray animal",
+      "YOLO-World",
+      "open-vocabulary"
+    ],
+    "keywords_ar": [
+      "إطار سيارة",
+      "غصن شجرة ساقط",
+      "كومة رمل",
+      "حيوان ضال",
+      "كشف مفتوح المفردات"
+    ]
+  },
+  {
+    "chunk_id": "KB_043",
+    "category": "triage_policy",
+    "related_classes": [
+      "CLEAR_GOOD"
+    ],
+    "severity_tier": "low",
+    "source_standard": "ASTM D6433 PCI / AASHTO Maintenance Manual (project policy adaptation)",
+    "title": "Triage: CLEAR_GOOD (Road Health Index 100)",
+    "content": "CLEAR_GOOD (road_health_index 100) means no detected asphalt defects or street hazards, and no maintenance action beyond routine care. Dispatch: none; no work order is required. Documentation: store the inspection record, imagery reference and RHI as a baseline for deterioration tracking, not as a work item. Re-inspection: follow the routine network cycle, typically every 6 to 12 months for arterials and 12 to 24 months for local roads. Budget: assign to preventive pavement preservation planning (crack seal, fog seal or surface treatments) when sections age, since preservation on good pavement is the most cost-effective spending. Quality check: confirm that detections are not suppressed by glare, shadow or occlusion before declaring a section clear; low image quality should trigger re-capture rather than a clear status. Note that the StreetMind RHI is an operational index and differs from the ASTM D6433 PCI scale, where 86 to 100 is Good; do not cite RHI values as PCI values in reports.",
+    "keywords_en": [
+      "CLEAR_GOOD",
+      "road health index 100",
+      "routine inspection",
+      "preservation planning",
+      "baseline",
+      "no work order"
+    ],
+    "keywords_ar": [
+      "حالة جيدة",
+      "مؤشر صحة الطريق 100",
+      "فحص دوري",
+      "صيانة وقائية",
+      "لا أمر عمل"
+    ]
+  },
+  {
+    "chunk_id": "KB_044",
+    "category": "triage_policy",
+    "related_classes": [
+      "MINOR_ADVISORY"
+    ],
+    "severity_tier": "low",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI (project policy adaptation)",
+    "title": "Triage: MINOR_ADVISORY (Road Health Index 80 to 99)",
+    "content": "MINOR_ADVISORY (road_health_index 80 to 99) indicates low-severity defects, such as isolated D00 or D10 cracks, with minimal safety impact. Dispatch SLA: schedule within 30 days as planned maintenance (priority P4); no emergency response. Typical actions: crack sealing, localized preventive treatment, and addition to the next preservation contract. Documentation: create a planned work order with defect class, length or area, location (lane and distance band), damaged_asphalt_pct, RHI, photographs and recommended treatment. Re-inspection: every 3 months until treated, then 6 months after treatment to confirm the repair. Budget: fund from the routine preventive maintenance allocation; bundling several locations in one crew mobilization lowers unit cost. Escalate to MODERATE_WARNING if width, extent or number of defects grows between inspections, or if the defect lies in a wheel path with signs of D20 beginning. Any detected street hazard (manhole, obstacle, water) overrides this status; see override rules.",
+    "keywords_en": [
+      "MINOR_ADVISORY",
+      "RHI 80-99",
+      "planned maintenance",
+      "30-day SLA",
+      "crack sealing",
+      "P4"
+    ],
+    "keywords_ar": [
+      "تنبيه بسيط",
+      "مؤشر صحة 80-99",
+      "صيانة مخططة",
+      "خلال 30 يوما",
+      "سد الشروخ"
+    ]
+  },
+  {
+    "chunk_id": "KB_045",
+    "category": "triage_policy",
+    "related_classes": [
+      "MODERATE_WARNING"
+    ],
+    "severity_tier": "moderate",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI (project policy adaptation)",
+    "title": "Triage: MODERATE_WARNING (Road Health Index 60 to 79)",
+    "content": "MODERATE_WARNING (road_health_index 60 to 79) indicates moderate distress that affects ride quality or begins to threaten safety, such as moderate cracking, early D20 or isolated potholes without critical location. Dispatch SLA: repair within 7 days (priority P3); make safe earlier if a hazard sits in a wheel path at speed. Typical actions: partial-depth or full-depth patching, crack filling with routing, pothole repair with hot mix, and signage where needed. Documentation: work order with defect class and severity, measured dimensions, location, status, RHI, materials, traffic-control plan and photographs. Re-inspection: 30 days after repair, then 3 months; if no repair is done, re-inspect every 2 weeks. Budget: funded from corrective maintenance, ranked within the queue by traffic volume, road class and location (Center Lane, Near Vehicle ranks higher). Escalate to RED_FLAG_CRITICAL if potholes deepen beyond 50 mm, pumping or loose pieces appear, or the defect is compounded by water.",
+    "keywords_en": [
+      "MODERATE_WARNING",
+      "RHI 60-79",
+      "7-day SLA",
+      "corrective maintenance",
+      "P3",
+      "patching"
+    ],
+    "keywords_ar": [
+      "تحذير متوسط",
+      "مؤشر صحة 60-79",
+      "خلال 7 أيام",
+      "صيانة تصحيحية",
+      "ترقيع"
+    ]
+  },
+  {
+    "chunk_id": "KB_046",
+    "category": "triage_policy",
+    "related_classes": [
+      "RED_FLAG_CRITICAL"
+    ],
+    "severity_tier": "critical",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control (project policy adaptation)",
+    "title": "Triage: RED_FLAG_CRITICAL (Road Health Index Below 60)",
+    "content": "RED_FLAG_CRITICAL (road_health_index below 60) indicates severe or safety-critical conditions: deep or wide potholes, high-severity D20, compound hazards, missing manhole covers, downed cables or large obstacles. Dispatch SLA: make safe within 2 to 4 hours (priority P1) using cones, barricades, lane closure per MUTCD Part 6, and temporary patching; permanent repair within 72 hours, or as soon as dry weather and materials allow. Energized and open-shaft hazards are immediate. Documentation: emergency work order with time of detection, time secured, time repaired, class, location, RHI, damaged_asphalt_pct, traffic control plan, crew, materials and before and after photographs; notify the duty manager. Re-inspection: 24 hours and 7 days after repair, then at 30 days. Budget: emergency funds are released first, and are not subordinated to preventive programs. Record the root cause so that capital rehabilitation planning addresses recurrence. Verify detections quickly, since a false RED_FLAG wastes emergency capacity.",
+    "keywords_en": [
+      "RED_FLAG_CRITICAL",
+      "RHI below 60",
+      "emergency response",
+      "P1",
+      "make safe",
+      "lane closure"
+    ],
+    "keywords_ar": [
+      "علم أحمر حرج",
+      "مؤشر صحة أقل من 60",
+      "استجابة طارئة",
+      "تأمين الموقع",
+      "إغلاق حارة"
+    ]
+  },
+  {
+    "chunk_id": "KB_047",
+    "category": "triage_policy",
+    "related_classes": [
+      "CLEAR_GOOD",
+      "MINOR_ADVISORY",
+      "MODERATE_WARNING",
+      "RED_FLAG_CRITICAL"
+    ],
+    "severity_tier": "all",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI (project policy adaptation)",
+    "title": "Work-Order Documentation Requirements for Detected Defects",
+    "content": "Every dispatched defect needs a traceable work order with consistent fields. Required identification: work-order ID, detection timestamp, image or frame ID, GPS coordinates, road name, direction and chainage. Required condition data: defect class (D00, D10, D20, D40, hazard or compound class), severity tier, road_status, road_health_index, damaged_asphalt_pct, road_coverage_pct, detection confidence, and location (Left, Center or Right Lane; Near Vehicle, Mid-Range or Far Ahead). Required response data: priority (P1 to P4), SLA deadline, assigned crew, traffic-control plan, repair method, materials and quantities, weather and pavement temperature, and compaction or test results where applicable. Required closure data: time secured, time repaired, before and after photographs, and supervisor sign-off. Retain records to analyze recurrence, deterioration and SLA performance. Link compound hazards in one work order to avoid duplicate dispatch. Low-confidence detections need verification status recorded before field dispatch.",
+    "keywords_en": [
+      "work order",
+      "documentation",
+      "SLA deadline",
+      "traffic control plan",
+      "GPS",
+      "closure record"
+    ],
+    "keywords_ar": [
+      "أمر عمل",
+      "التوثيق",
+      "موعد الاستجابة",
+      "خطة المرور",
+      "سجل الإغلاق"
+    ]
+  },
+  {
+    "chunk_id": "KB_048",
+    "category": "triage_policy",
+    "related_classes": [
+      "CLEAR_GOOD",
+      "MINOR_ADVISORY",
+      "MODERATE_WARNING",
+      "RED_FLAG_CRITICAL"
+    ],
+    "severity_tier": "all",
+    "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI (project policy adaptation)",
+    "title": "Follow-Up Re-Inspection Intervals by Road Status",
+    "content": "Re-inspection frequency should scale with risk and deterioration rate. CLEAR_GOOD: routine cycle of 6 to 12 months on arterials, 12 to 24 months on local roads. MINOR_ADVISORY: every 3 months until treated, then 6 months after treatment. MODERATE_WARNING: every 2 weeks until repaired, then 30 days and 3 months after repair. RED_FLAG_CRITICAL: continuous monitoring or daily checks until made safe, then 24 hours, 7 days and 30 days after permanent repair. After heavy rain, storms or flooding, add event-driven inspections for all non-clear sections, as water accelerates damage. Compare successive inspections: if RHI drops by more than about 10 points between cycles, or damaged_asphalt_pct rises noticeably, escalate one status level and shorten the interval. Closure verification: confirm repair edges are sealed, no settlement or raveling, markings restored and traffic control removed. Track failed repairs (those failing within 6 months) separately to review material and workmanship quality.",
+    "keywords_en": [
+      "re-inspection",
+      "inspection interval",
+      "event-driven inspection",
+      "RHI trend",
+      "closure verification",
+      "deterioration"
+    ],
+    "keywords_ar": [
+      "إعادة الفحص",
+      "فترة الفحص",
+      "فحص بعد الحدث",
+      "اتجاه المؤشر",
+      "التحقق من الإغلاق"
+    ]
+  },
+  {
+    "chunk_id": "KB_049",
+    "category": "triage_policy",
+    "related_classes": [
+      "CLEAR_GOOD",
+      "MINOR_ADVISORY",
+      "MODERATE_WARNING",
+      "RED_FLAG_CRITICAL"
+    ],
+    "severity_tier": "all",
+    "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031) (pavement preservation principles)",
+    "title": "Budget Prioritization Framework for Maintenance Queues",
+    "content": "Rank work using a safety-first, then cost-effectiveness logic. Tier 1: immediate safety hazards regardless of cost (missing manhole covers, energized cables, large obstacles, water-filled potholes at speed), funded from the emergency allocation. Tier 2: RED_FLAG_CRITICAL structural defects, ordered by traffic volume, speed and road class. Tier 3: MODERATE_WARNING corrective maintenance, ranked by RHI, lane location and defect growth rate. Tier 4: MINOR_ADVISORY and preservation treatments, grouped geographically to reduce mobilization cost. Pavement preservation guidance consistently shows that timely low-cost treatments at good condition cost several times less than later rehabilitation, so protect the preventive budget from being fully consumed by emergencies. Use a ranking score such as priority = severity weight x traffic exposure x location weight (Center Lane and Near Vehicle highest) / cost, then apply manual overrides for emergency routes, schools and hospitals. Report budget by status category to show the effect of deferral.",
+    "keywords_en": [
+      "budget prioritization",
+      "maintenance queue",
+      "pavement preservation",
+      "emergency funds",
+      "priority score",
+      "cost-effectiveness"
+    ],
+    "keywords_ar": [
+      "أولويات الميزانية",
+      "قائمة الصيانة",
+      "حفظ الرصف",
+      "ميزانية الطوارئ",
+      "الفعالية من حيث التكلفة"
+    ]
+  },
+  {
+    "chunk_id": "KB_050",
+    "category": "triage_policy",
+    "related_classes": [
+      "CLEAR_GOOD",
+      "MINOR_ADVISORY",
+      "MODERATE_WARNING",
+      "RED_FLAG_CRITICAL"
+    ],
+    "severity_tier": "all",
+    "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control (project policy adaptation)",
+    "title": "Escalation Overrides and Location Modifiers for Road Status",
+    "content": "The road_health_index summarizes pavement condition but must not mask isolated critical hazards. Override rule: any of the following forces RED_FLAG_CRITICAL regardless of RHI: missing manhole cover, downed or hanging cable, water_filled_pothole or waterlogged_alligator_crack, a large obstacle in the lane, high-severity D20 with loose pieces, or a pothole deeper than 50 mm. Location modifiers: hazards in the Center or ego lane at Near Vehicle distance receive the highest urgency; Mid-Range one level lower; Far Ahead monitored but still dispatched if critical. Multiple distinct hazards within a short segment escalate the status by one tier. Low-confidence detections (including open-vocabulary classes) route to human verification before field dispatch, but a precautionary warning may be issued meanwhile. Note that the RHI and ASTM D6433 PCI are different scales; PCI bands are 86 to 100 Good, 71 to 85 Satisfactory, 56 to 70 Fair, 41 to 55 Poor, 26 to 40 Very Poor, 11 to 25 Serious, 0 to 10 Failed.",
+    "keywords_en": [
+      "escalation override",
+      "location modifier",
+      "status override",
+      "human verification",
+      "PCI scale",
+      "RED_FLAG_CRITICAL"
+    ],
+    "keywords_ar": [
+      "قواعد التصعيد",
+      "معدل الموقع",
+      "تجاوز الحالة",
+      "تحقق بشري",
+      "مقياس PCI"
+    ]
+  }
+]

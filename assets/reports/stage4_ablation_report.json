@@ -1,0 +1,93 @@
+{
+  "audit_batch_size": 100,
+  "ablation_table": [
+    {
+      "Configuration": "A: RDD Only (Baseline)",
+      "Asphalt Dets": 85,
+      "Hazard Dets": 0,
+      "OV Dets": 0,
+      "Total Findings": 85,
+      "BG Filtered": 0,
+      "Conflicts Resolved": 0,
+      "Remaining Overlaps": 0,
+      "Compound Links": 0,
+      "Mean Damaged %": 9.27,
+      "Mean Latency (ms)": 34.4
+    },
+    {
+      "Configuration": "B: Naive Merge (RDD + Hazards)",
+      "Asphalt Dets": 85,
+      "Hazard Dets": 65,
+      "OV Dets": 0,
+      "Total Findings": 150,
+      "BG Filtered": 0,
+      "Conflicts Resolved": 0,
+      "Remaining Overlaps": 8,
+      "Compound Links": 0,
+      "Mean Damaged %": 9.27,
+      "Mean Latency (ms)": 46.1
+    },
+    {
+      "Configuration": "C: +SegFormer +Arbitration",
+      "Asphalt Dets": 83,
+      "Hazard Dets": 47,
+      "OV Dets": 0,
+      "Total Findings": 130,
+      "BG Filtered": 14,
+      "Conflicts Resolved": 6,
+      "Remaining Overlaps": 2,
+      "Compound Links": 0,
+      "Mean Damaged %": 14.3,
+      "Mean Latency (ms)": 117.2
+    },
+    {
+      "Configuration": "D: Full StreetMind V3 (+SAM +OV)",
+      "Asphalt Dets": 83,
+      "Hazard Dets": 47,
+      "OV Dets": 0,
+      "Total Findings": 130,
+      "BG Filtered": 15,
+      "Conflicts Resolved": 7,
+      "Remaining Overlaps": 2,
+      "Compound Links": 0,
+      "Mean Damaged %": 9.99,
+      "Mean Latency (ms)": 170.6
+    }
+  ],
+  "component_contributions": [
+    {
+      "Module": "SegFormer-B2 (Road Masking)",
+      "Measured Contribution on 100-Image Audit": "Filtered 15 background false positives across all detectors (Asphalt Mode: 94/100 | Close-Up Fallback: 6/100)",
+      "Latency Cost": "+71.1 ms/img"
+    },
+    {
+      "Module": "3-Tier Semantic Arbitration",
+      "Measured Contribution on 100-Image Audit": "Resolved 7 cross-model collisions (Naive overlaps: 8 -> V3: 2); linked 0 compound hazards",
+      "Latency Cost": "< 1 ms/img"
+    },
+    {
+      "Module": "MobileSAM (Pixel Masks)",
+      "Measured Contribution on 100-Image Audit": "Reduced overestimated bounding-box damage area from 34.06% to 23.78% (30.2% noise reduction across 42 asphalt-defect images)",
+      "Latency Cost": "+53.4 ms/img (with YOLO-World)"
+    },
+    {
+      "Module": "YOLO-World v2 (Open-Vocab)",
+      "Measured Contribution on 100-Image Audit": "Kept 0 rare road obstacles | Filtered 1 off-road | Suppressed 1 closed-set duplicates via Tier-3 arbitration",
+      "Latency Cost": "Included in Full V3"
+    }
+  ],
+  "arbitration_rules_triggered": {
+    "obstacle_over_asphalt": 1,
+    "high_conf_asphalt_over_manhole": 1,
+    "asphalt_over_obstacle": 2,
+    "manhole_over_asphalt": 1,
+    "generic_iou_asphalt_wins": 1
+  },
+  "compound_hazards_linked": {},
+  "sam_area_stats": {
+    "evaluated_asphalt_images": 42,
+    "mean_box_damaged_pct": 34.055,
+    "mean_sam_damaged_pct": 23.779,
+    "area_overestimation_reduction_pct": 30.17
+  }
+}

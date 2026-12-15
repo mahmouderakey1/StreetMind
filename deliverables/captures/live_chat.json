@@ -1,0 +1,112 @@
+{
+  "answer": "### Engineering Assessment\n\nBased on the provided context, the fastest response and repair is required for **asphalt distress (such as alligator cracking or potholes) around a manhole frame**, which represents an imminent structural and pavement collapse risk where pavement can drop into an underlying void without warning under traffic [KB_039]. \n\n* **Response SLAs & Severity:** Asphalt distress around a manhole requires immediate safeguarding within 2 hours, temporary lane closure if depression or rocking occurs, and permanent repair within 7 days [KB_039]. This is faster than standard moderate defects (7-day repair without the 2-hour emergency safeguard) [KB_045] and minor defects (30-day scheduled maintenance) [KB_044].\n* **Applicable Standards:**\n  * **Temporary Traffic Control and Investigation:** MUTCD Part 6 Temporary Traffic Control, AASHTO Maintenance Manual, and ASTM D6433 PCI [KB_039].\n  * **Permanent Frame Remediation and Castings:** AASHTO M 306 for traffic-load rated heavy-duty replacement castings, along with AASHTO Maintenance Manual / ASTM D6433 PCI specifications for frame adjustments, resetting tolerances (flush within approximately 6 mm), lift placement, and utility coordination [KB_019].\n\n*(Note: Specific inspection data/facts for a particular roadway site were not supplied in the prompt; therefore, this prioritization evaluates the relative severity and fastest required response timelines among the provided defect classes [KB_039, KB_044, KB_045]).*\n\n---\n\n### Recommended Field Actions\n\n1. **Immediate Safeguarding (SLA: < 2 hours):** Place cones or barricades immediately around the manhole perimeter [KB_039]. If depression, open cracks, or frame rocking under load are observed, close the lane entirely to prevent catastrophic collapse under heavy vehicles [KB_039].\n2. **Subsurface Investigation (Do Not Patch Over):** Prohibit simple surface patching [KB_039]. Coordinate with the utility asset owner and inspect for voids or eroded bedding using ground-penetrating radar (GPR), mechanical probing, or closed-circuit television (CCTV) inside the underlying pipe [KB_019, KB_039].\n3. **Excavation and Structural Repair:** Excavate down to sound material, repair leaking pipe joints or defective structures, and backfill using properly compacted aggregate or flowable fill [KB_039].\n4. **Frame Reset and Collar Construction:** \n   * Rebuild the adjusting rings or collar, seating the frame securely on mortar or polymer concrete to eliminate rocking under traffic loads [KB_019].\n   * If casting replacement is required, install an AASHTO M 306 heavy-duty traffic-rated casting [KB_019].\n   * Reconstruct the surface using a reinforced concrete collar or full-depth hot-mix asphalt placed in lifts with tack-coated joints, ensuring the finished frame sits flush (within about 6 mm) with surrounding pavement graded to avoid ponding [KB_019, KB_039].\n5. **Closeout and Asset Tracking:** Complete permanent repairs within 7 days, verify stability under load, and update the municipal asset register [KB_019, KB_039].\n\n---\n\n**References:** [KB_019], [KB_039], [KB_044], [KB_045]",
+  "lang": "en",
+  "backend": "Gemini (gemini-3.8-flash)",
+  "is_llm": true,
+  "fallback_reason": null,
+  "retrieved_chunks": [
+    {
+      "chunk_id": "KB_035",
+      "title": "Damaged Infrastructure Permanent Repair Standards",
+      "category": "street_hazard",
+      "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+      "related_classes": [
+        "damaged_infrastructure"
+      ],
+      "severity_tier": "moderate",
+      "rrf_score": 0.015897,
+      "bm25_rank": 6,
+      "dense_rank": 1,
+      "content": "Permanent repairs must meet the design standards of the asset owner. Poles: replace damaged or leaning poles with equivalent or improved structures; on roadsides, use breakaway or frangible bases where required by AASHTO roadside design guidance, and restore foundations. Luminaires and cables: repair or replace by the utility using approved materials, test circuits and verify clearances above the carriageway. Guardrail: restore post spacing (commonly 1.9 m for W-beam systems), rail height, splice bolts and approved end terminals, and replace deformed components rather than straightening them. Signs and signals: reinstall with the correct mounting height, retroreflective sheeting and legible messages. Repair foundation erosion by compacting backfill and addressing drainage. Document the standard used, materials, completion date and test results; update the asset register. For recurring vehicle strikes at the same location, evaluate relocation, shielding or a crash cushion to reduce the severity.",
+      "content_preview": "Permanent repairs must meet the design standards of the asset owner. Poles: replace damaged or leaning poles with equivalent or improved structures; on roadsides, use breakaway or frangible bases where required by AASHTO roadside design guidance, and restore foundations. Luminaires and cables: repair or replace by the ..."
+    },
+    {
+      "chunk_id": "KB_044",
+      "title": "Triage: MINOR_ADVISORY (Road Health Index 80 to 99)",
+      "category": "triage_policy",
+      "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI (project policy adaptation)",
+      "related_classes": [
+        "MINOR_ADVISORY"
+      ],
+      "severity_tier": "low",
+      "rrf_score": 0.015345,
+      "bm25_rank": 7,
+      "dense_rank": 4,
+      "content": "MINOR_ADVISORY (road_health_index 80 to 99) indicates low-severity defects, such as isolated D00 or D10 cracks, with minimal safety impact. Dispatch SLA: schedule within 30 days as planned maintenance (priority P4); no emergency response. Typical actions: crack sealing, localized preventive treatment, and addition to the next preservation contract. Documentation: create a planned work order with defect class, length or area, location (lane and distance band), damaged_asphalt_pct, RHI, photographs and recommended treatment. Re-inspection: every 3 months until treated, then 6 months after treatment to confirm the repair. Budget: fund from the routine preventive maintenance allocation; bundling several locations in one crew mobilization lowers unit cost. Escalate to MODERATE_WARNING if width, extent or number of defects grows between inspections, or if the defect lies in a wheel path with signs of D20 beginning. Any detected street hazard (manhole, obstacle, water) overrides this status; see override rules.",
+      "content_preview": "MINOR_ADVISORY (road_health_index 80 to 99) indicates low-severity defects, such as isolated D00 or D10 cracks, with minimal safety impact. Dispatch SLA: schedule within 30 days as planned maintenance (priority P4); no emergency response. Typical actions: crack sealing, localized preventive treatment, and addition to t..."
+    },
+    {
+      "chunk_id": "KB_045",
+      "title": "Triage: MODERATE_WARNING (Road Health Index 60 to 79)",
+      "category": "triage_policy",
+      "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI (project policy adaptation)",
+      "related_classes": [
+        "MODERATE_WARNING"
+      ],
+      "severity_tier": "moderate",
+      "rrf_score": 0.015233,
+      "bm25_rank": 12,
+      "dense_rank": 2,
+      "content": "MODERATE_WARNING (road_health_index 60 to 79) indicates moderate distress that affects ride quality or begins to threaten safety, such as moderate cracking, early D20 or isolated potholes without critical location. Dispatch SLA: repair within 7 days (priority P3); make safe earlier if a hazard sits in a wheel path at speed. Typical actions: partial-depth or full-depth patching, crack filling with routing, pothole repair with hot mix, and signage where needed. Documentation: work order with defect class and severity, measured dimensions, location, status, RHI, materials, traffic-control plan and photographs. Re-inspection: 30 days after repair, then 3 months; if no repair is done, re-inspect every 2 weeks. Budget: funded from corrective maintenance, ranked within the queue by traffic volume, road class and location (Center Lane, Near Vehicle ranks higher). Escalate to RED_FLAG_CRITICAL if potholes deepen beyond 50 mm, pumping or loose pieces appear, or the defect is compounded by water.",
+      "content_preview": "MODERATE_WARNING (road_health_index 60 to 79) indicates moderate distress that affects ride quality or begins to threaten safety, such as moderate cracking, early D20 or isolated potholes without critical location. Dispatch SLA: repair within 7 days (priority P3); make safe earlier if a hazard sits in a wheel path at s..."
+    },
+    {
+      "chunk_id": "KB_039",
+      "title": "Asphalt Distress Around Manhole: Pavement and Structure Collapse Risk",
+      "category": "compound_hazard",
+      "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI / MUTCD Part 6 Temporary Traffic Control",
+      "related_classes": [
+        "manhole",
+        "D20",
+        "D40"
+      ],
+      "severity_tier": "critical",
+      "rrf_score": 0.01467,
+      "bm25_rank": 10,
+      "dense_rank": 7,
+      "content": "Alligator cracking or potholes around a manhole frame indicate settlement or a void below, commonly caused by leaking pipe joints, infiltration eroding the bedding, poor compaction or inadequate collar construction. This combination is a collapse risk, because the pavement can drop into a void without warning, particularly under heavy vehicles. Response: place cones or barricades around the area immediately, close the lane if depression, rocking or open cracks are present, and call the utility owner. Do not patch over the problem. Investigate the void with ground-penetrating radar, probing or CCTV in the pipe. Repair by excavating to sound material, repairing the pipe or structure, backfilling with compacted aggregate or flowable fill, and building a reinforced concrete collar or full-depth asphalt patch with the frame reset flush. Coordinate the utility owner and road authority so both repairs are performed once. Suggested SLA: safeguard within 2 hours; permanent repair within 7 days.",
+      "content_preview": "Alligator cracking or potholes around a manhole frame indicate settlement or a void below, commonly caused by leaking pipe joints, infiltration eroding the bedding, poor compaction or inadequate collar construction. This combination is a collapse risk, because the pavement can drop into a void without warning, particul..."
+    },
+    {
+      "chunk_id": "KB_019",
+      "title": "Manhole Permanent Remediation and Frame Adjustment",
+      "category": "street_hazard",
+      "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI",
+      "related_classes": [
+        "manhole"
+      ],
+      "severity_tier": "moderate",
+      "rrf_score": 0.014524,
+      "bm25_rank": 20,
+      "dense_rank": 3,
+      "content": "Permanent remediation depends on the defect. Missing cover: install a replacement casting rated for traffic loading (AASHTO M 306 heavy-duty castings) with a seated frame; consider anti-theft locking or composite covers where theft recurs. Sunken or raised frame: cut the pavement around the frame in a square or circular section, remove the frame, rebuild the adjusting rings or collar, reset the frame on mortar or polymer concrete, then backfill and compact. Place hot-mix asphalt in lifts with a tack-coated joint, or use a concrete collar where traffic is heavy. Finish with the frame flush with the finished surface, usually within about 6 mm, with the pavement slightly higher around the frame to avoid ponding. Coordinate the frame adjustment before any resurfacing, never after. If void or infiltration is suspected beneath the frame, investigate the pipe and bedding first, using ground-penetrating radar or CCTV where available. After repair, verify no rocking under load and update the asset register.",
+      "content_preview": "Permanent remediation depends on the defect. Missing cover: install a replacement casting rated for traffic loading (AASHTO M 306 heavy-duty castings) with a seated frame; consider anti-theft locking or composite covers where theft recurs. Sunken or raised frame: cut the pavement around the frame in a square or circula..."
+    }
+  ],
+  "retrieval_backend": "Fine-Tuned Hybrid RAG (BM25 + FT Dense RRF)",
+  "citations": [
+    "KB_039",
+    "KB_045",
+    "KB_044",
+    "KB_019"
+  ],
+  "groundedness": {
+    "citations": [
+      "KB_039",
+      "KB_045",
+      "KB_044",
+      "KB_019"
+    ],
+    "valid_citations": [
+      "KB_039",
+      "KB_045",
+      "KB_044",
+      "KB_019"
+    ],
+    "hallucinated_citations": [],
+    "hallucinated_count": 0,
+    "groundedness_pct": 100.0,
+    "entity_coverage": 1.0
+  },
+  "generation_time_s": 16.15
+}

@@ -1,0 +1,1572 @@
+[
+  {
+    "image_name": "Japan_011071.jpg",
+    "road_status": "RED_FLAG_CRITICAL",
+    "road_health_index": 49.1,
+    "severity_breakdown": {
+      "total_severity": 5.99,
+      "asphalt_severity": 5.99,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 34.57,
+    "damaged_asphalt_pct": 10.425,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 1,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {
+      "D40": 1
+    },
+    "hazard_summary": {},
+    "asphalt_defects": [
+      {
+        "damage_code": "D40",
+        "damage_name": "Pothole",
+        "confidence": 0.641,
+        "location": "Left Lane (Near Vehicle)",
+        "road_area_pct": 10.425,
+        "bbox_xyxy": [
+          4.6,
+          345.0,
+          279.7,
+          600.0
+        ]
+      }
+    ],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 186.5,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "United_States_000877.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 91.0,
+    "severity_breakdown": {
+      "total_severity": 1.06,
+      "asphalt_severity": 1.06,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 31.99,
+    "damaged_asphalt_pct": 1.008,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 1,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {
+      "D10": 1
+    },
+    "hazard_summary": {},
+    "asphalt_defects": [
+      {
+        "damage_code": "D10",
+        "damage_name": "Transverse Crack",
+        "confidence": 0.561,
+        "location": "Center Lane (Near Vehicle)",
+        "road_area_pct": 1.008,
+        "bbox_xyxy": [
+          189.5,
+          459.0,
+          616.0,
+          504.1
+        ]
+      }
+    ],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 185.7,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "India_000423.jpg",
+    "road_status": "CLEAR_GOOD",
+    "road_health_index": 100.0,
+    "severity_breakdown": {
+      "total_severity": 0.0,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 28.72,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 0
+    },
+    "defect_summary": {},
+    "hazard_summary": {},
+    "asphalt_defects": [],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 123.7,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "speed_bump_00182.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 90.6,
+    "severity_breakdown": {
+      "total_severity": 1.11,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 1.11,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 52.81,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "speed_bump": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "speed_bump",
+        "display_name": "Speed Bump",
+        "confidence": 0.806,
+        "location": "Right Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          114.4,
+          171.3,
+          311.8,
+          261.9
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 116.3,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "extra_hazard_00600.jpg",
+    "road_status": "CLEAR_GOOD",
+    "road_health_index": 100.0,
+    "severity_breakdown": {
+      "total_severity": 0.0,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 18.14,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 0
+    },
+    "defect_summary": {},
+    "hazard_summary": {},
+    "asphalt_defects": [],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 110.8,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "manhole_00303.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 80.3,
+    "severity_breakdown": {
+      "total_severity": 2.32,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.32,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 53.25,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "manhole": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "manhole",
+        "display_name": "Manhole Hazard",
+        "confidence": 0.916,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          18.3,
+          1.2,
+          640.0,
+          636.6
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 120.4,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "India_009294.jpg",
+    "road_status": "RED_FLAG_CRITICAL",
+    "road_health_index": 47.0,
+    "severity_breakdown": {
+      "total_severity": 6.24,
+      "asphalt_severity": 6.24,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 76.57,
+    "damaged_asphalt_pct": 41.486,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 1,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {
+      "D20": 1
+    },
+    "hazard_summary": {},
+    "asphalt_defects": [
+      {
+        "damage_code": "D20",
+        "damage_name": "Alligator Crack",
+        "confidence": 0.703,
+        "location": "Center Lane (Near Vehicle)",
+        "road_area_pct": 41.486,
+        "bbox_xyxy": [
+          18.8,
+          231.3,
+          719.5,
+          710.7
+        ]
+      }
+    ],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 243.4,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "India_003595.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 81.6,
+    "severity_breakdown": {
+      "total_severity": 2.16,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.16,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 36.91,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "manhole": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "manhole",
+        "display_name": "Manhole Hazard",
+        "confidence": 0.748,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          16.7,
+          615.7,
+          720.0,
+          720.0
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 167.5,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "India_000864.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 85.0,
+    "severity_breakdown": {
+      "total_severity": 1.76,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 1.76,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 42.25,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "manhole": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "manhole",
+        "display_name": "Manhole Hazard",
+        "confidence": 0.329,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          110.4,
+          628.2,
+          719.5,
+          720.0
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 160.6,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "Norway_006481.jpg",
+    "road_status": "CLEAR_GOOD",
+    "road_health_index": 100.0,
+    "severity_breakdown": {
+      "total_severity": 0.0,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 23.37,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 0
+    },
+    "defect_summary": {},
+    "hazard_summary": {},
+    "asphalt_defects": [],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 449.2,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "Czech_003488.jpg",
+    "road_status": "MODERATE_WARNING",
+    "road_health_index": 72.0,
+    "severity_breakdown": {
+      "total_severity": 3.29,
+      "asphalt_severity": 1.19,
+      "hazard_severity": 2.09,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 30.21,
+    "damaged_asphalt_pct": 4.709,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 1,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 2
+    },
+    "defect_summary": {
+      "D10": 1
+    },
+    "hazard_summary": {
+      "manhole": 1
+    },
+    "asphalt_defects": [
+      {
+        "damage_code": "D10",
+        "damage_name": "Transverse Crack",
+        "confidence": 0.278,
+        "location": "Left Lane (Near Vehicle)",
+        "road_area_pct": 4.709,
+        "bbox_xyxy": [
+          2.2,
+          441.7,
+          276.9,
+          471.8
+        ]
+      }
+    ],
+    "street_hazards": [
+      {
+        "hazard_type": "manhole",
+        "display_name": "Manhole Hazard",
+        "confidence": 0.681,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          0.0,
+          522.3,
+          588.6,
+          600.0
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 246.7,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "United_States_000985.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 93.2,
+    "severity_breakdown": {
+      "total_severity": 0.8,
+      "asphalt_severity": 0.8,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 44.66,
+    "damaged_asphalt_pct": 0.465,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 1,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {
+      "D00": 1
+    },
+    "hazard_summary": {},
+    "asphalt_defects": [
+      {
+        "damage_code": "D00",
+        "damage_name": "Longitudinal Crack",
+        "confidence": 0.475,
+        "location": "Center Lane (Near Vehicle)",
+        "road_area_pct": 0.465,
+        "bbox_xyxy": [
+          260.5,
+          434.9,
+          287.8,
+          560.1
+        ]
+      }
+    ],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 234.7,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "Norway_000041.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 80.5,
+    "severity_breakdown": {
+      "total_severity": 2.3,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.3,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 34.17,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "road_obstacle": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "road_obstacle",
+        "display_name": "Road Obstacle",
+        "confidence": 0.417,
+        "location": "Left Lane (Mid-Range)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          857.6,
+          1029.3,
+          1020.9,
+          1146.1
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 471.5,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "China_MotorBike_001792.jpg",
+    "road_status": "MODERATE_WARNING",
+    "road_health_index": 75.1,
+    "severity_breakdown": {
+      "total_severity": 2.93,
+      "asphalt_severity": 2.93,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 99.57,
+    "damaged_asphalt_pct": 5.24,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 3,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 3
+    },
+    "defect_summary": {
+      "D00": 2,
+      "D10": 1
+    },
+    "hazard_summary": {},
+    "asphalt_defects": [
+      {
+        "damage_code": "D00",
+        "damage_name": "Longitudinal Crack",
+        "confidence": 0.648,
+        "location": "Left Lane (Near Vehicle)",
+        "road_area_pct": 1.494,
+        "bbox_xyxy": [
+          85.2,
+          249.7,
+          121.6,
+          452.4
+        ]
+      },
+      {
+        "damage_code": "D00",
+        "damage_name": "Longitudinal Crack",
+        "confidence": 0.566,
+        "location": "Right Lane (Far Ahead)",
+        "road_area_pct": 3.501,
+        "bbox_xyxy": [
+          422.8,
+          0.0,
+          511.6,
+          207.8
+        ]
+      },
+      {
+        "damage_code": "D10",
+        "damage_name": "Transverse Crack",
+        "confidence": 0.355,
+        "location": "Left Lane (Mid-Range)",
+        "road_area_pct": 0.267,
+        "bbox_xyxy": [
+          4.3,
+          301.5,
+          218.4,
+          332.0
+        ]
+      }
+    ],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 255.0,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "China_MotorBike_001683.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 85.0,
+    "severity_breakdown": {
+      "total_severity": 1.76,
+      "asphalt_severity": 1.76,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 99.96,
+    "damaged_asphalt_pct": 2.658,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 2,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 2
+    },
+    "defect_summary": {
+      "D00": 2
+    },
+    "hazard_summary": {},
+    "asphalt_defects": [
+      {
+        "damage_code": "D00",
+        "damage_name": "Longitudinal Crack",
+        "confidence": 0.608,
+        "location": "Center Lane (Near Vehicle)",
+        "road_area_pct": 2.657,
+        "bbox_xyxy": [
+          183.2,
+          103.0,
+          223.6,
+          512.0
+        ]
+      },
+      {
+        "damage_code": "D00",
+        "damage_name": "Longitudinal Crack",
+        "confidence": 0.266,
+        "location": "Center Lane (Near Vehicle)",
+        "road_area_pct": 0.792,
+        "bbox_xyxy": [
+          189.2,
+          271.5,
+          225.4,
+          512.0
+        ]
+      }
+    ],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 253.3,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "India_000302.jpg",
+    "road_status": "RED_FLAG_CRITICAL",
+    "road_health_index": 48.0,
+    "severity_breakdown": {
+      "total_severity": 6.12,
+      "asphalt_severity": 6.12,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 36.06,
+    "damaged_asphalt_pct": 26.668,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 1,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {
+      "D20": 1
+    },
+    "hazard_summary": {},
+    "asphalt_defects": [
+      {
+        "damage_code": "D20",
+        "damage_name": "Alligator Crack",
+        "confidence": 0.666,
+        "location": "Right Lane (Near Vehicle)",
+        "road_area_pct": 26.668,
+        "bbox_xyxy": [
+          300.0,
+          559.4,
+          707.8,
+          719.9
+        ]
+      }
+    ],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 237.5,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "India_008973.jpg",
+    "road_status": "RED_FLAG_CRITICAL",
+    "road_health_index": 59.4,
+    "severity_breakdown": {
+      "total_severity": 4.78,
+      "asphalt_severity": 2.87,
+      "hazard_severity": 1.91,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 16.62,
+    "damaged_asphalt_pct": 0.911,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 1,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 2
+    },
+    "defect_summary": {
+      "D40": 1
+    },
+    "hazard_summary": {
+      "damaged_infrastructure": 1
+    },
+    "asphalt_defects": [
+      {
+        "damage_code": "D40",
+        "damage_name": "Pothole",
+        "confidence": 0.45,
+        "location": "Right Lane (Near Vehicle)",
+        "road_area_pct": 0.911,
+        "bbox_xyxy": [
+          438.2,
+          638.2,
+          552.6,
+          708.2
+        ]
+      }
+    ],
+    "street_hazards": [
+      {
+        "hazard_type": "damaged_infrastructure",
+        "display_name": "Damaged Infrastructure",
+        "confidence": 0.335,
+        "location": "Left Lane (Near Vehicle)",
+        "context_rule": "curb_sidewalk_exempt",
+        "bbox_xyxy": [
+          60.1,
+          319.2,
+          160.0,
+          590.7
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 242.2,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "Japan_000038.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 82.2,
+    "severity_breakdown": {
+      "total_severity": 2.1,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.1,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 32.05,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "manhole": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "manhole",
+        "display_name": "Manhole Hazard",
+        "confidence": 0.691,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          0.0,
+          501.5,
+          600.0,
+          600.0
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 157.2,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "Norway_004427.jpg",
+    "road_status": "RED_FLAG_CRITICAL",
+    "road_health_index": 57.2,
+    "severity_breakdown": {
+      "total_severity": 5.04,
+      "asphalt_severity": 3.0,
+      "hazard_severity": 2.04,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 30.13,
+    "damaged_asphalt_pct": 9.203,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 3,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 4
+    },
+    "defect_summary": {
+      "D00": 3
+    },
+    "hazard_summary": {
+      "damaged_infrastructure": 1
+    },
+    "asphalt_defects": [
+      {
+        "damage_code": "D00",
+        "damage_name": "Longitudinal Crack",
+        "confidence": 0.527,
+        "location": "Left Lane (Near Vehicle)",
+        "road_area_pct": 8.277,
+        "bbox_xyxy": [
+          141.7,
+          1535.8,
+          700.9,
+          1935.3
+        ]
+      },
+      {
+        "damage_code": "D00",
+        "damage_name": "Longitudinal Crack",
+        "confidence": 0.411,
+        "location": "Left Lane (Near Vehicle)",
+        "road_area_pct": 0.441,
+        "bbox_xyxy": [
+          152.0,
+          1750.5,
+          333.2,
+          1930.0
+        ]
+      },
+      {
+        "damage_code": "D00",
+        "damage_name": "Longitudinal Crack",
+        "confidence": 0.395,
+        "location": "Left Lane (Near Vehicle)",
+        "road_area_pct": 0.926,
+        "bbox_xyxy": [
+          2.6,
+          1337.2,
+          692.0,
+          1682.3
+        ]
+      }
+    ],
+    "street_hazards": [
+      {
+        "hazard_type": "damaged_infrastructure",
+        "display_name": "Damaged Infrastructure",
+        "confidence": 0.464,
+        "location": "Right Lane (Near Vehicle)",
+        "context_rule": "curb_sidewalk_exempt",
+        "bbox_xyxy": [
+          1444.8,
+          871.5,
+          3636.1,
+          1959.6
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 596.1,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "United_States_001649.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 82.4,
+    "severity_breakdown": {
+      "total_severity": 2.07,
+      "asphalt_severity": 2.07,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 28.93,
+    "damaged_asphalt_pct": 4.11,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 2,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 2
+    },
+    "defect_summary": {
+      "D00": 1,
+      "D10": 1
+    },
+    "hazard_summary": {},
+    "asphalt_defects": [
+      {
+        "damage_code": "D00",
+        "damage_name": "Longitudinal Crack",
+        "confidence": 0.633,
+        "location": "Left Lane (Near Vehicle)",
+        "road_area_pct": 2.838,
+        "bbox_xyxy": [
+          34.5,
+          384.6,
+          174.5,
+          619.9
+        ]
+      },
+      {
+        "damage_code": "D10",
+        "damage_name": "Transverse Crack",
+        "confidence": 0.417,
+        "location": "Center Lane (Near Vehicle)",
+        "road_area_pct": 1.272,
+        "bbox_xyxy": [
+          266.8,
+          444.9,
+          357.7,
+          470.2
+        ]
+      }
+    ],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 246.2,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "China_MotorBike_001460.jpg",
+    "road_status": "RED_FLAG_CRITICAL",
+    "road_health_index": 13.2,
+    "severity_breakdown": {
+      "total_severity": 10.21,
+      "asphalt_severity": 10.21,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 82.21,
+    "damaged_asphalt_pct": 59.926,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 2,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 2
+    },
+    "defect_summary": {
+      "D40": 1,
+      "D20": 1
+    },
+    "hazard_summary": {},
+    "asphalt_defects": [
+      {
+        "damage_code": "D40",
+        "damage_name": "Pothole",
+        "confidence": 0.592,
+        "location": "Center Lane (Near Vehicle)",
+        "road_area_pct": 59.844,
+        "bbox_xyxy": [
+          0.0,
+          124.0,
+          512.0,
+          497.0
+        ]
+      },
+      {
+        "damage_code": "D20",
+        "damage_name": "Alligator Crack",
+        "confidence": 0.279,
+        "location": "Left Lane (Far Ahead)",
+        "road_area_pct": 0.082,
+        "bbox_xyxy": [
+          109.5,
+          90.6,
+          137.3,
+          111.5
+        ]
+      }
+    ],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 238.1,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "extra_hazard_00726.jpg",
+    "road_status": "MODERATE_WARNING",
+    "road_health_index": 78.5,
+    "severity_breakdown": {
+      "total_severity": 2.53,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.53,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 9.12,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "damaged_infrastructure": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "damaged_infrastructure",
+        "display_name": "Damaged Infrastructure",
+        "confidence": 0.935,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "curb_sidewalk_exempt",
+        "bbox_xyxy": [
+          60.0,
+          17.9,
+          433.6,
+          640.0
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 264.7,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "water_00055.jpg",
+    "road_status": "CLEAR_GOOD",
+    "road_health_index": 100.0,
+    "severity_breakdown": {
+      "total_severity": 0.0,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 0.0,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 5.79,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 0,
+      "open_vocab_obstacles": 0,
+      "total_findings": 0
+    },
+    "defect_summary": {},
+    "hazard_summary": {},
+    "asphalt_defects": [],
+    "street_hazards": [],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 313.7,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "manhole_00285.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 80.2,
+    "severity_breakdown": {
+      "total_severity": 2.33,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.33,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 9.06,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "manhole": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "manhole",
+        "display_name": "Manhole Hazard",
+        "confidence": 0.924,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          0.0,
+          0.9,
+          639.7,
+          639.7
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 271.6,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "extra_hazard_00770.jpg",
+    "road_status": "RED_FLAG_CRITICAL",
+    "road_health_index": 12.1,
+    "severity_breakdown": {
+      "total_severity": 10.34,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 10.34,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 45.33,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 4,
+      "open_vocab_obstacles": 0,
+      "total_findings": 4
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "road_obstacle": 4
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "road_obstacle",
+        "display_name": "Road Obstacle",
+        "confidence": 0.857,
+        "location": "Right Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          399.8,
+          457.5,
+          512.0,
+          549.0
+        ]
+      },
+      {
+        "hazard_type": "road_obstacle",
+        "display_name": "Road Obstacle",
+        "confidence": 0.729,
+        "location": "Left Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          57.1,
+          423.7,
+          281.4,
+          483.8
+        ]
+      },
+      {
+        "hazard_type": "road_obstacle",
+        "display_name": "Road Obstacle",
+        "confidence": 0.55,
+        "location": "Left Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          73.7,
+          522.4,
+          98.7,
+          568.5
+        ]
+      },
+      {
+        "hazard_type": "road_obstacle",
+        "display_name": "Road Obstacle",
+        "confidence": 0.478,
+        "location": "Center Lane (Mid-Range)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          257.5,
+          197.5,
+          464.8,
+          396.8
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 274.5,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "manhole_00373.jpg",
+    "road_status": "MODERATE_WARNING",
+    "road_health_index": 79.9,
+    "severity_breakdown": {
+      "total_severity": 2.36,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.36,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 14.12,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "manhole": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "manhole",
+        "display_name": "Manhole Hazard",
+        "confidence": 0.956,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          160.8,
+          194.9,
+          454.8,
+          494.6
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 251.9,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "extra_hazard_00888.jpg",
+    "road_status": "MODERATE_WARNING",
+    "road_health_index": 78.1,
+    "severity_breakdown": {
+      "total_severity": 2.58,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.58,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 0.0,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "Fallback_CloseUp",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "road_obstacle": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "road_obstacle",
+        "display_name": "Road Obstacle",
+        "confidence": 0.652,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          83.3,
+          134.7,
+          639.1,
+          468.3
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 282.0,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "extra_hazard_00024.jpg",
+    "road_status": "MODERATE_WARNING",
+    "road_health_index": 69.0,
+    "severity_breakdown": {
+      "total_severity": 3.65,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 3.65,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 94.13,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 2,
+      "open_vocab_obstacles": 0,
+      "total_findings": 2
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "water_puddle": 2
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "water_puddle",
+        "display_name": "Water Puddle",
+        "confidence": 0.843,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          19.8,
+          125.1,
+          638.6,
+          480.0
+        ]
+      },
+      {
+        "hazard_type": "water_puddle",
+        "display_name": "Water Puddle",
+        "confidence": 0.714,
+        "location": "Center Lane (Far Ahead)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          175.7,
+          42.2,
+          369.8,
+          96.1
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 253.7,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "extra_hazard_00645.jpg",
+    "road_status": "MODERATE_WARNING",
+    "road_health_index": 78.9,
+    "severity_breakdown": {
+      "total_severity": 2.48,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.48,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 16.85,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "damaged_infrastructure": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "damaged_infrastructure",
+        "display_name": "Damaged Infrastructure",
+        "confidence": 0.887,
+        "location": "Left Lane (Near Vehicle)",
+        "context_rule": "curb_sidewalk_exempt",
+        "bbox_xyxy": [
+          2.4,
+          1.7,
+          374.0,
+          640.0
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 286.8,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  },
+  {
+    "image_name": "manhole_00293.jpg",
+    "road_status": "MINOR_ADVISORY",
+    "road_health_index": 80.5,
+    "severity_breakdown": {
+      "total_severity": 2.3,
+      "asphalt_severity": 0.0,
+      "hazard_severity": 2.3,
+      "open_vocab_severity": 0.0
+    },
+    "road_coverage_pct": 17.34,
+    "damaged_asphalt_pct": 0.0,
+    "segmentation_mode": "SegFormer_Asphalt",
+    "counts": {
+      "asphalt_defects": 0,
+      "street_hazards": 1,
+      "open_vocab_obstacles": 0,
+      "total_findings": 1
+    },
+    "defect_summary": {},
+    "hazard_summary": {
+      "manhole": 1
+    },
+    "asphalt_defects": [],
+    "street_hazards": [
+      {
+        "hazard_type": "manhole",
+        "display_name": "Manhole Hazard",
+        "confidence": 0.9,
+        "location": "Center Lane (Near Vehicle)",
+        "context_rule": "asphalt_masked",
+        "bbox_xyxy": [
+          1.4,
+          476.3,
+          640.0,
+          640.0
+        ]
+      }
+    ],
+    "open_vocab_obstacles": [],
+    "fusion_diagnostics": {
+      "bg_hazards_filtered_by_segformer": 0,
+      "open_vocab_suppressed_by_priority_fusion": 0,
+      "inference_latency_ms": 220.6,
+      "open_vocab_enabled": true,
+      "sam_enabled": true
+    }
+  }
+]

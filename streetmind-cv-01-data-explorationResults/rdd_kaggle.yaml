@@ -1,0 +1,9 @@
+train: /kaggle/input/datasets/aliabdelmenam/rdd-2022/RDD_SPLIT/train/images
+val: /kaggle/input/datasets/aliabdelmenam/rdd-2022/RDD_SPLIT/val/images
+nc: 4
+names:
+  0: D00
+  1: D10
+  2: D20
+  3: D40
+test: /kaggle/input/datasets/aliabdelmenam/rdd-2022/RDD_SPLIT/test/images

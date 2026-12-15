@@ -1,0 +1,672 @@
+{
+  "pipeline_version": "StreetMind NLP Part 5 — Fine-Tuned Multi-Aspect Hybrid RAG (BM25 + multilingual-e5-small FT) + Dual-Mode Report Agent",
+  "retriever_checkpoint_dir": "/kaggle/working/streetmind_retriever_ft",
+  "llm_backend": "Gemini Developer API (gemini-3.5-flash-lite)",
+  "stage2_baselines": {
+    "overall": [
+      {
+        "System": "A: BM25 Only (Lexical)",
+        "Primary@1": 0.4,
+        "Hit@1": 0.58,
+        "Hit@3": 0.8,
+        "Recall@5": 0.4833,
+        "MRR@5": 0.6947,
+        "NDCG@5": 0.4941,
+        "Latency (ms)": 0.69
+      },
+      {
+        "System": "B: Base Dense (multilingual-e5-small)",
+        "Primary@1": 0.44,
+        "Hit@1": 0.58,
+        "Hit@3": 0.78,
+        "Recall@5": 0.5117,
+        "MRR@5": 0.6883,
+        "NDCG@5": 0.5473,
+        "Latency (ms)": 12.04
+      },
+      {
+        "System": "C: Base Hybrid (BM25 + Base Dense RRF)",
+        "Primary@1": 0.48,
+        "Hit@1": 0.66,
+        "Hit@3": 0.86,
+        "Recall@5": 0.57,
+        "MRR@5": 0.7747,
+        "NDCG@5": 0.589,
+        "Latency (ms)": 12.14
+      }
+    ],
+    "by_language": [
+      {
+        "System": "A: BM25 Only (Lexical)",
+        "Lang": "AR",
+        "Queries": 22,
+        "Primary@1": 0.3182,
+        "Hit@3": 0.7273,
+        "Recall@5": 0.4242,
+        "NDCG@5": 0.4317
+      },
+      {
+        "System": "A: BM25 Only (Lexical)",
+        "Lang": "EN",
+        "Queries": 28,
+        "Primary@1": 0.4643,
+        "Hit@3": 0.8571,
+        "Recall@5": 0.5298,
+        "NDCG@5": 0.5431
+      },
+      {
+        "System": "B: Base Dense (multilingual-e5-small)",
+        "Lang": "AR",
+        "Queries": 22,
+        "Primary@1": 0.3182,
+        "Hit@3": 0.7273,
+        "Recall@5": 0.4508,
+        "NDCG@5": 0.4794
+      },
+      {
+        "System": "B: Base Dense (multilingual-e5-small)",
+        "Lang": "EN",
+        "Queries": 28,
+        "Primary@1": 0.5357,
+        "Hit@3": 0.8214,
+        "Recall@5": 0.5595,
+        "NDCG@5": 0.6006
+      },
+      {
+        "System": "C: Base Hybrid (BM25 + Base Dense RRF)",
+        "Lang": "AR",
+        "Queries": 22,
+        "Primary@1": 0.4091,
+        "Hit@3": 0.7727,
+        "Recall@5": 0.5265,
+        "NDCG@5": 0.5387
+      },
+      {
+        "System": "C: Base Hybrid (BM25 + Base Dense RRF)",
+        "Lang": "EN",
+        "Queries": 28,
+        "Primary@1": 0.5357,
+        "Hit@3": 0.9286,
+        "Recall@5": 0.6042,
+        "NDCG@5": 0.6286
+      }
+    ]
+  },
+  "stage4_ablation_and_error_analysis": {
+    "ablation_overall": [
+      {
+        "System": "A: BM25 Only (Lexical)",
+        "Primary@1": 0.4,
+        "Hit@1": 0.58,
+        "Hit@3": 0.8,
+        "Recall@5": 0.4833,
+        "MRR@5": 0.6947,
+        "NDCG@5": 0.4941,
+        "Latency (ms)": 0.69
+      },
+      {
+        "System": "B: Base Dense (multilingual-e5-small)",
+        "Primary@1": 0.44,
+        "Hit@1": 0.58,
+        "Hit@3": 0.78,
+        "Recall@5": 0.5117,
+        "MRR@5": 0.6883,
+        "NDCG@5": 0.5473,
+        "Latency (ms)": 12.04
+      },
+      {
+        "System": "C: Base Hybrid (BM25 + Base Dense RRF)",
+        "Primary@1": 0.48,
+        "Hit@1": 0.66,
+        "Hit@3": 0.86,
+        "Recall@5": 0.57,
+        "MRR@5": 0.7747,
+        "NDCG@5": 0.589,
+        "Latency (ms)": 12.14
+      },
+      {
+        "System": "D: Fine-Tuned Dense Only (streetmind_retriever_ft)",
+        "Primary@1": 0.46,
+        "Hit@1": 0.74,
+        "Hit@3": 0.9,
+        "Recall@5": 0.6433,
+        "MRR@5": 0.8347,
+        "NDCG@5": 0.6457,
+        "Latency (ms)": 12.23
+      },
+      {
+        "System": "E: Fine-Tuned Hybrid RAG (BM25 + FT Dense RRF)",
+        "Primary@1": 0.58,
+        "Hit@1": 0.8,
+        "Hit@3": 0.94,
+        "Recall@5": 0.6667,
+        "MRR@5": 0.875,
+        "NDCG@5": 0.7044,
+        "Latency (ms)": 12.37
+      }
+    ],
+    "ablation_by_language": [
+      {
+        "System": "A: BM25 Only (Lexical)",
+        "Lang": "AR",
+        "Queries": 22,
+        "Primary@1": 0.3182,
+        "Hit@1": 0.5455,
+        "Hit@3": 0.7273,
+        "Recall@5": 0.4242,
+        "MRR@5": 0.6621,
+        "NDCG@5": 0.4317
+      },
+      {
+        "System": "A: BM25 Only (Lexical)",
+        "Lang": "EN",
+        "Queries": 28,
+        "Primary@1": 0.4643,
+        "Hit@1": 0.6071,
+        "Hit@3": 0.8571,
+        "Recall@5": 0.5298,
+        "MRR@5": 0.7202,
+        "NDCG@5": 0.5431
+      },
+      {
+        "System": "B: Base Dense (multilingual-e5-small)",
+        "Lang": "AR",
+        "Queries": 22,
+        "Primary@1": 0.3182,
+        "Hit@1": 0.5,
+        "Hit@3": 0.7273,
+        "Recall@5": 0.4508,
+        "MRR@5": 0.625,
+        "NDCG@5": 0.4794
+      },
+      {
+        "System": "B: Base Dense (multilingual-e5-small)",
+        "Lang": "EN",
+        "Queries": 28,
+        "Primary@1": 0.5357,
+        "Hit@1": 0.6429,
+        "Hit@3": 0.8214,
+        "Recall@5": 0.5595,
+        "MRR@5": 0.7381,
+        "NDCG@5": 0.6006
+      },
+      {
+        "System": "C: Base Hybrid (BM25 + Base Dense RRF)",
+        "Lang": "AR",
+        "Queries": 22,
+        "Primary@1": 0.4091,
+        "Hit@1": 0.5455,
+        "Hit@3": 0.7727,
+        "Recall@5": 0.5265,
+        "MRR@5": 0.6811,
+        "NDCG@5": 0.5387
+      },
+      {
+        "System": "C: Base Hybrid (BM25 + Base Dense RRF)",
+        "Lang": "EN",
+        "Queries": 28,
+        "Primary@1": 0.5357,
+        "Hit@1": 0.75,
+        "Hit@3": 0.9286,
+        "Recall@5": 0.6042,
+        "MRR@5": 0.8482,
+        "NDCG@5": 0.6286
+      },
+      {
+        "System": "D: Fine-Tuned Dense Only (streetmind_retriever_ft)",
+        "Lang": "AR",
+        "Queries": 22,
+        "Primary@1": 0.4545,
+        "Hit@1": 0.6818,
+        "Hit@3": 0.8182,
+        "Recall@5": 0.6099,
+        "MRR@5": 0.7742,
+        "NDCG@5": 0.6209
+      },
+      {
+        "System": "D: Fine-Tuned Dense Only (streetmind_retriever_ft)",
+        "Lang": "EN",
+        "Queries": 28,
+        "Primary@1": 0.4643,
+        "Hit@1": 0.7857,
+        "Hit@3": 0.9643,
+        "Recall@5": 0.6696,
+        "MRR@5": 0.8821,
+        "NDCG@5": 0.6651
+      },
+      {
+        "System": "E: Fine-Tuned Hybrid RAG (BM25 + FT Dense RRF)",
+        "Lang": "AR",
+        "Queries": 22,
+        "Primary@1": 0.5,
+        "Hit@1": 0.7273,
+        "Hit@3": 0.9091,
+        "Recall@5": 0.7046,
+        "MRR@5": 0.8295,
+        "NDCG@5": 0.7098
+      },
+      {
+        "System": "E: Fine-Tuned Hybrid RAG (BM25 + FT Dense RRF)",
+        "Lang": "EN",
+        "Queries": 28,
+        "Primary@1": 0.6429,
+        "Hit@1": 0.8571,
+        "Hit@3": 0.9643,
+        "Recall@5": 0.6369,
+        "MRR@5": 0.9107,
+        "NDCG@5": 0.7002
+      }
+    ],
+    "ablation_by_slice": [
+      {
+        "System": "C: Base Hybrid (BM25 + Base Dense RRF)",
+        "Slice": "Real CV V3 Handoff (16)",
+        "Primary@1": 0.625,
+        "Hit@3": 1.0,
+        "Recall@5": 0.5052,
+        "MRR@5": 0.9062,
+        "NDCG@5": 0.6272
+      },
+      {
+        "System": "C: Base Hybrid (BM25 + Base Dense RRF)",
+        "Slice": "Paraphrased / Multi-Hazard (34)",
+        "Primary@1": 0.4118,
+        "Hit@3": 0.7941,
+        "Recall@5": 0.6005,
+        "MRR@5": 0.7127,
+        "NDCG@5": 0.571
+      },
+      {
+        "System": "D: Fine-Tuned Dense Only (streetmind_retriever_ft)",
+        "Slice": "Real CV V3 Handoff (16)",
+        "Primary@1": 0.5,
+        "Hit@3": 1.0,
+        "Recall@5": 0.6823,
+        "MRR@5": 0.8646,
+        "NDCG@5": 0.7211
+      },
+      {
+        "System": "D: Fine-Tuned Dense Only (streetmind_retriever_ft)",
+        "Slice": "Paraphrased / Multi-Hazard (34)",
+        "Primary@1": 0.4412,
+        "Hit@3": 0.8529,
+        "Recall@5": 0.625,
+        "MRR@5": 0.8206,
+        "NDCG@5": 0.6102
+      },
+      {
+        "System": "E: Fine-Tuned Hybrid RAG (BM25 + FT Dense RRF)",
+        "Slice": "Real CV V3 Handoff (16)",
+        "Primary@1": 0.5625,
+        "Hit@3": 1.0,
+        "Recall@5": 0.651,
+        "MRR@5": 0.9375,
+        "NDCG@5": 0.7004
+      },
+      {
+        "System": "E: Fine-Tuned Hybrid RAG (BM25 + FT Dense RRF)",
+        "Slice": "Paraphrased / Multi-Hazard (34)",
+        "Primary@1": 0.5882,
+        "Hit@3": 0.9118,
+        "Recall@5": 0.674,
+        "MRR@5": 0.8456,
+        "NDCG@5": 0.7063
+      }
+    ],
+    "win_loss_vs_base_hybrid": {
+      "primary1_wins": 8,
+      "primary1_regressions": 3,
+      "remaining_hit3_misses": 3
+    },
+    "winner_system": "E: Fine-Tuned Hybrid RAG (BM25 + FT Dense RRF)"
+  },
+  "stage5_groundedness_summary": {
+    "evaluated_reports": 6,
+    "mean_groundedness_pct": 100.0,
+    "total_hallucinated_citations": 0,
+    "mean_generation_time_s": 2.19,
+    "audit_table": [
+      {
+        "Image": "Japan_005946.jpg",
+        "Lang": "EN",
+        "V3 Status": "RED_FLAG_CRITICAL",
+        "Health": 7.9,
+        "Model Used": "Gemini Developer API (gemini-3.5-flash-lite)",
+        "Retrieved Top-K": "KB_016, KB_039, KB_046, KB_043, KB_048",
+        "Valid Cites": "KB_016, KB_039, KB_046, KB_048",
+        "Hallucinated Cites": 0,
+        "Status/Health/Dmg OK": "✓ / ✓ / ✓",
+        "Entity Cov": 1.0,
+        "Groundedness %": 100.0,
+        "Gen (s)": 2.35
+      },
+      {
+        "Image": "Japan_005946.jpg",
+        "Lang": "AR",
+        "V3 Status": "RED_FLAG_CRITICAL",
+        "Health": 7.9,
+        "Model Used": "Gemini Developer API (gemini-3.5-flash-lite)",
+        "Retrieved Top-K": "KB_016, KB_039, KB_046, KB_043, KB_048",
+        "Valid Cites": "KB_016, KB_039, KB_043, KB_046, KB_048",
+        "Hallucinated Cites": 0,
+        "Status/Health/Dmg OK": "✓ / ✓ / ✓",
+        "Entity Cov": 1.0,
+        "Groundedness %": 100.0,
+        "Gen (s)": 2.58
+      },
+      {
+        "Image": "Norway_000107.jpg",
+        "Lang": "EN",
+        "V3 Status": "RED_FLAG_CRITICAL",
+        "Health": 54.1,
+        "Model Used": "Gemini Developer API (gemini-3.5-flash-lite)",
+        "Retrieved Top-K": "KB_032, KB_004, KB_030, KB_043, KB_048",
+        "Valid Cites": "KB_004, KB_030, KB_032, KB_048",
+        "Hallucinated Cites": 0,
+        "Status/Health/Dmg OK": "✓ / ✓ / ✓",
+        "Entity Cov": 1.0,
+        "Groundedness %": 100.0,
+        "Gen (s)": 2.35
+      },
+      {
+        "Image": "manhole_00121.jpg",
+        "Lang": "AR",
+        "V3 Status": "MODERATE_WARNING",
+        "Health": 79.9,
+        "Model Used": "Gemini Developer API (gemini-3.5-flash-lite)",
+        "Retrieved Top-K": "KB_018, KB_046, KB_020, KB_043, KB_045",
+        "Valid Cites": "KB_020, KB_045",
+        "Hallucinated Cites": 0,
+        "Status/Health/Dmg OK": "✓ / ✓ / ✓",
+        "Entity Cov": 1.0,
+        "Groundedness %": 100.0,
+        "Gen (s)": 2.37
+      },
+      {
+        "Image": "extra_hazard_00241.jpg",
+        "Lang": "EN",
+        "V3 Status": "MODERATE_WARNING",
+        "Health": 78.8,
+        "Model Used": "Gemini Developer API (gemini-3.5-flash-lite)",
+        "Retrieved Top-K": "KB_035, KB_036, KB_033, KB_043, KB_048",
+        "Valid Cites": "KB_033, KB_035, KB_036, KB_048",
+        "Hallucinated Cites": 0,
+        "Status/Health/Dmg OK": "✓ / ✓ / ✓",
+        "Entity Cov": 1.0,
+        "Groundedness %": 100.0,
+        "Gen (s)": 1.75
+      },
+      {
+        "Image": "Norway_006688.jpg",
+        "Lang": "EN",
+        "V3 Status": "CLEAR_GOOD",
+        "Health": 100.0,
+        "Model Used": "Gemini Developer API (gemini-3.5-flash-lite)",
+        "Retrieved Top-K": "KB_043, KB_048, KB_044, KB_045",
+        "Valid Cites": "KB_043",
+        "Hallucinated Cites": 0,
+        "Status/Health/Dmg OK": "✓ / ✓ / ✓",
+        "Entity Cov": 1.0,
+        "Groundedness %": 100.0,
+        "Gen (s)": 1.71
+      }
+    ]
+  },
+  "sample_reports": [
+    {
+      "image_name": "Japan_005946.jpg",
+      "lang": "en",
+      "retrieval_query": "Detected road findings: 2 D40 pothole, 2 D10 transverse crack, 1 manhole (manhole). Permanent repair method, materials, MUTCD temporary traffic safety controls, and emergency intervention triggers. | Road inspection Japan_005946.jpg: status RED_FLAG_CRITICAL, health index 7.9/100, damaged asphalt 4.405%. Dispatch SLA priority, triage tier, work order protocol, and re-inspection interval.",
+      "retrieved_chunk_ids": [
+        "KB_016",
+        "KB_039",
+        "KB_046",
+        "KB_043",
+        "KB_048"
+      ],
+      "retrieved_titles": [
+        "KB_016: D40 Pothole: Emergency Triggers and Expected Repair Lifespan",
+        "KB_039: Asphalt Distress Around Manhole: Pavement and Structure Collapse Risk",
+        "KB_046: Triage: RED_FLAG_CRITICAL (Road Health Index Below 60)",
+        "KB_043: Triage: CLEAR_GOOD (Road Health Index 100)",
+        "KB_048: Follow-Up Re-Inspection Intervals by Road Status"
+      ],
+      "generation_time_s": 2.35,
+      "llm_backend": "Gemini Developer API (gemini-3.5-flash-lite)",
+      "report_markdown": "1. **Executive Triage & Dispatch SLA:** \n`road_status`: RED_FLAG_CRITICAL, `road_health_index`: 7.9, `damaged_asphalt_pct`: 4.405%. Dispatch SLA requires making the site safe within 2 to 4 hours (priority P1) with permanent repair within 72 hours [KB_046].\n\n2. **Detected Defects & Spatial Locations:** \n- D40: 2 instances (Right Lane [Mid-Range] at 3.391%, Left Lane [Far Ahead] at 0.097%)\n- D10: 2 instances (Right Lane [Mid-Range] at 0.086%, Left Lane [Near Vehicle] at 0.831%)\n- manhole: 1 instance (Left Lane [Near Vehicle])\n\n3. **Immediate Traffic Safety & Permanent Remediation Plan:** \nDeploy cones, barricades, and lane closures per MUTCD Part 6 within 2 to 4 hours [KB_046]. Address severe potholes (D40) via cold-mix emergency fills, followed by permanent hot-mix patching with squared edges and tack coat lasting 2 to 5 years [KB_016]. For asphalt distress and collapse risks around the manhole structure, place barricades immediately, close the lane, and coordinate with the utility owner; investigate voids using GPR, excavate to sound material, repair the structure, backfill, and build a reinforced concrete collar or full-depth asphalt patch with the frame reset flush within a 7-day SLA [KB_039]. Re-inspect continuously until secured, then follow-up at 24 hours, 7 days, and 30 days post-repair [KB_046, KB_048].\n\n4. **Standards Cited:**\n- [KB_016]\n- [KB_039]\n- [KB_046]\n- [KB_048]",
+      "groundedness_audit": {
+        "status_preserved": true,
+        "health_index_preserved": true,
+        "damaged_pct_preserved": true,
+        "entity_coverage": 1.0,
+        "valid_citations": [
+          "KB_016",
+          "KB_039",
+          "KB_046",
+          "KB_048"
+        ],
+        "hallucinated_citations": [],
+        "citation_integrity": true,
+        "groundedness_score_pct": 100.0
+      }
+    },
+    {
+      "image_name": "Japan_005946.jpg",
+      "lang": "ar",
+      "retrieval_query": "Detected road findings: 2 D40 pothole, 2 D10 transverse crack, 1 manhole (manhole). Permanent repair method, materials, MUTCD temporary traffic safety controls, and emergency intervention triggers. | Road inspection Japan_005946.jpg: status RED_FLAG_CRITICAL, health index 7.9/100, damaged asphalt 4.405%. Dispatch SLA priority, triage tier, work order protocol, and re-inspection interval.",
+      "retrieved_chunk_ids": [
+        "KB_016",
+        "KB_039",
+        "KB_046",
+        "KB_043",
+        "KB_048"
+      ],
+      "retrieved_titles": [
+        "KB_016: D40 Pothole: Emergency Triggers and Expected Repair Lifespan",
+        "KB_039: Asphalt Distress Around Manhole: Pavement and Structure Collapse Risk",
+        "KB_046: Triage: RED_FLAG_CRITICAL (Road Health Index Below 60)",
+        "KB_043: Triage: CLEAR_GOOD (Road Health Index 100)",
+        "KB_048: Follow-Up Re-Inspection Intervals by Road Status"
+      ],
+      "generation_time_s": 2.58,
+      "llm_backend": "Gemini Developer API (gemini-3.5-flash-lite)",
+      "report_markdown": "# تقرير أمر عمل صيانة الطرق والسلامة المرورية\n\n1. **ملخص الحالة ومستوى الأولوية (SLA):**\n* `road_status`: `RED_FLAG_CRITICAL`\n* `road_health_index`: `7.9`\n* `damaged_asphalt_pct`: `4.405`\nتم تصنيف حالة الطريق كححرجة للغاية تتطلب تدخلاً طارئاً (P1) لتأمين الموقع خلال ساعتين إلى 4 ساعات وإنجاز الإصلاح الدائم ضمن الأطر الزمنية المحددة.\n\n2. **تفاصيل العيوب والمخاطر المرصودة:**\n* `defect_summary`:\n  - `D40`: عدد 2 (المواقع: `D40 @ Right Lane (Mid-Range) (3.391%)`, `D40 @ Left Lane (Far Ahead) (0.097%)`).\n  - `D10`: عدد 2 (المواقع: `D10 @ Right Lane (Mid-Range) (0.086%)`, `D10 @ Left Lane (Near Vehicle) (0.831%)`).\n* `hazard_summary`:\n  - `manhole`: عدد 1 (الموقع: `manhole @ Left Lane (Near Vehicle)`).\n* `compound_hazards`: `[]`\n* `open_vocab_obstacles`: `[]`\n\n3. **إجراءات السلامة المرورية والمعالجة الهندسية:**\n* نشر المخروطات والأقماع المرورية وإغلاق المسار المتضرر فوراً باستخدام تحكم مؤقت في حركة المرور وفقاً لـ [KB_046].\n* للتعامل مع الحفر (`D40`)، يتم جعل الموقع آمناً باستخدام الخليط البارد ضمن نافذة الاستجابة للطوارئ، ثم تنفيذ إصلاح دائم في نافذة الطقس الجاف القادمة [KB_016].\n* بالنسبة للهبوط أو التصدعات المحيطة بغرفة التفتيش (`manhole`)، يجب عدم الاكتفاء بالترقعة السطحية، بل التحقق من الفراغات وتحفريها للوصول إلى المواد السليمة، وإعادة بناء الطوق الخرساني أو رصف الأسفلت بكامل العمق مع تسوية الإطار بالتنسيق مع الجهة الخدمية المختصة خلال 7 أيام كحد أقصى [KB_039].\n* إجراء إعادة الفحص والمراقبة المستمرة بعد الإصلاح عند 24 ساعة، 7 أيام، ثم 30 يوماً [KB_048].\n\n4. **المراجع المعتمدة:**\n* [KB_016]\n* [KB_039]\n* [KB_043]\n* [KB_046]\n* [KB_048]",
+      "groundedness_audit": {
+        "status_preserved": true,
+        "health_index_preserved": true,
+        "damaged_pct_preserved": true,
+        "entity_coverage": 1.0,
+        "valid_citations": [
+          "KB_016",
+          "KB_039",
+          "KB_043",
+          "KB_046",
+          "KB_048"
+        ],
+        "hallucinated_citations": [],
+        "citation_integrity": true,
+        "groundedness_score_pct": 100.0
+      }
+    },
+    {
+      "image_name": "Norway_000107.jpg",
+      "lang": "en",
+      "retrieval_query": "Detected road findings: 1 D00 longitudinal crack, 2 road obstacle (road_obstacle). Permanent repair method, materials, MUTCD temporary traffic safety controls, and emergency intervention triggers. | Road inspection Norway_000107.jpg: status RED_FLAG_CRITICAL, health index 54.1/100, damaged asphalt 0.356%. Dispatch SLA priority, triage tier, work order protocol, and re-inspection interval.",
+      "retrieved_chunk_ids": [
+        "KB_032",
+        "KB_004",
+        "KB_030",
+        "KB_043",
+        "KB_048"
+      ],
+      "retrieved_titles": [
+        "KB_032: Road Obstacle Patrol and Inspection Guidelines",
+        "KB_004: D00 Longitudinal Crack: Intervention Triggers and Expected Service Life",
+        "KB_030: Road Obstacle Immediate Response and Traffic Control",
+        "KB_043: Triage: CLEAR_GOOD (Road Health Index 100)",
+        "KB_048: Follow-Up Re-Inspection Intervals by Road Status"
+      ],
+      "generation_time_s": 2.35,
+      "llm_backend": "Gemini Developer API (gemini-3.5-flash-lite)",
+      "report_markdown": "1. **Executive Triage & Dispatch SLA:** \n`road_status`: RED_FLAG_CRITICAL | `road_health_index`: 54.1 | `damaged_asphalt_pct`: 0.356%. Immediate emergency dispatch required within a 1-hour SLA due to critical hazards in travel lanes.\n\n2. **Detected Defects & Spatial Locations:** \n- `D00` (Longitudinal Crack): Left Lane (Near Vehicle) (0.356%)\n- `road_obstacle`: Center Lane (Mid-Range)\n- `road_obstacle`: Left Lane (Near Vehicle)\n\n3. **Immediate Traffic Safety & Permanent Remediation Plan:** \nProtect traffic immediately by deploying advance warning signs, vehicle-mounted flashing arrows, and a taper to shift traffic around the obstacles, closing lanes if items cannot be passed safely [KB_030]. Dispatch an equipment crew for large or heavy items while adhering to patrol and clearance logging protocols [KB_032]. For the underlying pavement defect, prevent moisture infiltration by sealing low-severity `D00` longitudinal cracks (width below about 12 mm) with intact edges as a cost-effective preservation treatment [KB_004]. Schedule follow-up re-inspections with continuous daily monitoring until made safe, followed by checks at 24 hours, 7 days, and 30 days post-repair [KB_048].\n\n4. **Standards Cited:**\n- [KB_004]\n- [KB_030]\n- [KB_032]\n- [KB_048]",
+      "groundedness_audit": {
+        "status_preserved": true,
+        "health_index_preserved": true,
+        "damaged_pct_preserved": true,
+        "entity_coverage": 1.0,
+        "valid_citations": [
+          "KB_004",
+          "KB_030",
+          "KB_032",
+          "KB_048"
+        ],
+        "hallucinated_citations": [],
+        "citation_integrity": true,
+        "groundedness_score_pct": 100.0
+      }
+    },
+    {
+      "image_name": "manhole_00121.jpg",
+      "lang": "ar",
+      "retrieval_query": "Detected road findings: 1 manhole (manhole). Permanent repair method, materials, MUTCD temporary traffic safety controls, and emergency intervention triggers. | Road inspection manhole_00121.jpg: status MODERATE_WARNING, health index 79.9/100, damaged asphalt 0.0%. Dispatch SLA priority, triage tier, work order protocol, and re-inspection interval.",
+      "retrieved_chunk_ids": [
+        "KB_018",
+        "KB_046",
+        "KB_020",
+        "KB_043",
+        "KB_045"
+      ],
+      "retrieved_titles": [
+        "KB_018: Manhole Immediate Safety and Dispatch Protocol",
+        "KB_046: Triage: RED_FLAG_CRITICAL (Road Health Index Below 60)",
+        "KB_020: Manhole Inspection Guidelines and Defect Thresholds",
+        "KB_043: Triage: CLEAR_GOOD (Road Health Index 100)",
+        "KB_045: Triage: MODERATE_WARNING (Road Health Index 60 to 79)"
+      ],
+      "generation_time_s": 2.37,
+      "llm_backend": "Gemini Developer API (gemini-3.5-flash-lite)",
+      "report_markdown": "### 1. ملخص الحالة ومستوى الأولوية (SLA):\n- **road_status:** `MODERATE_WARNING`\n- **road_health_index:** `79.9`\n- **damaged_asphalt_pct:** `0.0`\nتدل هذه المؤشرات على وجود تراجع متوسط في حالة الطريق يتطلب تدخلاً تصحيحياً وفق جدول زمني محدد مع إعطاء الأولوية للمواقع الحساسة [KB_045].\n\n### 2. تفاصيل العيوب والمخاطر المرصودة:\n- **hazard_summary:** تم رصد عنصر `manhole` (غرفة تفتيش) بعدد (1).\n- **top_locations:** تقع المشكلة المحددة في الموقع `manhole @ Center Lane (Near Vehicle)`، وهو ما يمثل خطراً محتملاً على سلاسة الحركة المرورية وراحة وسامعي المركبات في المسار الأوسط [KB_020].\n\n### 3. إجراءات السلامة المرورية والمعالجة الهندسية:\n- **بروتوكول المعالجة والصيانة:** يتم جدولتها للإصلاح ضمن فترة لا تتجاوز 7 أيام (أولوية P3)، مع ضرورة التدخل المبكر في حال وجود فرق ارتفاع أو تأثير مباشر على مسار العجلات [KB_045].\n- **إجراءات الفحص والتحقق:** فحص غطاء غرفة التفتيش للتأكد من ثباته وعدم وجود تفاوتات أو هبوط في الرصف المحيط (D20, D40، أو التباين المرتفع)، وتوثيق الإحداثيات والوقت وصور الحالة قبل وبعد الإصلاح [KB_020].\n\n### 4. المراجع المعتمدة:\n- `[KB_020]`\n- `[KB_045]`",
+      "groundedness_audit": {
+        "status_preserved": true,
+        "health_index_preserved": true,
+        "damaged_pct_preserved": true,
+        "entity_coverage": 1.0,
+        "valid_citations": [
+          "KB_020",
+          "KB_045"
+        ],
+        "hallucinated_citations": [],
+        "citation_integrity": true,
+        "groundedness_score_pct": 100.0
+      }
+    },
+    {
+      "image_name": "extra_hazard_00241.jpg",
+      "lang": "en",
+      "retrieval_query": "Detected road findings: 1 damaged infrastructure (damaged_infrastructure). Permanent repair method, materials, MUTCD temporary traffic safety controls, and emergency intervention triggers. | Road inspection extra_hazard_00241.jpg: status MODERATE_WARNING, health index 78.8/100, damaged asphalt 0.0%. Dispatch SLA priority, triage tier, work order protocol, and re-inspection interval.",
+      "retrieved_chunk_ids": [
+        "KB_035",
+        "KB_036",
+        "KB_033",
+        "KB_043",
+        "KB_048"
+      ],
+      "retrieved_titles": [
+        "KB_035: Damaged Infrastructure Permanent Repair Standards",
+        "KB_036: Damaged Infrastructure Inspection Guidelines",
+        "KB_033: Damaged Infrastructure Hazard Profile: Poles, Lights, Cables and Guardrails",
+        "KB_043: Triage: CLEAR_GOOD (Road Health Index 100)",
+        "KB_048: Follow-Up Re-Inspection Intervals by Road Status"
+      ],
+      "generation_time_s": 1.75,
+      "llm_backend": "Gemini Developer API (gemini-3.5-flash-lite)",
+      "report_markdown": "1. **Executive Triage & Dispatch SLA:** Road Status: `MODERATE_WARNING`, Road Health Index: `78.8`, Damaged Asphalt Pct: `0.0`. Re-inspection required every 2 weeks until repaired, then 30 days and 3 months after repair [KB_048].\n\n2. **Detected Defects & Spatial Locations:**\n   - damaged_infrastructure @ Right Lane (Near Vehicle) [KB_033]\n\n3. **Immediate Traffic Safety & Permanent Remediation Plan:** Inspect the roadside asset for tilt, foundation erosion, corrosion, or loose hardware [KB_036]. Treat any downed or hanging cables as energized until confirmed otherwise by the utility [KB_033]. For permanent repairs, replace damaged or leaning poles with equivalent or improved structures, restore foundations, and verify clearances above the carriageway [KB_035]. Update the asset register upon completion [KB_035].\n\n4. **Standards Cited:**\n   - [KB_033]\n   - [KB_035]\n   - [KB_036]\n   - [KB_048]",
+      "groundedness_audit": {
+        "status_preserved": true,
+        "health_index_preserved": true,
+        "damaged_pct_preserved": true,
+        "entity_coverage": 1.0,
+        "valid_citations": [
+          "KB_033",
+          "KB_035",
+          "KB_036",
+          "KB_048"
+        ],
+        "hallucinated_citations": [],
+        "citation_integrity": true,
+        "groundedness_score_pct": 100.0
+      }
+    },
+    {
+      "image_name": "Norway_006688.jpg",
+      "lang": "en",
+      "retrieval_query": "Road inspection Norway_006688.jpg: status CLEAR_GOOD, health index 100.0/100, damaged asphalt 0.0%. Dispatch SLA priority, triage tier, work order protocol, and re-inspection interval.",
+      "retrieved_chunk_ids": [
+        "KB_043",
+        "KB_048",
+        "KB_044",
+        "KB_045"
+      ],
+      "retrieved_titles": [
+        "KB_043: Triage: CLEAR_GOOD (Road Health Index 100)",
+        "KB_048: Follow-Up Re-Inspection Intervals by Road Status",
+        "KB_044: Triage: MINOR_ADVISORY (Road Health Index 80 to 99)",
+        "KB_045: Triage: MODERATE_WARNING (Road Health Index 60 to 79)"
+      ],
+      "generation_time_s": 1.71,
+      "llm_backend": "Gemini Developer API (gemini-3.5-flash-lite)",
+      "report_markdown": "### Executive Triage & Dispatch SLA\n* **Road Status:** CLEAR_GOOD\n* **Road Health Index (RHI):** 100.0\n* **Damaged Asphalt Percentage:** 0.0%\n* **Dispatch SLA:** None required; no work order is necessary as the section is in optimal condition [KB_043].\n\n### Detected Defects & Spatial Locations\n* **Defect Summary:** None detected (0.0% damaged asphalt) [KB_043].\n* **Hazard Summary:** None detected [KB_043].\n* **Lane Positions:** N/A (Clear baseline) [KB_043].\n\n### Immediate Traffic Safety & Permanent Remediation Plan\nNo emergency or corrective action is required. Store the inspection record, imagery reference, and RHI of 100.0 as a baseline for pavement deterioration tracking [KB_043]. Ensure that detections are not suppressed by glare, shadow, or occlusion before declaring the section clear, as low image quality should trigger re-capture [KB_043]. Re-inspect according to the routine network cycle—typically every 6 to 12 months for arterials and 12 to 24 months for local roads [KB_043]. Allocate future budgets to preventive pavement preservation planning (such as crack sealing, fog seals, or surface treatments) when the section ages, as preservation on good pavement is the most cost-effective spending [KB_043].\n\n### Standards Cited\n* [KB_043]",
+      "groundedness_audit": {
+        "status_preserved": true,
+        "health_index_preserved": true,
+        "damaged_pct_preserved": true,
+        "entity_coverage": 1.0,
+        "valid_citations": [
+          "KB_043"
+        ],
+        "hallucinated_citations": [],
+        "citation_integrity": true,
+        "groundedness_score_pct": 100.0
+      }
+    }
+  ],
+  "interactive_qa_demos": [
+    {
+      "question": "Which finding on this road requires immediate emergency crew dispatch first, and what temporary traffic control is needed before permanent hot-mix patching?",
+      "lang": "en",
+      "retrieved_chunk_ids": [
+        "KB_016",
+        "KB_046",
+        "KB_018",
+        "KB_015"
+      ],
+      "cited_ids": [
+        "KB_015",
+        "KB_016",
+        "KB_018",
+        "KB_046"
+      ],
+      "hallucinated_citations": 0,
+      "generation_time_s": 3.2,
+      "answer": "The finding requiring immediate emergency crew dispatch first is the manhole detected at the Left Lane (Near Vehicle), as missing or hazardous utility covers demand immediate-priority safety protocols to secure open shafts [KB_018]. Under the RED_FLAG_CRITICAL status (road health index 7.9, damaged asphalt 4.405%), emergency crews must mobilize within 2 to 4 hours to make safe using cones, barricades, and temporary patching [KB_046]. For temporary traffic control prior to permanent patching, operators must close the affected travel lane following MUTCD Part 6 standards by setting up advance warning signs, an appropriate taper, a safety buffer, and a secure work area [KB_018, KB_046]. Cones and cold-mix asphalt must be used for immediate temporary make-safe interventions on D40 potholes (located at the Right Lane and Left Lane) while awaiting permanent repair [KB_016]. Permanent restoration requires semi-permanent procedures such as cutting squared vertical boundaries, applying a tack coat, and compacting hot-mix asphalt in lifts [KB_015]."
+    },
+    {
+      "question": "بناءً على الفحص ده، إيه أول خطوة فورية لتأمين الشارع خلال كام ساعة، وإزاي نفرّق في المعالجة بين الحفر D40 والبلاعة؟",
+      "lang": "ar",
+      "retrieved_chunk_ids": [
+        "KB_015",
+        "KB_016",
+        "KB_039",
+        "KB_046"
+      ],
+      "cited_ids": [
+        "KB_015",
+        "KB_016",
+        "KB_039"
+      ],
+      "hallucinated_citations": 0,
+      "generation_time_s": 2.17,
+      "answer": "الخطوة الفورية الأولى لتأمين الشارع خلال ساعات معدودة هي الاستجابة العاجلة لحالة `road_status` المحددة بـ `RED_FLAG_CRITICAL` عبر نشر الأقماع، الحواجز المروانية، وإغلاق المسار المتضرر وفقاً لـ [KB_46]. بالنسبة للحفر العميقة `D40`، تتطلب المعالجة إجراء إصلاح طارئ مؤقت باستخدام الخلطة الباردة (throw-and-roll) بعد إزالة المياه الراكدة، أو قطع حواف رأسية وتطبيق طبقة لاصقة مع خلطة ساخنة للإصلاح شبه الدائم طبقاً لـ [KB_015] و [KB_016]. أما العيوب المرتبطة بالبلاعة `manhole`، فتمثل خطراً لهبوط وبنية تحتية متضررة نتيجة تآكل التربة أو وجود فراغات تحت الإطار، ويُحظر تماماً وضع رقعة إسفلتية سطحية فوقها لتفادي خطر الانهيار المفاجئ، بل تستوجب حفر الموقع بالكامل وتثبيت الإطار وعلاج البنية التحتية بالتنسيق مع الجهة الخدمية المختصة وفقاً لـ [KB_039]."
+    }
+  ]
+}

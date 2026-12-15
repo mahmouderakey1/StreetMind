@@ -1,0 +1,163 @@
+{
+  "report": {
+    "headline": "Emergency Intervention Required: Critical Structural Failure and Road Obstacle Detected",
+    "summary": "The inspected section exhibits a RED_FLAG_CRITICAL condition with a Road Health Index of 0.0/100 and damaged_asphalt_pct of 85.184% [KB_046]. Severe structural distress includes extensive D20 alligator cracking covering well over the 15 to 20 percent threshold where patching is inefficient (up to 84.408% in the center lane and 28.905% in the right lane), requiring planned rehabilitation/reconstruction [KB_012]. Concurrently, an active D40 pothole in the center lane and a road obstacle in the far right lane present direct safety hazards requiring immediate traffic control and safe-making actions [KB_014, KB_016, KB_030, KB_046].",
+    "priority": "P1",
+    "actions": [
+      "Dispatch response unit under priority P1 to make the roadway safe within 2 to 4 hours using traffic cones, barricades, or lane closures per MUTCD Part 6, with warning devices positioned upstream [KB_030, KB_046].",
+      "Identify, protect traffic from, and remove the road obstacle located in the right lane following safety procedures and utilizing appropriate equipment [KB_030, KB_046].",
+      "Perform immediate temporary safe-making of the D40 pothole in the center lane using cold-mix patching within hours, followed by permanent repair within 72 hours or dry weather conditions [KB_016, KB_046].",
+      "Remove loose asphalt from high-severity D20 alligator cracking areas, apply temporary cold-mix to eliminate immediate tripping and puncture hazards, and release emergency funds [KB_012, KB_046].",
+      "Schedule capital rehabilitation (mill-and-overlay with base repair or full reconstruction supported by core/deflection testing), given D20 alligator cracking exceeds 15 to 20 percent [KB_012, KB_046].",
+      "Log detection, securement, and repair times in an emergency work order, notify the duty manager, and perform mandatory re-inspections at 24 hours, 7 days, and 30 days [KB_016, KB_046]."
+    ],
+    "citations": [
+      "KB_046",
+      "KB_012",
+      "KB_014",
+      "KB_016",
+      "KB_030"
+    ],
+    "narrative": "{\n  \"headline\": \"Emergency Intervention Required: Critical Structural Failure and Road Obstacle Detected\",\n  \"summary\": \"The inspected section exhibits a RED_FLAG_CRITICAL condition with a Road Health Index of 0.0/100 and damaged_asphalt_pct of 85.184% [KB_046]. Severe structural distress includes extensive D20 alligator cracking covering well over the 15 to 20 percent threshold where patching is inefficient (up to 84.408% in the center lane and 28.905% in the right lane), requiring planned rehabilitation/reconstruction [KB_012]. Concurrently, an active D40 pothole in the center lane and a road obstacle in the far right lane present direct safety hazards requiring immediate traffic control and safe-making actions [KB_014, KB_016, KB_030, KB_046].\",\n  \"priority\": \"P1\",\n  \"actions\": [\n    \"Dispatch response unit under priority P1 to make the roadway safe within 2 to 4 hours using traffic cones, barricades, or lane closures per MUTCD Part 6, with warning devices positioned upstream [KB_030, KB_046].\",\n    \"Identify, protect traffic from, and remove the road obstacle located in the right lane following safety procedures and utilizing appropriate equipment [KB_030, KB_046].\",\n    \"Perform immediate temporary safe-making of the D40 pothole in the center lane using cold-mix patching within hours, followed by permanent repair within 72 hours or dry weather conditions [KB_016, KB_046].\",\n    \"Remove loose asphalt from high-severity D20 alligator cracking areas, apply temporary cold-mix to eliminate immediate tripping and puncture hazards, and release emergency funds [KB_012, KB_046].\",\n    \"Schedule capital rehabilitation (mill-and-overlay with base repair or full reconstruction supported by core/deflection testing), given D20 alligator cracking exceeds 15 to 20 percent [KB_012, KB_046].\",\n    \"Log detection, securement, and repair times in an emergency work order, notify the duty manager, and perform mandatory re-inspections at 24 hours, 7 days, and 30 days [KB_016, KB_046].\"\n  ],\n  \"citations\": [\n    \"KB_012\",\n    \"KB_014\",\n    \"KB_016\",\n    \"KB_030\",\n    \"KB_046\"\n  ]\n}",
+    "presentation_script": "Presentation script for 72b6ee43-a56b-4f61-9f4b-e7a996cfbaf5_original_3dd4ca5254.jpg.\n1. Condition: the road is RED_FLAG_CRITICAL with a health index of 0.0/100 and 85.184% damaged asphalt.\n2. Evidence: 3 asphalt defects, 1 street hazards and 0 open-vocabulary obstacles were detected.\n3. Priority: dispatch this work order as P1 using the actions below.\n4. Actions: Dispatch response unit under priority P1 to make the roadway safe within 2 to 4 hours using traffic cones, barricades, or lane closures per MUTCD Part 6, with warning devices positioned upstream [KB_030, KB_046].; Identify, protect traffic from, and remove the road obstacle located in the right lane following safety procedures and utilizing appropriate equipment [KB_030, KB_046].; Perform immediate temporary safe-making of the D40 pothole in the center lane using cold-mix patching within hours, followed by permanent repair within 72 hours or dry weather conditions [KB_016, KB_046].; Remove loose asphalt from high-severity D20 alligator cracking areas, apply temporary cold-mix to eliminate immediate tripping and puncture hazards, and release emergency funds [KB_012, KB_046]..\n5. Sources: [KB_046], [KB_012], [KB_014], [KB_016], [KB_030]. All recommendations are grounded in the cited knowledge-base chunks."
+  },
+  "lang": "en",
+  "backend": "Gemini (gemini-3.8-flash)",
+  "is_llm": true,
+  "fallback_reason": null,
+  "retrieved_chunks": [
+    {
+      "chunk_id": "KB_046",
+      "title": "Triage: RED_FLAG_CRITICAL (Road Health Index Below 60)",
+      "category": "triage_policy",
+      "source_standard": "AASHTO Maintenance Manual / MUTCD Part 6 Temporary Traffic Control (project policy adaptation)",
+      "related_classes": [
+        "RED_FLAG_CRITICAL"
+      ],
+      "severity_tier": "critical",
+      "rrf_score": 0.016393,
+      "bm25_rank": 1,
+      "dense_rank": 1,
+      "content": "RED_FLAG_CRITICAL (road_health_index below 60) indicates severe or safety-critical conditions: deep or wide potholes, high-severity D20, compound hazards, missing manhole covers, downed cables or large obstacles. Dispatch SLA: make safe within 2 to 4 hours (priority P1) using cones, barricades, lane closure per MUTCD Part 6, and temporary patching; permanent repair within 72 hours, or as soon as dry weather and materials allow. Energized and open-shaft hazards are immediate. Documentation: emergency work order with time of detection, time secured, time repaired, class, location, RHI, damaged_asphalt_pct, traffic control plan, crew, materials and before and after photographs; notify the duty manager. Re-inspection: 24 hours and 7 days after repair, then at 30 days. Budget: emergency funds are released first, and are not subordinated to preventive programs. Record the root cause so that capital rehabilitation planning addresses recurrence. Verify detections quickly, since a false RED_FLAG wastes emergency capacity.",
+      "content_preview": "RED_FLAG_CRITICAL (road_health_index below 60) indicates severe or safety-critical conditions: deep or wide potholes, high-severity D20, compound hazards, missing manhole covers, downed cables or large obstacles. Dispatch SLA: make safe within 2 to 4 hours (priority P1) using cones, barricades, lane closure per MUTCD P...",
+      "aspect_score": 0.016314,
+      "matched_aspects": [
+        "red flag critical road inspection triage",
+        "severe damaged asphalt area emergency prioritisation"
+      ],
+      "rank": 1
+    },
+    {
+      "chunk_id": "KB_014",
+      "title": "D40 Pothole: Severity Thresholds",
+      "category": "asphalt_defect",
+      "source_standard": "ASTM D6433 PCI / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+      "related_classes": [
+        "D40"
+      ],
+      "severity_tier": "all",
+      "rrf_score": 0.016393,
+      "bm25_rank": 1,
+      "dense_rank": 1,
+      "content": "ASTM D6433 (distress 22, counted by number and rated by depth and diameter) sets severity using maximum depth and mean diameter. Depth bands are approximately 13 to 25 mm, 25 to 50 mm, and above 50 mm. Diameter bands are approximately 100 to 200 mm, 200 to 450 mm, and 450 to 750 mm. Low severity is shallow and small, medium combines moderate depth with larger diameter, and high severity is deep (above 25 to 50 mm) and wide; holes larger than 750 mm are measured as area and treated as high-severity patch candidates. LTPP counts potholes and records severity by depth. Rule of thumb for field triage: any pothole deeper than 50 mm, or located in a wheel path at speeds above 50 km/h, should be treated as critical regardless of diameter. Suggested StreetMind mapping: a single low pothole supports MODERATE_WARNING, any medium or high pothole in a driving lane supports RED_FLAG_CRITICAL, and multiple potholes within a short segment raise urgency one level.",
+      "content_preview": "ASTM D6433 (distress 22, counted by number and rated by depth and diameter) sets severity using maximum depth and mean diameter. Depth bands are approximately 13 to 25 mm, 25 to 50 mm, and above 50 mm. Diameter bands are approximately 100 to 200 mm, 200 to 450 mm, and 450 to 750 mm. Low severity is shallow and small, m...",
+      "aspect_score": 0.008197,
+      "matched_aspects": [
+        "D40 Pothole repair standard severity"
+      ],
+      "rank": 2
+    },
+    {
+      "chunk_id": "KB_030",
+      "title": "Road Obstacle Immediate Response and Traffic Control",
+      "category": "street_hazard",
+      "source_standard": "MUTCD Part 6 Temporary Traffic Control / AASHTO Maintenance Manual",
+      "related_classes": [
+        "road_obstacle"
+      ],
+      "severity_tier": "high",
+      "rrf_score": 0.016235,
+      "bm25_rank": 1,
+      "dense_rank": 2,
+      "content": "Priority is protecting traffic, then clearing. If an obstacle is in a travel lane and cannot be removed immediately, place advance warning (sign or vehicle-mounted flashing arrow), cones in a taper to shift traffic around the object, and close the lane if the object cannot be passed safely. At high-speed locations apply MUTCD Part 6 taper and buffer lengths, and position the response vehicle with its lights on upstream of the hazard. Remove small debris with a patrol crew following safety procedures; large or heavy items need an equipment crew. For live animals, do not approach; notify police or animal control, reduce speed with signs, and wait for removal. Hazardous materials or unknown spillages require emergency services. Suggested SLA: large obstacle in a high-speed travel lane within 1 hour; small debris on arterials within 4 hours; shoulder debris within 24 to 48 hours. Record the time of detection, time cleared and the disposal method.",
+      "content_preview": "Priority is protecting traffic, then clearing. If an obstacle is in a travel lane and cannot be removed immediately, place advance warning (sign or vehicle-mounted flashing arrow), cones in a taper to shift traffic around the object, and close the lane if the object cannot be passed safely. At high-speed locations appl...",
+      "aspect_score": 0.008117,
+      "matched_aspects": [
+        "Road Obstacle street hazard response protocol"
+      ],
+      "rank": 3
+    },
+    {
+      "chunk_id": "KB_012",
+      "title": "D20 Alligator Crack: Intervention Triggers and Expected Service Life",
+      "category": "asphalt_defect",
+      "source_standard": "AASHTO Maintenance Manual / FHWA LTPP Distress Identification Manual (FHWA-RD-03-031)",
+      "related_classes": [
+        "D20"
+      ],
+      "severity_tier": "high",
+      "rrf_score": 0.016185,
+      "bm25_rank": 3,
+      "dense_rank": 1,
+      "content": "Low-severity D20 is the last practical window for preventive action: apply a crack seal or fog seal to slow water ingress, and plan structural treatment. Moderate D20 triggers scheduled full-depth patching or mill-and-inlay with base repair within the planned cycle. High-severity D20, loose pieces, pumping, or potholes forming within the pattern trigger emergency response: remove loose material and make safe with temporary cold-mix, then complete a permanent full-depth patch in dry weather. Where D20 covers more than about 15 to 20 percent of a section, patching becomes inefficient; plan rehabilitation by mill and overlay with base repair or reconstruction, supported by core samples or deflection testing. A properly executed full-depth patch with corrected drainage typically lasts 10 to 15 years; patches that ignore drainage failures often show distress again within 1 to 3 years. Re-inspect repaired areas after the first wet season.",
+      "content_preview": "Low-severity D20 is the last practical window for preventive action: apply a crack seal or fog seal to slow water ingress, and plan structural treatment. Moderate D20 triggers scheduled full-depth patching or mill-and-inlay with base repair within the planned cycle. High-severity D20, loose pieces, pumping, or potholes...",
+      "aspect_score": 0.008093,
+      "matched_aspects": [
+        "D20 Alligator Crack repair standard severity"
+      ],
+      "rank": 4
+    },
+    {
+      "chunk_id": "KB_016",
+      "title": "D40 Pothole: Emergency Triggers and Expected Repair Lifespan",
+      "category": "asphalt_defect",
+      "source_standard": "AASHTO Maintenance Manual / ASTM D6433 PCI",
+      "related_classes": [
+        "D40"
+      ],
+      "severity_tier": "critical",
+      "rrf_score": 0.016027,
+      "bm25_rank": 3,
+      "dense_rank": 2,
+      "content": "Emergency intervention triggers: depth above 50 mm; diameter above 300 mm in a travel lane; any pothole in a high-speed lane or on a curve; multiple potholes within 10 m; wet potholes hiding depth; and holes on routes used by buses, emergency vehicles or two-wheelers. Make safe within the response window set by status (RED_FLAG_CRITICAL: within hours) using cones and cold-mix, then complete a permanent repair at the next dry weather window. Preventive trigger: seal cracks and patch D20 before potholes appear; pothole prevention is far cheaper than repair. Expected performance: cold-mix temporary fill lasts weeks to a few months; a throw-and-roll with proper compaction up to about one year; hot-mix with squared edges and tack coat typically 2 to 5 years; full-depth patch with corrected drainage 5 to 10 or more years. Re-inspect patched potholes at 30 days for settlement, raveling and edge separation; failed patches typically fail at the perimeter.",
+      "content_preview": "Emergency intervention triggers: depth above 50 mm; diameter above 300 mm in a travel lane; any pothole in a high-speed lane or on a curve; multiple potholes within 10 m; wet potholes hiding depth; and holes on routes used by buses, emergency vehicles or two-wheelers. Make safe within the response window set by status ...",
+      "aspect_score": 0.007806,
+      "matched_aspects": [
+        "D40 Pothole repair standard severity",
+        "severe damaged asphalt area emergency prioritisation"
+      ],
+      "rank": 5
+    }
+  ],
+  "retrieval_backend": "Fine-Tuned Hybrid RAG (BM25 + FT Dense RRF)",
+  "aspects": [
+    "red flag critical road inspection triage",
+    "D40 Pothole repair standard severity",
+    "D20 Alligator Crack repair standard severity",
+    "Road Obstacle street hazard response protocol",
+    "severe damaged asphalt area emergency prioritisation"
+  ],
+  "groundedness": {
+    "citations": [
+      "KB_046",
+      "KB_012",
+      "KB_014",
+      "KB_016",
+      "KB_030"
+    ],
+    "valid_citations": [
+      "KB_046",
+      "KB_012",
+      "KB_014",
+      "KB_016",
+      "KB_030"
+    ],
+    "hallucinated_citations": [],
+    "hallucinated_count": 0,
+    "groundedness_pct": 100.0,
+    "entity_coverage": 1.0
+  },
+  "presentation_script": "Presentation script for 72b6ee43-a56b-4f61-9f4b-e7a996cfbaf5_original_3dd4ca5254.jpg.\n1. Condition: the road is RED_FLAG_CRITICAL with a health index of 0.0/100 and 85.184% damaged asphalt.\n2. Evidence: 3 asphalt defects, 1 street hazards and 0 open-vocabulary obstacles were detected.\n3. Priority: dispatch this work order as P1 using the actions below.\n4. Actions: Dispatch response unit under priority P1 to make the roadway safe within 2 to 4 hours using traffic cones, barricades, or lane closures per MUTCD Part 6, with warning devices positioned upstream [KB_030, KB_046].; Identify, protect traffic from, and remove the road obstacle located in the right lane following safety procedures and utilizing appropriate equipment [KB_030, KB_046].; Perform immediate temporary safe-making of the D40 pothole in the center lane using cold-mix patching within hours, followed by permanent repair within 72 hours or dry weather conditions [KB_016, KB_046].; Remove loose asphalt from high-severity D20 alligator cracking areas, apply temporary cold-mix to eliminate immediate tripping and puncture hazards, and release emergency funds [KB_012, KB_046]..\n5. Sources: [KB_046], [KB_012], [KB_014], [KB_016], [KB_030]. All recommendations are grounded in the cited knowledge-base chunks.",
+  "generation_time_s": 45.54,
+  "generated_at": "2026-12-12T10:06:08Z"
+}

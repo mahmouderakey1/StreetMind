@@ -1,0 +1,10 @@
+train: /kaggle/input/notebooks/mnour11/streetmind-cv-03-street-hazard/merged_hazards/train/images
+val: /kaggle/input/notebooks/mnour11/streetmind-cv-03-street-hazard/merged_hazards/val/images
+test: /kaggle/input/notebooks/mnour11/streetmind-cv-03-street-hazard/merged_hazards/test/images
+nc: 5
+names:
+  0: manhole
+  1: speed_bump
+  2: water_puddle
+  3: road_obstacle
+  4: damaged_infrastructure

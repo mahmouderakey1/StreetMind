@@ -1,0 +1,2077 @@
+{
+  "engine_version": "StreetMindVisionEngine V3 (5-Model Hybrid + 3-Tier Semantic Arbitration)",
+  "standalone_evaluation_stage2": {
+    "overall": [
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Split": "VAL",
+        "ImgSz": 768,
+        "Images": 5758,
+        "Instances": 7827,
+        "Precision": 0.6957,
+        "Recall": 0.6031,
+        "F1": 0.6461,
+        "mAP@50": 0.6683,
+        "mAP@50-95": 0.3786,
+        "Inf (ms/img)": 13.33,
+        "Size (MB)": 18.32
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Split": "TEST",
+        "ImgSz": 768,
+        "Images": 5758,
+        "Instances": 7909,
+        "Precision": 0.6804,
+        "Recall": 0.619,
+        "F1": 0.6482,
+        "mAP@50": 0.659,
+        "mAP@50-95": 0.37,
+        "Inf (ms/img)": 13.59,
+        "Size (MB)": 18.32
+      },
+      {
+        "Model": "Street Hazards",
+        "Split": "VAL",
+        "ImgSz": 640,
+        "Images": 1129,
+        "Instances": 1604,
+        "Precision": 0.7611,
+        "Recall": 0.6702,
+        "F1": 0.7128,
+        "mAP@50": 0.7191,
+        "mAP@50-95": 0.4717,
+        "Inf (ms/img)": 10.64,
+        "Size (MB)": 18.29
+      },
+      {
+        "Model": "Street Hazards",
+        "Split": "TEST",
+        "ImgSz": 640,
+        "Images": 535,
+        "Instances": 781,
+        "Precision": 0.7256,
+        "Recall": 0.6052,
+        "F1": 0.6599,
+        "mAP@50": 0.6558,
+        "mAP@50-95": 0.4378,
+        "Inf (ms/img)": 10.76,
+        "Size (MB)": 18.29
+      }
+    ],
+    "per_class": [
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D00",
+        "Display Name": "D00 (Longitudinal Crack)",
+        "Split": "VAL",
+        "Instances": 3539,
+        "Precision": 0.6756,
+        "Recall": 0.5482,
+        "F1": 0.6052,
+        "mAP@50": 0.6113,
+        "mAP@50-95": 0.3497
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D10",
+        "Display Name": "D10 (Transverse Crack)",
+        "Split": "VAL",
+        "Instances": 1644,
+        "Precision": 0.6708,
+        "Recall": 0.5243,
+        "F1": 0.5886,
+        "mAP@50": 0.5941,
+        "mAP@50-95": 0.2924
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D20",
+        "Display Name": "D20 (Alligator Crack)",
+        "Split": "VAL",
+        "Instances": 1256,
+        "Precision": 0.7175,
+        "Recall": 0.5947,
+        "F1": 0.6504,
+        "mAP@50": 0.6812,
+        "mAP@50-95": 0.375
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D40",
+        "Display Name": "D40 (Pothole)",
+        "Split": "VAL",
+        "Instances": 1388,
+        "Precision": 0.719,
+        "Recall": 0.745,
+        "F1": 0.7318,
+        "mAP@50": 0.7867,
+        "mAP@50-95": 0.4973
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D00",
+        "Display Name": "D00 (Longitudinal Crack)",
+        "Split": "TEST",
+        "Instances": 3679,
+        "Precision": 0.6687,
+        "Recall": 0.5591,
+        "F1": 0.609,
+        "mAP@50": 0.6132,
+        "mAP@50-95": 0.345
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D10",
+        "Display Name": "D10 (Transverse Crack)",
+        "Split": "TEST",
+        "Instances": 1562,
+        "Precision": 0.6283,
+        "Recall": 0.5606,
+        "F1": 0.5926,
+        "mAP@50": 0.5852,
+        "mAP@50-95": 0.2962
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D20",
+        "Display Name": "D20 (Alligator Crack)",
+        "Split": "TEST",
+        "Instances": 1228,
+        "Precision": 0.723,
+        "Recall": 0.6037,
+        "F1": 0.658,
+        "mAP@50": 0.6736,
+        "mAP@50-95": 0.3582
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D40",
+        "Display Name": "D40 (Pothole)",
+        "Split": "TEST",
+        "Instances": 1440,
+        "Precision": 0.7015,
+        "Recall": 0.7523,
+        "F1": 0.726,
+        "mAP@50": 0.764,
+        "mAP@50-95": 0.4805
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "manhole",
+        "Display Name": "manhole",
+        "Split": "VAL",
+        "Instances": 251,
+        "Precision": 0.8671,
+        "Recall": 0.9004,
+        "F1": 0.8834,
+        "mAP@50": 0.9146,
+        "mAP@50-95": 0.7203
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "speed_bump",
+        "Display Name": "speed_bump",
+        "Split": "VAL",
+        "Instances": 127,
+        "Precision": 0.9732,
+        "Recall": 0.857,
+        "F1": 0.9114,
+        "mAP@50": 0.9645,
+        "mAP@50-95": 0.6447
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "water_puddle",
+        "Display Name": "water_puddle",
+        "Split": "VAL",
+        "Instances": 206,
+        "Precision": 0.6393,
+        "Recall": 0.4175,
+        "F1": 0.5051,
+        "mAP@50": 0.4695,
+        "mAP@50-95": 0.2478
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "road_obstacle",
+        "Display Name": "road_obstacle",
+        "Split": "VAL",
+        "Instances": 720,
+        "Precision": 0.6233,
+        "Recall": 0.4988,
+        "F1": 0.5541,
+        "mAP@50": 0.5323,
+        "mAP@50-95": 0.2892
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "damaged_infrastructure",
+        "Display Name": "damaged_infrastructure",
+        "Split": "VAL",
+        "Instances": 300,
+        "Precision": 0.7027,
+        "Recall": 0.6775,
+        "F1": 0.6899,
+        "mAP@50": 0.7146,
+        "mAP@50-95": 0.4565
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "manhole",
+        "Display Name": "manhole",
+        "Split": "TEST",
+        "Instances": 125,
+        "Precision": 0.8735,
+        "Recall": 0.872,
+        "F1": 0.8728,
+        "mAP@50": 0.9165,
+        "mAP@50-95": 0.7353
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "water_puddle",
+        "Display Name": "water_puddle",
+        "Split": "TEST",
+        "Instances": 94,
+        "Precision": 0.6549,
+        "Recall": 0.4846,
+        "F1": 0.557,
+        "mAP@50": 0.525,
+        "mAP@50-95": 0.2711
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "road_obstacle",
+        "Display Name": "road_obstacle",
+        "Split": "TEST",
+        "Instances": 394,
+        "Precision": 0.6436,
+        "Recall": 0.4355,
+        "F1": 0.5195,
+        "mAP@50": 0.5093,
+        "mAP@50-95": 0.2995
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "damaged_infrastructure",
+        "Display Name": "damaged_infrastructure",
+        "Split": "TEST",
+        "Instances": 168,
+        "Precision": 0.7303,
+        "Recall": 0.6286,
+        "F1": 0.6757,
+        "mAP@50": 0.6723,
+        "mAP@50-95": 0.4452
+      }
+    ],
+    "scorecard_ranked": [
+      {
+        "Model": "Street Hazards",
+        "Class": "speed_bump",
+        "Val mAP@50": 0.9645,
+        "Test mAP@50": null,
+        "Val F1": 0.9114,
+        "Test F1": null,
+        "Val P / R": "0.973 / 0.857",
+        "Test P / R": "N/A (0 test imgs)",
+        "Test mAP@50-95": null
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "manhole",
+        "Val mAP@50": 0.9146,
+        "Test mAP@50": 0.9165,
+        "Val F1": 0.8834,
+        "Test F1": 0.8728,
+        "Val P / R": "0.867 / 0.900",
+        "Test P / R": "0.874 / 0.872",
+        "Test mAP@50-95": 0.7353
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D40 (Pothole)",
+        "Val mAP@50": 0.7867,
+        "Test mAP@50": 0.764,
+        "Val F1": 0.7318,
+        "Test F1": 0.726,
+        "Val P / R": "0.719 / 0.745",
+        "Test P / R": "0.702 / 0.752",
+        "Test mAP@50-95": 0.4805
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "damaged_infrastructure",
+        "Val mAP@50": 0.7146,
+        "Test mAP@50": 0.6723,
+        "Val F1": 0.6899,
+        "Test F1": 0.6757,
+        "Val P / R": "0.703 / 0.677",
+        "Test P / R": "0.730 / 0.629",
+        "Test mAP@50-95": 0.4452
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D20 (Alligator Crack)",
+        "Val mAP@50": 0.6812,
+        "Test mAP@50": 0.6736,
+        "Val F1": 0.6504,
+        "Test F1": 0.658,
+        "Val P / R": "0.718 / 0.595",
+        "Test P / R": "0.723 / 0.604",
+        "Test mAP@50-95": 0.3582
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D00 (Longitudinal Crack)",
+        "Val mAP@50": 0.6113,
+        "Test mAP@50": 0.6132,
+        "Val F1": 0.6052,
+        "Test F1": 0.609,
+        "Val P / R": "0.676 / 0.548",
+        "Test P / R": "0.669 / 0.559",
+        "Test mAP@50-95": 0.345
+      },
+      {
+        "Model": "Asphalt (RDD 2022)",
+        "Class": "D10 (Transverse Crack)",
+        "Val mAP@50": 0.5941,
+        "Test mAP@50": 0.5852,
+        "Val F1": 0.5886,
+        "Test F1": 0.5926,
+        "Val P / R": "0.671 / 0.524",
+        "Test P / R": "0.628 / 0.561",
+        "Test mAP@50-95": 0.2962
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "road_obstacle",
+        "Val mAP@50": 0.5323,
+        "Test mAP@50": 0.5093,
+        "Val F1": 0.5541,
+        "Test F1": 0.5195,
+        "Val P / R": "0.623 / 0.499",
+        "Test P / R": "0.644 / 0.435",
+        "Test mAP@50-95": 0.2995
+      },
+      {
+        "Model": "Street Hazards",
+        "Class": "water_puddle",
+        "Val mAP@50": 0.4695,
+        "Test mAP@50": 0.525,
+        "Val F1": 0.5051,
+        "Test F1": 0.557,
+        "Val P / R": "0.639 / 0.417",
+        "Test P / R": "0.655 / 0.485",
+        "Test mAP@50-95": 0.2711
+      }
+    ]
+  },
+  "ablation_and_arbitration_stage4": {
+    "audit_batch_size": 100,
+    "ablation_table": [
+      {
+        "Configuration": "A: RDD Only (Baseline)",
+        "Asphalt Dets": 85,
+        "Hazard Dets": 0,
+        "OV Dets": 0,
+        "Total Findings": 85,
+        "BG Filtered": 0,
+        "Conflicts Resolved": 0,
+        "Remaining Overlaps": 0,
+        "Compound Links": 0,
+        "Mean Damaged %": 9.27,
+        "Mean Latency (ms)": 34.4
+      },
+      {
+        "Configuration": "B: Naive Merge (RDD + Hazards)",
+        "Asphalt Dets": 85,
+        "Hazard Dets": 65,
+        "OV Dets": 0,
+        "Total Findings": 150,
+        "BG Filtered": 0,
+        "Conflicts Resolved": 0,
+        "Remaining Overlaps": 8,
+        "Compound Links": 0,
+        "Mean Damaged %": 9.27,
+        "Mean Latency (ms)": 46.1
+      },
+      {
+        "Configuration": "C: +SegFormer +Arbitration",
+        "Asphalt Dets": 83,
+        "Hazard Dets": 47,
+        "OV Dets": 0,
+        "Total Findings": 130,
+        "BG Filtered": 14,
+        "Conflicts Resolved": 6,
+        "Remaining Overlaps": 2,
+        "Compound Links": 0,
+        "Mean Damaged %": 14.3,
+        "Mean Latency (ms)": 117.2
+      },
+      {
+        "Configuration": "D: Full StreetMind V3 (+SAM +OV)",
+        "Asphalt Dets": 83,
+        "Hazard Dets": 47,
+        "OV Dets": 0,
+        "Total Findings": 130,
+        "BG Filtered": 15,
+        "Conflicts Resolved": 7,
+        "Remaining Overlaps": 2,
+        "Compound Links": 0,
+        "Mean Damaged %": 9.99,
+        "Mean Latency (ms)": 170.6
+      }
+    ],
+    "component_contributions": [
+      {
+        "Module": "SegFormer-B2 (Road Masking)",
+        "Measured Contribution on 100-Image Audit": "Filtered 15 background false positives across all detectors (Asphalt Mode: 94/100 | Close-Up Fallback: 6/100)",
+        "Latency Cost": "+71.1 ms/img"
+      },
+      {
+        "Module": "3-Tier Semantic Arbitration",
+        "Measured Contribution on 100-Image Audit": "Resolved 7 cross-model collisions (Naive overlaps: 8 -> V3: 2); linked 0 compound hazards",
+        "Latency Cost": "< 1 ms/img"
+      },
+      {
+        "Module": "MobileSAM (Pixel Masks)",
+        "Measured Contribution on 100-Image Audit": "Reduced overestimated bounding-box damage area from 34.06% to 23.78% (30.2% noise reduction across 42 asphalt-defect images)",
+        "Latency Cost": "+53.4 ms/img (with YOLO-World)"
+      },
+      {
+        "Module": "YOLO-World v2 (Open-Vocab)",
+        "Measured Contribution on 100-Image Audit": "Kept 0 rare road obstacles | Filtered 1 off-road | Suppressed 1 closed-set duplicates via Tier-3 arbitration",
+        "Latency Cost": "Included in Full V3"
+      }
+    ],
+    "arbitration_rules_triggered": {
+      "obstacle_over_asphalt": 1,
+      "high_conf_asphalt_over_manhole": 1,
+      "asphalt_over_obstacle": 2,
+      "manhole_over_asphalt": 1,
+      "generic_iou_asphalt_wins": 1
+    },
+    "compound_hazards_linked": {},
+    "sam_area_stats": {
+      "evaluated_asphalt_images": 42,
+      "mean_box_damaged_pct": 34.055,
+      "mean_sam_damaged_pct": 23.779,
+      "area_overestimation_reduction_pct": 30.17
+    }
+  },
+  "final_look_gallery_stage5": {
+    "total_showcase_images": 16,
+    "gallery_dir": "/kaggle/working/final_look_gallery",
+    "contact_sheet_png": "/kaggle/working/final_look_contact_sheet.png",
+    "summary_table": [
+      {
+        "#": 1,
+        "Showcase Category": "Dual Domain Fusion",
+        "Image": "Japan_005946.jpg",
+        "Road Status": "RED_FLAG_CRITICAL",
+        "Health": 7.9,
+        "Damaged %": 4.405,
+        "Asphalt": 4,
+        "Hazards": 1,
+        "OV": 0,
+        "Resolved": 2,
+        "Overlaps": 0,
+        "Latency (ms)": 198.3
+      },
+      {
+        "#": 2,
+        "Showcase Category": "Dual Domain Fusion",
+        "Image": "Norway_000107.jpg",
+        "Road Status": "RED_FLAG_CRITICAL",
+        "Health": 54.1,
+        "Damaged %": 0.356,
+        "Asphalt": 1,
+        "Hazards": 2,
+        "OV": 0,
+        "Resolved": 1,
+        "Overlaps": 0,
+        "Latency (ms)": 310.6
+      },
+      {
+        "#": 3,
+        "Showcase Category": "Dual Domain Fusion",
+        "Image": "Japan_009224.jpg",
+        "Road Status": "RED_FLAG_CRITICAL",
+        "Health": 0.0,
+        "Damaged %": 59.991,
+        "Asphalt": 3,
+        "Hazards": 1,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 220.3
+      },
+      {
+        "#": 4,
+        "Showcase Category": "RDD Pothole D40",
+        "Image": "Japan_009656.jpg",
+        "Road Status": "RED_FLAG_CRITICAL",
+        "Health": 0.0,
+        "Damaged %": 73.955,
+        "Asphalt": 3,
+        "Hazards": 0,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 198.3
+      },
+      {
+        "#": 5,
+        "Showcase Category": "RDD Alligator D20",
+        "Image": "Japan_000445.jpg",
+        "Road Status": "RED_FLAG_CRITICAL",
+        "Health": 20.6,
+        "Damaged %": 5.148,
+        "Asphalt": 3,
+        "Hazards": 0,
+        "OV": 0,
+        "Resolved": 1,
+        "Overlaps": 0,
+        "Latency (ms)": 202.7
+      },
+      {
+        "#": 6,
+        "Showcase Category": "RDD Transverse D10",
+        "Image": "China_MotorBike_001238.jpg",
+        "Road Status": "RED_FLAG_CRITICAL",
+        "Health": 26.0,
+        "Damaged %": 18.721,
+        "Asphalt": 9,
+        "Hazards": 0,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 222.5
+      },
+      {
+        "#": 7,
+        "Showcase Category": "RDD Longitudinal D00",
+        "Image": "Norway_002153.jpg",
+        "Road Status": "RED_FLAG_CRITICAL",
+        "Health": 39.1,
+        "Damaged %": 12.656,
+        "Asphalt": 8,
+        "Hazards": 0,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 438.3
+      },
+      {
+        "#": 8,
+        "Showcase Category": "Hazard Manhole",
+        "Image": "manhole_00121.jpg",
+        "Road Status": "MODERATE_WARNING",
+        "Health": 79.9,
+        "Damaged %": 0.0,
+        "Asphalt": 0,
+        "Hazards": 1,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 191.9
+      },
+      {
+        "#": 9,
+        "Showcase Category": "Hazard Manhole",
+        "Image": "manhole_00044.jpg",
+        "Road Status": "MINOR_ADVISORY",
+        "Health": 80.3,
+        "Damaged %": 0.0,
+        "Asphalt": 0,
+        "Hazards": 1,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 149.6
+      },
+      {
+        "#": 10,
+        "Showcase Category": "Hazard SpeedBump",
+        "Image": "speed_bump_00210.jpg",
+        "Road Status": "MINOR_ADVISORY",
+        "Health": 90.4,
+        "Damaged %": 0.0,
+        "Asphalt": 0,
+        "Hazards": 1,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 128.6
+      },
+      {
+        "#": 11,
+        "Showcase Category": "Hazard SpeedBump",
+        "Image": "speed_bump_00200.jpg",
+        "Road Status": "MINOR_ADVISORY",
+        "Health": 81.9,
+        "Damaged %": 0.0,
+        "Asphalt": 0,
+        "Hazards": 2,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 132.2
+      },
+      {
+        "#": 12,
+        "Showcase Category": "Hazard WaterPuddle",
+        "Image": "water_00028.jpg",
+        "Road Status": "MINOR_ADVISORY",
+        "Health": 84.4,
+        "Damaged %": 0.0,
+        "Asphalt": 0,
+        "Hazards": 1,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 111.5
+      },
+      {
+        "#": 13,
+        "Showcase Category": "Hazard RoadObstacle",
+        "Image": "extra_hazard_00397.jpg",
+        "Road Status": "MODERATE_WARNING",
+        "Health": 75.6,
+        "Damaged %": 0.0,
+        "Asphalt": 0,
+        "Hazards": 1,
+        "OV": 0,
+        "Resolved": 1,
+        "Overlaps": 0,
+        "Latency (ms)": 124.3
+      },
+      {
+        "#": 14,
+        "Showcase Category": "Hazard RoadObstacle",
+        "Image": "extra_hazard_00531.jpg",
+        "Road Status": "MODERATE_WARNING",
+        "Health": 62.1,
+        "Damaged %": 13.452,
+        "Asphalt": 1,
+        "Hazards": 1,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 196.0
+      },
+      {
+        "#": 15,
+        "Showcase Category": "Hazard DamagedInfra",
+        "Image": "extra_hazard_00241.jpg",
+        "Road Status": "MODERATE_WARNING",
+        "Health": 78.8,
+        "Damaged %": 0.0,
+        "Asphalt": 0,
+        "Hazards": 1,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 118.6
+      },
+      {
+        "#": 16,
+        "Showcase Category": "Clean Road Control",
+        "Image": "Norway_006688.jpg",
+        "Road Status": "CLEAR_GOOD",
+        "Health": 100.0,
+        "Damaged %": 0.0,
+        "Asphalt": 0,
+        "Hazards": 0,
+        "OV": 0,
+        "Resolved": 0,
+        "Overlaps": 0,
+        "Latency (ms)": 214.3
+      }
+    ],
+    "cases": [
+      {
+        "gallery_index": 1,
+        "category": "Dual_Domain_Fusion",
+        "saved_png": "/kaggle/working/final_look_gallery/01_Dual_Domain_Fusion_Japan_005946.png",
+        "payload": {
+          "image_name": "Japan_005946.jpg",
+          "road_status": "RED_FLAG_CRITICAL",
+          "road_health_index": 7.9,
+          "severity_breakdown": {
+            "total_severity": 10.83,
+            "asphalt_severity": 8.82,
+            "hazard_severity": 2.01,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 75.26,
+          "damaged_asphalt_pct": 4.405,
+          "box_damaged_asphalt_pct": 12.222,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 4,
+            "street_hazards": 1,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 5
+          },
+          "defect_summary": {
+            "D40": 2,
+            "D10": 2
+          },
+          "hazard_summary": {
+            "manhole": 1
+          },
+          "asphalt_defects": [
+            {
+              "damage_code": "D40",
+              "damage_name": "Pothole",
+              "confidence": 0.734,
+              "location": "Right Lane (Mid-Range)",
+              "road_area_pct": 3.391,
+              "bbox_xyxy": [
+                323.8,
+                165.6,
+                476.7,
+                354.8
+              ]
+            },
+            {
+              "damage_code": "D40",
+              "damage_name": "Pothole",
+              "confidence": 0.597,
+              "location": "Left Lane (Far Ahead)",
+              "road_area_pct": 0.097,
+              "bbox_xyxy": [
+                0.3,
+                219.8,
+                36.0,
+                234.7
+              ]
+            },
+            {
+              "damage_code": "D10",
+              "damage_name": "Transverse Crack",
+              "confidence": 0.392,
+              "location": "Right Lane (Mid-Range)",
+              "road_area_pct": 0.086,
+              "bbox_xyxy": [
+                499.2,
+                305.9,
+                550.6,
+                321.6
+              ]
+            },
+            {
+              "damage_code": "D10",
+              "damage_name": "Transverse Crack",
+              "confidence": 0.344,
+              "location": "Left Lane (Near Vehicle)",
+              "road_area_pct": 0.831,
+              "bbox_xyxy": [
+                93.0,
+                517.2,
+                195.5,
+                545.1
+              ]
+            }
+          ],
+          "street_hazards": [
+            {
+              "hazard_type": "manhole",
+              "display_name": "Manhole",
+              "confidence": 0.599,
+              "location": "Left Lane (Near Vehicle)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                0.8,
+                555.7,
+                385.4,
+                600.0
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 2,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [
+              {
+                "rule": "asphalt_over_obstacle",
+                "kept": "D40 (0.73)",
+                "suppressed": "road_obstacle (0.44)",
+                "iou": 0.144,
+                "iomin": 1.0
+              },
+              {
+                "rule": "asphalt_over_obstacle",
+                "kept": "D40 (0.73)",
+                "suppressed": "road_obstacle (0.38)",
+                "iou": 0.028,
+                "iomin": 1.0
+              }
+            ],
+            "inference_latency_ms": 198.3
+          }
+        }
+      },
+      {
+        "gallery_index": 2,
+        "category": "Dual_Domain_Fusion",
+        "saved_png": "/kaggle/working/final_look_gallery/02_Dual_Domain_Fusion_Norway_000107.png",
+        "payload": {
+          "image_name": "Norway_000107.jpg",
+          "road_status": "RED_FLAG_CRITICAL",
+          "road_health_index": 54.1,
+          "severity_breakdown": {
+            "total_severity": 5.4,
+            "asphalt_severity": 0.76,
+            "hazard_severity": 4.64,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 41.89,
+          "damaged_asphalt_pct": 0.356,
+          "box_damaged_asphalt_pct": 0.779,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 1,
+            "street_hazards": 2,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 3
+          },
+          "defect_summary": {
+            "D00": 1
+          },
+          "hazard_summary": {
+            "road_obstacle": 2
+          },
+          "asphalt_defects": [
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.4,
+              "location": "Left Lane (Near Vehicle)",
+              "road_area_pct": 0.356,
+              "bbox_xyxy": [
+                614.8,
+                1580.4,
+                778.0,
+                1728.5
+              ]
+            }
+          ],
+          "street_hazards": [
+            {
+              "hazard_type": "road_obstacle",
+              "display_name": "Road Obstacle",
+              "confidence": 0.452,
+              "location": "Center Lane (Mid-Range)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                1488.6,
+                877.1,
+                1825.7,
+                1137.1
+              ]
+            },
+            {
+              "hazard_type": "road_obstacle",
+              "display_name": "Road Obstacle",
+              "confidence": 0.417,
+              "location": "Left Lane (Near Vehicle)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                758.5,
+                1153.4,
+                1206.1,
+                1517.4
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 1,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [
+              {
+                "rule": "obstacle_over_asphalt",
+                "kept": "road_obstacle (0.42)",
+                "suppressed": "D00 (0.30)",
+                "iou": 0.169,
+                "iomin": 0.736
+              }
+            ],
+            "inference_latency_ms": 310.6
+          }
+        }
+      },
+      {
+        "gallery_index": 3,
+        "category": "Dual_Domain_Fusion",
+        "saved_png": "/kaggle/working/final_look_gallery/03_Dual_Domain_Fusion_Japan_009224.png",
+        "payload": {
+          "image_name": "Japan_009224.jpg",
+          "road_status": "RED_FLAG_CRITICAL",
+          "road_health_index": 0.0,
+          "severity_breakdown": {
+            "total_severity": 16.22,
+            "asphalt_severity": 14.12,
+            "hazard_severity": 2.1,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 89.43,
+          "damaged_asphalt_pct": 59.991,
+          "box_damaged_asphalt_pct": 69.883,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 3,
+            "street_hazards": 1,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 4
+          },
+          "defect_summary": {
+            "D20": 3
+          },
+          "hazard_summary": {
+            "manhole": 1
+          },
+          "asphalt_defects": [
+            {
+              "damage_code": "D20",
+              "damage_name": "Alligator Crack",
+              "confidence": 0.664,
+              "location": "Right Lane (Near Vehicle)",
+              "road_area_pct": 23.532,
+              "bbox_xyxy": [
+                306.2,
+                118.8,
+                599.7,
+                485.7
+              ]
+            },
+            {
+              "damage_code": "D20",
+              "damage_name": "Alligator Crack",
+              "confidence": 0.639,
+              "location": "Left Lane (Near Vehicle)",
+              "road_area_pct": 1.521,
+              "bbox_xyxy": [
+                0.4,
+                94.9,
+                261.9,
+                451.5
+              ]
+            },
+            {
+              "damage_code": "D20",
+              "damage_name": "Alligator Crack",
+              "confidence": 0.536,
+              "location": "Center Lane (Near Vehicle)",
+              "road_area_pct": 57.488,
+              "bbox_xyxy": [
+                2.1,
+                103.9,
+                596.8,
+                479.3
+              ]
+            }
+          ],
+          "street_hazards": [
+            {
+              "hazard_type": "manhole",
+              "display_name": "Manhole",
+              "confidence": 0.686,
+              "location": "Center Lane (Near Vehicle)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                0.5,
+                441.4,
+                600.0,
+                566.4
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 220.3
+          }
+        }
+      },
+      {
+        "gallery_index": 4,
+        "category": "RDD_Pothole_D40",
+        "saved_png": "/kaggle/working/final_look_gallery/04_RDD_Pothole_D40_Japan_009656.png",
+        "payload": {
+          "image_name": "Japan_009656.jpg",
+          "road_status": "RED_FLAG_CRITICAL",
+          "road_health_index": 0.0,
+          "severity_breakdown": {
+            "total_severity": 13.69,
+            "asphalt_severity": 13.69,
+            "hazard_severity": 0,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 52.27,
+          "damaged_asphalt_pct": 73.955,
+          "box_damaged_asphalt_pct": 83.78,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 3,
+            "street_hazards": 0,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 3
+          },
+          "defect_summary": {
+            "D40": 2,
+            "D20": 1
+          },
+          "hazard_summary": {},
+          "asphalt_defects": [
+            {
+              "damage_code": "D40",
+              "damage_name": "Pothole",
+              "confidence": 0.816,
+              "location": "Right Lane (Near Vehicle)",
+              "road_area_pct": 2.103,
+              "bbox_xyxy": [
+                377.1,
+                391.1,
+                557.3,
+                590.3
+              ]
+            },
+            {
+              "damage_code": "D20",
+              "damage_name": "Alligator Crack",
+              "confidence": 0.799,
+              "location": "Center Lane (Near Vehicle)",
+              "road_area_pct": 70.391,
+              "bbox_xyxy": [
+                0.0,
+                343.4,
+                596.0,
+                591.5
+              ]
+            },
+            {
+              "damage_code": "D40",
+              "damage_name": "Pothole",
+              "confidence": 0.579,
+              "location": "Left Lane (Near Vehicle)",
+              "road_area_pct": 1.461,
+              "bbox_xyxy": [
+                0.0,
+                279.1,
+                186.7,
+                537.0
+              ]
+            }
+          ],
+          "street_hazards": [],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 1,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 198.3
+          }
+        }
+      },
+      {
+        "gallery_index": 5,
+        "category": "RDD_Alligator_D20",
+        "saved_png": "/kaggle/working/final_look_gallery/05_RDD_Alligator_D20_Japan_000445.png",
+        "payload": {
+          "image_name": "Japan_000445.jpg",
+          "road_status": "RED_FLAG_CRITICAL",
+          "road_health_index": 20.6,
+          "severity_breakdown": {
+            "total_severity": 9.34,
+            "asphalt_severity": 9.34,
+            "hazard_severity": 0,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 53.2,
+          "damaged_asphalt_pct": 5.148,
+          "box_damaged_asphalt_pct": 12.483,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 3,
+            "street_hazards": 0,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 3
+          },
+          "defect_summary": {
+            "D40": 2,
+            "D20": 1
+          },
+          "hazard_summary": {},
+          "asphalt_defects": [
+            {
+              "damage_code": "D40",
+              "damage_name": "Pothole",
+              "confidence": 0.72,
+              "location": "Center Lane (Mid-Range)",
+              "road_area_pct": 1.603,
+              "bbox_xyxy": [
+                198.1,
+                266.2,
+                388.9,
+                312.2
+              ]
+            },
+            {
+              "damage_code": "D40",
+              "damage_name": "Pothole",
+              "confidence": 0.699,
+              "location": "Center Lane (Mid-Range)",
+              "road_area_pct": 0.262,
+              "bbox_xyxy": [
+                230.4,
+                314.5,
+                287.7,
+                330.3
+              ]
+            },
+            {
+              "damage_code": "D20",
+              "damage_name": "Alligator Crack",
+              "confidence": 0.647,
+              "location": "Right Lane (Mid-Range)",
+              "road_area_pct": 3.283,
+              "bbox_xyxy": [
+                368.4,
+                330.6,
+                566.7,
+                402.8
+              ]
+            }
+          ],
+          "street_hazards": [],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 1,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [
+              {
+                "rule": "high_conf_asphalt_over_manhole",
+                "kept": "D40 (0.70)",
+                "suppressed": "manhole (0.33)",
+                "iou": 0.874,
+                "iomin": 0.967
+              }
+            ],
+            "inference_latency_ms": 202.7
+          }
+        }
+      },
+      {
+        "gallery_index": 6,
+        "category": "RDD_Transverse_D10",
+        "saved_png": "/kaggle/working/final_look_gallery/06_RDD_Transverse_D10_China_MotorBike_001238.png",
+        "payload": {
+          "image_name": "China_MotorBike_001238.jpg",
+          "road_status": "RED_FLAG_CRITICAL",
+          "road_health_index": 26.0,
+          "severity_breakdown": {
+            "total_severity": 8.71,
+            "asphalt_severity": 8.71,
+            "hazard_severity": 0,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 99.94,
+          "damaged_asphalt_pct": 18.721,
+          "box_damaged_asphalt_pct": 29.434,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 9,
+            "street_hazards": 0,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 9
+          },
+          "defect_summary": {
+            "D00": 7,
+            "D10": 2
+          },
+          "hazard_summary": {},
+          "asphalt_defects": [
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.727,
+              "location": "Right Lane (Near Vehicle)",
+              "road_area_pct": 3.142,
+              "bbox_xyxy": [
+                383.9,
+                225.7,
+                450.0,
+                383.6
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.497,
+              "location": "Right Lane (Far Ahead)",
+              "road_area_pct": 1.136,
+              "bbox_xyxy": [
+                439.5,
+                123.6,
+                489.9,
+                203.2
+              ]
+            },
+            {
+              "damage_code": "D10",
+              "damage_name": "Transverse Crack",
+              "confidence": 0.494,
+              "location": "Right Lane (Far Ahead)",
+              "road_area_pct": 0.571,
+              "bbox_xyxy": [
+                374.3,
+                82.0,
+                506.7,
+                103.4
+              ]
+            },
+            {
+              "damage_code": "D10",
+              "damage_name": "Transverse Crack",
+              "confidence": 0.484,
+              "location": "Right Lane (Mid-Range)",
+              "road_area_pct": 1.066,
+              "bbox_xyxy": [
+                212.0,
+                199.7,
+                492.2,
+                233.9
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.474,
+              "location": "Right Lane (Far Ahead)",
+              "road_area_pct": 1.899,
+              "bbox_xyxy": [
+                423.1,
+                0.2,
+                500.1,
+                84.9
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.438,
+              "location": "Left Lane (Mid-Range)",
+              "road_area_pct": 3.343,
+              "bbox_xyxy": [
+                5.2,
+                226.9,
+                204.2,
+                305.1
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.424,
+              "location": "Left Lane (Mid-Range)",
+              "road_area_pct": 7.333,
+              "bbox_xyxy": [
+                127.6,
+                1.4,
+                217.5,
+                311.2
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.415,
+              "location": "Center Lane (Mid-Range)",
+              "road_area_pct": 0.886,
+              "bbox_xyxy": [
+                188.7,
+                0.0,
+                216.6,
+                328.1
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.275,
+              "location": "Center Lane (Near Vehicle)",
+              "road_area_pct": 0.45,
+              "bbox_xyxy": [
+                197.2,
+                154.1,
+                228.0,
+                512.0
+              ]
+            }
+          ],
+          "street_hazards": [],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 222.5
+          }
+        }
+      },
+      {
+        "gallery_index": 7,
+        "category": "RDD_Longitudinal_D00",
+        "saved_png": "/kaggle/working/final_look_gallery/07_RDD_Longitudinal_D00_Norway_002153.png",
+        "payload": {
+          "image_name": "Norway_002153.jpg",
+          "road_status": "RED_FLAG_CRITICAL",
+          "road_health_index": 39.1,
+          "severity_breakdown": {
+            "total_severity": 7.17,
+            "asphalt_severity": 7.17,
+            "hazard_severity": 0,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 20.76,
+          "damaged_asphalt_pct": 12.656,
+          "box_damaged_asphalt_pct": 22.183,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 8,
+            "street_hazards": 0,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 8
+          },
+          "defect_summary": {
+            "D00": 8
+          },
+          "hazard_summary": {},
+          "asphalt_defects": [
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.649,
+              "location": "Left Lane (Near Vehicle)",
+              "road_area_pct": 0.846,
+              "bbox_xyxy": [
+                443.4,
+                1892.2,
+                588.3,
+                2036.1
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.6,
+              "location": "Center Lane (Near Vehicle)",
+              "road_area_pct": 0.526,
+              "bbox_xyxy": [
+                1738.3,
+                1850.0,
+                1842.6,
+                2008.3
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.561,
+              "location": "Left Lane (Mid-Range)",
+              "road_area_pct": 0.387,
+              "bbox_xyxy": [
+                923.9,
+                1240.8,
+                1126.5,
+                1427.0
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.417,
+              "location": "Left Lane (Near Vehicle)",
+              "road_area_pct": 9.291,
+              "bbox_xyxy": [
+                470.6,
+                1429.2,
+                909.7,
+                1849.9
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.376,
+              "location": "Center Lane (Near Vehicle)",
+              "road_area_pct": 0.625,
+              "bbox_xyxy": [
+                1302.3,
+                1551.3,
+                1402.6,
+                2037.0
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.328,
+              "location": "Left Lane (Near Vehicle)",
+              "road_area_pct": 3.371,
+              "bbox_xyxy": [
+                466.7,
+                1563.8,
+                763.9,
+                1842.1
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.322,
+              "location": "Center Lane (Near Vehicle)",
+              "road_area_pct": 0.811,
+              "bbox_xyxy": [
+                1442.3,
+                1726.6,
+                1532.4,
+                2041.8
+              ]
+            },
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.291,
+              "location": "Center Lane (Mid-Range)",
+              "road_area_pct": 0.169,
+              "bbox_xyxy": [
+                1395.2,
+                1214.2,
+                1448.2,
+                1323.0
+              ]
+            }
+          ],
+          "street_hazards": [],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 438.3
+          }
+        }
+      },
+      {
+        "gallery_index": 8,
+        "category": "Hazard_Manhole",
+        "saved_png": "/kaggle/working/final_look_gallery/08_Hazard_Manhole_manhole_00121.png",
+        "payload": {
+          "image_name": "manhole_00121.jpg",
+          "road_status": "MODERATE_WARNING",
+          "road_health_index": 79.9,
+          "severity_breakdown": {
+            "total_severity": 2.36,
+            "asphalt_severity": 0,
+            "hazard_severity": 2.36,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 3.26,
+          "damaged_asphalt_pct": 0.0,
+          "box_damaged_asphalt_pct": 0.0,
+          "segmentation_mode": "Fallback_CloseUp",
+          "counts": {
+            "asphalt_defects": 0,
+            "street_hazards": 1,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 1
+          },
+          "defect_summary": {},
+          "hazard_summary": {
+            "manhole": 1
+          },
+          "asphalt_defects": [],
+          "street_hazards": [
+            {
+              "hazard_type": "manhole",
+              "display_name": "Manhole",
+              "confidence": 0.958,
+              "location": "Center Lane (Near Vehicle)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                0.0,
+                0.6,
+                639.3,
+                640.0
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 191.9
+          }
+        }
+      },
+      {
+        "gallery_index": 9,
+        "category": "Hazard_Manhole",
+        "saved_png": "/kaggle/working/final_look_gallery/09_Hazard_Manhole_manhole_00044.png",
+        "payload": {
+          "image_name": "manhole_00044.jpg",
+          "road_status": "MINOR_ADVISORY",
+          "road_health_index": 80.3,
+          "severity_breakdown": {
+            "total_severity": 2.32,
+            "asphalt_severity": 0,
+            "hazard_severity": 2.32,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 16.12,
+          "damaged_asphalt_pct": 0.0,
+          "box_damaged_asphalt_pct": 0.0,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 0,
+            "street_hazards": 1,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 1
+          },
+          "defect_summary": {},
+          "hazard_summary": {
+            "manhole": 1
+          },
+          "asphalt_defects": [],
+          "street_hazards": [
+            {
+              "hazard_type": "manhole",
+              "display_name": "Manhole",
+              "confidence": 0.921,
+              "location": "Center Lane (Near Vehicle)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                0.8,
+                13.6,
+                628.3,
+                637.8
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 149.6
+          }
+        }
+      },
+      {
+        "gallery_index": 10,
+        "category": "Hazard_SpeedBump",
+        "saved_png": "/kaggle/working/final_look_gallery/10_Hazard_SpeedBump_speed_bump_00210.png",
+        "payload": {
+          "image_name": "speed_bump_00210.jpg",
+          "road_status": "MINOR_ADVISORY",
+          "road_health_index": 90.4,
+          "severity_breakdown": {
+            "total_severity": 1.13,
+            "asphalt_severity": 0,
+            "hazard_severity": 1.13,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 48.98,
+          "damaged_asphalt_pct": 0.0,
+          "box_damaged_asphalt_pct": 0.0,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 0,
+            "street_hazards": 1,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 1
+          },
+          "defect_summary": {},
+          "hazard_summary": {
+            "speed_bump": 1
+          },
+          "asphalt_defects": [],
+          "street_hazards": [
+            {
+              "hazard_type": "speed_bump",
+              "display_name": "Speed Bump",
+              "confidence": 0.848,
+              "location": "Center Lane (Near Vehicle)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                20.9,
+                197.8,
+                265.0,
+                273.6
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 128.6
+          }
+        }
+      },
+      {
+        "gallery_index": 11,
+        "category": "Hazard_SpeedBump",
+        "saved_png": "/kaggle/working/final_look_gallery/11_Hazard_SpeedBump_speed_bump_00200.png",
+        "payload": {
+          "image_name": "speed_bump_00200.jpg",
+          "road_status": "MINOR_ADVISORY",
+          "road_health_index": 81.9,
+          "severity_breakdown": {
+            "total_severity": 2.13,
+            "asphalt_severity": 0,
+            "hazard_severity": 2.13,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 88.1,
+          "damaged_asphalt_pct": 0.0,
+          "box_damaged_asphalt_pct": 0.0,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 0,
+            "street_hazards": 2,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 2
+          },
+          "defect_summary": {},
+          "hazard_summary": {
+            "speed_bump": 2
+          },
+          "asphalt_defects": [],
+          "street_hazards": [
+            {
+              "hazard_type": "speed_bump",
+              "display_name": "Speed Bump",
+              "confidence": 0.773,
+              "location": "Left Lane (Far Ahead)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                0.2,
+                61.0,
+                122.8,
+                106.6
+              ]
+            },
+            {
+              "hazard_type": "speed_bump",
+              "display_name": "Speed Bump",
+              "confidence": 0.664,
+              "location": "Right Lane (Far Ahead)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                141.0,
+                57.2,
+                281.5,
+                102.7
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 132.2
+          }
+        }
+      },
+      {
+        "gallery_index": 12,
+        "category": "Hazard_WaterPuddle",
+        "saved_png": "/kaggle/working/final_look_gallery/12_Hazard_WaterPuddle_water_00028.png",
+        "payload": {
+          "image_name": "water_00028.jpg",
+          "road_status": "MINOR_ADVISORY",
+          "road_health_index": 84.4,
+          "severity_breakdown": {
+            "total_severity": 1.84,
+            "asphalt_severity": 0,
+            "hazard_severity": 1.84,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 12.66,
+          "damaged_asphalt_pct": 0.0,
+          "box_damaged_asphalt_pct": 0.0,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 0,
+            "street_hazards": 1,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 1
+          },
+          "defect_summary": {},
+          "hazard_summary": {
+            "water_puddle": 1
+          },
+          "asphalt_defects": [],
+          "street_hazards": [
+            {
+              "hazard_type": "water_puddle",
+              "display_name": "Water Puddle",
+              "confidence": 0.806,
+              "location": "Center Lane (Near Vehicle)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                6.7,
+                9.5,
+                256.3,
+                168.4
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 111.5
+          }
+        }
+      },
+      {
+        "gallery_index": 13,
+        "category": "Hazard_RoadObstacle",
+        "saved_png": "/kaggle/working/final_look_gallery/13_Hazard_RoadObstacle_extra_hazard_00397.png",
+        "payload": {
+          "image_name": "extra_hazard_00397.jpg",
+          "road_status": "MODERATE_WARNING",
+          "road_health_index": 75.6,
+          "severity_breakdown": {
+            "total_severity": 2.87,
+            "asphalt_severity": 0,
+            "hazard_severity": 2.87,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 70.7,
+          "damaged_asphalt_pct": 0.0,
+          "box_damaged_asphalt_pct": 0.0,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 0,
+            "street_hazards": 1,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 1
+          },
+          "defect_summary": {},
+          "hazard_summary": {
+            "road_obstacle": 1
+          },
+          "asphalt_defects": [],
+          "street_hazards": [
+            {
+              "hazard_type": "road_obstacle",
+              "display_name": "Road Obstacle",
+              "confidence": 0.889,
+              "location": "Center Lane (Mid-Range)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                39.9,
+                217.8,
+                512.6,
+                408.6
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 1,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 124.3
+          }
+        }
+      },
+      {
+        "gallery_index": 14,
+        "category": "Hazard_RoadObstacle",
+        "saved_png": "/kaggle/working/final_look_gallery/14_Hazard_RoadObstacle_extra_hazard_00531.png",
+        "payload": {
+          "image_name": "extra_hazard_00531.jpg",
+          "road_status": "MODERATE_WARNING",
+          "road_health_index": 62.1,
+          "severity_breakdown": {
+            "total_severity": 4.46,
+            "asphalt_severity": 1.63,
+            "hazard_severity": 2.83,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 69.04,
+          "damaged_asphalt_pct": 13.452,
+          "box_damaged_asphalt_pct": 18.942,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 1,
+            "street_hazards": 1,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 2
+          },
+          "defect_summary": {
+            "D00": 1
+          },
+          "hazard_summary": {
+            "road_obstacle": 1
+          },
+          "asphalt_defects": [
+            {
+              "damage_code": "D00",
+              "damage_name": "Longitudinal Crack",
+              "confidence": 0.322,
+              "location": "Right Lane (Near Vehicle)",
+              "road_area_pct": 13.452,
+              "bbox_xyxy": [
+                484.2,
+                10.7,
+                639.8,
+                577.2
+              ]
+            }
+          ],
+          "street_hazards": [
+            {
+              "hazard_type": "road_obstacle",
+              "display_name": "Road Obstacle",
+              "confidence": 0.862,
+              "location": "Center Lane (Near Vehicle)",
+              "context_rule": "asphalt_masked",
+              "bbox_xyxy": [
+                100.2,
+                115.5,
+                560.2,
+                476.0
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 196.0
+          }
+        }
+      },
+      {
+        "gallery_index": 15,
+        "category": "Hazard_DamagedInfra",
+        "saved_png": "/kaggle/working/final_look_gallery/15_Hazard_DamagedInfra_extra_hazard_00241.png",
+        "payload": {
+          "image_name": "extra_hazard_00241.jpg",
+          "road_status": "MODERATE_WARNING",
+          "road_health_index": 78.8,
+          "severity_breakdown": {
+            "total_severity": 2.49,
+            "asphalt_severity": 0,
+            "hazard_severity": 2.49,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 1.0,
+          "damaged_asphalt_pct": 0.0,
+          "box_damaged_asphalt_pct": 0.0,
+          "segmentation_mode": "Fallback_CloseUp",
+          "counts": {
+            "asphalt_defects": 0,
+            "street_hazards": 1,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 1
+          },
+          "defect_summary": {},
+          "hazard_summary": {
+            "damaged_infrastructure": 1
+          },
+          "asphalt_defects": [],
+          "street_hazards": [
+            {
+              "hazard_type": "damaged_infrastructure",
+              "display_name": "Damaged Infra",
+              "confidence": 0.894,
+              "location": "Right Lane (Near Vehicle)",
+              "context_rule": "curb_sidewalk_exempt",
+              "bbox_xyxy": [
+                248.9,
+                196.2,
+                622.7,
+                636.8
+              ]
+            }
+          ],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 118.6
+          }
+        }
+      },
+      {
+        "gallery_index": 16,
+        "category": "Clean_Road_Control",
+        "saved_png": "/kaggle/working/final_look_gallery/16_Clean_Road_Control_Norway_006688.png",
+        "payload": {
+          "image_name": "Norway_006688.jpg",
+          "road_status": "CLEAR_GOOD",
+          "road_health_index": 100.0,
+          "severity_breakdown": {
+            "total_severity": 0.0,
+            "asphalt_severity": 0,
+            "hazard_severity": 0,
+            "open_vocab_severity": 0.0,
+            "compound_discount": 0.0
+          },
+          "road_coverage_pct": 49.28,
+          "damaged_asphalt_pct": 0.0,
+          "box_damaged_asphalt_pct": 0.0,
+          "segmentation_mode": "SegFormer_Asphalt",
+          "counts": {
+            "asphalt_defects": 0,
+            "street_hazards": 0,
+            "open_vocab_obstacles": 0,
+            "compound_hazards": 0,
+            "total_findings": 0
+          },
+          "defect_summary": {},
+          "hazard_summary": {},
+          "asphalt_defects": [],
+          "street_hazards": [],
+          "open_vocab_obstacles": [],
+          "compound_hazards": [],
+          "arbitration_diagnostics": {
+            "bg_asphalt_filtered": 0,
+            "bg_hazards_filtered": 0,
+            "bg_open_vocab_filtered": 0,
+            "cross_model_conflicts_resolved": 0,
+            "open_vocab_suppressed": 0,
+            "remaining_cross_model_overlaps": 0,
+            "arbitration_events": [],
+            "inference_latency_ms": 214.3
+          }
+        }
+      }
+    ]
+  }
+}

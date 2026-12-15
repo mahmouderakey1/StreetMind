@@ -221,3 +221,53 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- StreetMind Project Ignores ---
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model weights
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.safetensors
+models/streetmind_retriever_ft/
+models/segformer-b2-finetuned-cityscapes-1024-1024/
+mobile_sam.pt
+yolov8s-worldv2.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Runtime uploads / generated media
+.runtime/
+uploads/
+temp/
+tmp/
+media/
+*.log
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.crdownload
+*.part
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Large archives (hosted in GitHub Releases)
+*.rar
+
